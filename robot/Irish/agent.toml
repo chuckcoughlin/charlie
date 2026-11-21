@@ -32,6 +32,10 @@ id="jig_action"
 shortcut = ["B"]
 locale_name = {en = "Jig", zh = "Irish jig"}
 [[component_shortcuts.shortcut_list]]
+id="flex_action"
+shortcut = ["A"]
+locale_name = {en = "Flex", zh = "Flex Bicep"}
+[[component_shortcuts.shortcut_list]]
 id="trial_action"
 shortcut = ["A"]
 locale_name = {en = "Test", zh = "Test Code"}

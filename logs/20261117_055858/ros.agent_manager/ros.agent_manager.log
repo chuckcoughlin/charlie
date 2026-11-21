@@ -1,0 +1,5 @@
+2026-11-16T21:58:59.796144Z  INFO waiting for dependencies dependencies=ros.booster.rpc_bridge.motion
+2026-11-16T21:59:03.997429Z  INFO dependency online dependency="ros.booster.rpc_bridge.motion"
+[INFO] [launch]: All log files can be found below /home/booster/.ros/log/2026-11-17-05-59-04-594746-robot-5330
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [booster_agent_manager_node-1]: process started with pid [5477]

@@ -1,0 +1,19 @@
+[11-17 05:59:00.057002] [info] [T-4522] [main_container.cpp:72] BoosterBatteryDaemonContainer bootstrap
+[11-17 05:59:04.559468] [info] [T-4522] [main_container.cpp:77] BoosterBatteryDaemonContainer dependent online: audio
+[11-17 05:59:04.559482] [info] [T-4522] [main_container.cpp:115] BoosterBatteryDaemonContainer starting runtime
+[11-17 05:59:04.568747] [info] [T-5410] [battery_daemon_runtime.cpp:162] Low battery voice timing configured, initial_delay_sec = 20, critical_interval_sec = 30, warn_interval_sec = 120
+[11-17 05:59:04.570109] [info] [T-5410] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-17 05:59:04.670231] [info] [T-5410] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-17 05:59:04.674797] [info] [T-5410] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-17 05:59:04.688724] [info] [T-5410] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-17 05:59:04.693829] [info] [T-5410] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-17 05:59:04.711165] [info] [T-5410] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-17 05:59:04.734873] [info] [T-5410] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-17 05:59:04.736179] [info] [T-5410] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-17 05:59:04.737399] [info] [T-5410] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-17 05:59:04.738566] [info] [T-5410] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-17 05:59:04.742873] [info] [T-5410] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-17 05:59:04.885238] [info] [T-5410] [:] ChannelSubscriber::InitChannel: setting reliability: 0, queue_capacity: 64
+[11-17 05:59:04.886059] [info] [T-5410] [:] ChannelSubscriber::InitChannel: setting reliability: 0, queue_capacity: 64
+[11-17 05:59:04.887860] [info] [T-5410] [:] ChannelSubscriber::InitChannel: setting reliability: 0, queue_capacity: 64
+[11-17 05:59:04.888445] [info] [T-5410] [:] ChannelSubscriber::InitChannel: setting reliability: 0, queue_capacity: 64

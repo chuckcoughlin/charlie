@@ -6,6 +6,7 @@ from .IrishAction import IrishAction
 from ..utils.initializeJoints import initializeJoints
 from ..utils.jsonToTrajectory import jsonToTrajectory
 from ..utils.playTrajectory import playTrajectory
+from ..utils.playTrajectory import to_radian
 from abc import abstractmethod
 from pathlib import Path
 import traceback
@@ -16,6 +17,7 @@ class IrishPlaybackAction(IrishAction):
     def __init__(self, name, agent, robot):
         super().__init__(name,agent,robot)
         self.trajectory : TrajectoryData|None = None
+        self.display_joint = "None"    # For debugging
 
     @abstractmethod
     def execute(self):
@@ -29,9 +31,18 @@ class IrishPlaybackAction(IrishAction):
             self.logger.info(f"Root directory = {self.agent.storage_manager.node_config_path}") 
             content = self.agent.storage_manager.read_text_file(path)
             self.logger.info(f"Loading {self.name} trajectory from {path}")
-            self.logger.info(f"Content = {content}")
+            self.logger.info(f"Content= {''.join(content.split())}")
 
             self.trajectory = jsonToTrajectory(self.robot,content,self.logger)
+            self.logger.info(f"Display joint is {self.display_joint}")
+            for point in self.trajectory.points:
+                #self.logger.info(f"Trajectory point at {point.time_from_start}")
+                for joint in point.joints:
+                    if self.display_joint in joint.name:
+                        self.logger.info(f"  {joint.name} at {joint.position:.2f}, {to_radian(joint.position):.2f} ")
+                    # else:
+                    #    self.logger.info(f"  {joint.name} at {joint.position:.2f}")
+
             self.logger.info(f"Loaded {self.name} trajectory: {type(self.trajectory)}, {len(self.trajectory.points)} frames")
 
         except Exception as e:
@@ -47,7 +58,7 @@ class IrishPlaybackAction(IrishAction):
             return
 
         try:
-            initializeJoints(self.robot,self.logger)
+            # initializeJoints(self.robot,self.logger)
             playTrajectory(self.robot,self.trajectory,self.logger)
             self.logger.info(f"{self.name} trajectory completed")
         except Exception as e:

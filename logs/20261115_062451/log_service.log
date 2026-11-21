@@ -1,0 +1,1 @@
+2026-11-14T22:24:52.076047Z  INFO log_service::server: log_service starting socket_path="/run/booster/log_service.sock" threads=4 log_path="/var/log/booster/20261115_062451/log_service.log"

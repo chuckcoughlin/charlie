@@ -1,0 +1,425 @@
+[11-17 05:58:59.857666] [info] [T-4534] [main_container.cpp:31] Robot core container bootstrap
+[11-17 05:59:00.458095] [info] [T-4534] [main_container.cpp:35] Robot core container dependent online: rs_message
+[11-17 05:59:00.459198] [info] [T-4534] [yaml_parser.h:63] Missing key: Gait_Monitor_Enable. Using default.
+[11-17 05:59:00.459211] [info] [T-4534] [RsRobotCore.cpp:223] cfg init
+
+[11-17 05:59:00.461551] [info] [T-4534] [:] String to imu typehipuc_hi13r4n
+[11-17 05:59:00.461582] [info] [T-4534] [robot_config_parser.cpp:50] hand_config not found
+[11-17 05:59:00.461585] [info] [T-4534] [:] String to adc typeadc_monitor
+[11-17 05:59:00.461606] [info] [T-4534] [robot_config_parser.cpp:38] adc_config push adc can 0  id  0 type 0
+[11-17 05:59:00.461610] [warning] [T-4534] [robot_config_parser.cpp:374] net2can_config not found, set the default num 5
+[11-17 05:59:00.461625] [info] [T-4534] [yaml_parser.h:63] Missing key: fb_current_per_cnt. Using default.
+[11-17 05:59:00.461628] [info] [T-4534] [yaml_parser.h:63] Missing key: fb_vel_per_cnt. Using default.
+[11-17 05:59:00.461630] [info] [T-4534] [yaml_parser.h:63] Missing key: cmd_vel_per_cnt. Using default.
+[11-17 05:59:00.461640] [info] [T-4534] [yaml_parser.h:63] Missing key: pos_p. Using default.
+[11-17 05:59:00.461641] [info] [T-4534] [yaml_parser.h:63] Missing key: pos_i. Using default.
+[11-17 05:59:00.461643] [info] [T-4534] [yaml_parser.h:63] Missing key: pos_d. Using default.
+[11-17 05:59:00.461644] [info] [T-4534] [yaml_parser.h:63] Missing key: motor_uid. Using default.
+[11-17 05:59:00.461649] [info] [T-4534] [yaml_parser.h:63] Missing key: motor_subtype. Using default.
+[11-17 05:59:00.461650] [info] [T-4534] [yaml_parser.h:63] Missing key: canfd. Using default.
+[11-17 05:59:00.461660] [info] [T-4534] [yaml_parser.h:63] Missing key: fb_current_per_cnt. Using default.
+[11-17 05:59:00.461663] [info] [T-4534] [yaml_parser.h:63] Missing key: fb_vel_per_cnt. Using default.
+[11-17 05:59:00.461664] [info] [T-4534] [yaml_parser.h:63] Missing key: cmd_vel_per_cnt. Using default.
+[11-17 05:59:00.461669] [info] [T-4534] [yaml_parser.h:63] Missing key: pos_p. Using default.
+[11-17 05:59:00.461670] [info] [T-4534] [yaml_parser.h:63] Missing key: pos_i. Using default.
+[11-17 05:59:00.461672] [info] [T-4534] [yaml_parser.h:63] Missing key: pos_d. Using default.
+[11-17 05:59:00.461673] [info] [T-4534] [yaml_parser.h:63] Missing key: motor_uid. Using default.
+[11-17 05:59:00.461676] [info] [T-4534] [yaml_parser.h:63] Missing key: motor_subtype. Using default.
+[11-17 05:59:00.461678] [info] [T-4534] [yaml_parser.h:63] Missing key: canfd. Using default.
+[11-17 05:59:00.461686] [info] [T-4534] [yaml_parser.h:63] Missing key: fb_current_per_cnt. Using default.
+[11-17 05:59:00.461688] [info] [T-4534] [yaml_parser.h:63] Missing key: fb_vel_per_cnt. Using default.
+[11-17 05:59:00.461690] [info] [T-4534] [yaml_parser.h:63] Missing key: cmd_vel_per_cnt. Using default.
+[11-17 05:59:00.461694] [info] [T-4534] [yaml_parser.h:63] Missing key: pos_p. Using default.
+[11-17 05:59:00.461695] [info] [T-4534] [yaml_parser.h:63] Missing key: pos_i. Using default.
+[11-17 05:59:00.461697] [info] [T-4534] [yaml_parser.h:63] Missing key: pos_d. Using default.
+[11-17 05:59:00.461698] [info] [T-4534] [yaml_parser.h:63] Missing key: motor_uid. Using default.
+[11-17 05:59:00.461701] [info] [T-4534] [yaml_parser.h:63] Missing key: motor_model. Using default.
+[11-17 05:59:00.461702] [info] [T-4534] [yaml_parser.h:63] Missing key: motor_subtype. Using default.
+[11-17 05:59:00.461703] [info] [T-4534] [yaml_parser.h:63] Missing key: canfd. Using default.
+[11-17 05:59:00.461711] [info] [T-4534] [yaml_parser.h:63] Missing key: fb_current_per_cnt. Using default.
+[11-17 05:59:00.461713] [info] [T-4534] [yaml_parser.h:63] Missing key: fb_vel_per_cnt. Using default.
+[11-17 05:59:00.461715] [info] [T-4534] [yaml_parser.h:63] Missing key: cmd_vel_per_cnt. Using default.
+[11-17 05:59:00.461719] [info] [T-4534] [yaml_parser.h:63] Missing key: pos_p. Using default.
+[11-17 05:59:00.461720] [info] [T-4534] [yaml_parser.h:63] Missing key: pos_i. Using default.
+[11-17 05:59:00.461722] [info] [T-4534] [yaml_parser.h:63] Missing key: pos_d. Using default.
+[11-17 05:59:00.461723] [info] [T-4534] [yaml_parser.h:63] Missing key: motor_uid. Using default.
+[11-17 05:59:00.461725] [info] [T-4534] [yaml_parser.h:63] Missing key: motor_model. Using default.
+[11-17 05:59:00.461727] [info] [T-4534] [yaml_parser.h:63] Missing key: motor_subtype. Using default.
+[11-17 05:59:00.461728] [info] [T-4534] [yaml_parser.h:63] Missing key: canfd. Using default.
+[11-17 05:59:00.461735] [info] [T-4534] [yaml_parser.h:63] Missing key: fb_current_per_cnt. Using default.
+[11-17 05:59:00.461738] [info] [T-4534] [yaml_parser.h:63] Missing key: fb_vel_per_cnt. Using default.
+[11-17 05:59:00.461739] [info] [T-4534] [yaml_parser.h:63] Missing key: cmd_vel_per_cnt. Using default.
+[11-17 05:59:00.461743] [info] [T-4534] [yaml_parser.h:63] Missing key: pos_p. Using default.
+[11-17 05:59:00.461745] [info] [T-4534] [yaml_parser.h:63] Missing key: pos_i. Using default.
+[11-17 05:59:00.461746] [info] [T-4534] [yaml_parser.h:63] Missing key: pos_d. Using default.
+[11-17 05:59:00.461747] [info] [T-4534] [yaml_parser.h:63] Missing key: motor_uid. Using default.
+[11-17 05:59:00.461750] [info] [T-4534] [yaml_parser.h:63] Missing key: motor_model. Using default.
+[11-17 05:59:00.461751] [info] [T-4534] [yaml_parser.h:63] Missing key: motor_subtype. Using default.
+[11-17 05:59:00.461752] [info] [T-4534] [yaml_parser.h:63] Missing key: canfd. Using default.
+[11-17 05:59:00.461760] [info] [T-4534] [yaml_parser.h:63] Missing key: fb_current_per_cnt. Using default.
+[11-17 05:59:00.461763] [info] [T-4534] [yaml_parser.h:63] Missing key: fb_vel_per_cnt. Using default.
+[11-17 05:59:00.461764] [info] [T-4534] [yaml_parser.h:63] Missing key: cmd_vel_per_cnt. Using default.
+[11-17 05:59:00.461768] [info] [T-4534] [yaml_parser.h:63] Missing key: pos_p. Using default.
+[11-17 05:59:00.461769] [info] [T-4534] [yaml_parser.h:63] Missing key: pos_i. Using default.
+[11-17 05:59:00.461771] [info] [T-4534] [yaml_parser.h:63] Missing key: pos_d. Using default.
+[11-17 05:59:00.461772] [info] [T-4534] [yaml_parser.h:63] Missing key: motor_uid. Using default.
+[11-17 05:59:00.461775] [info] [T-4534] [yaml_parser.h:63] Missing key: motor_model. Using default.
+[11-17 05:59:00.461776] [info] [T-4534] [yaml_parser.h:63] Missing key: motor_subtype. Using default.
+[11-17 05:59:00.461777] [info] [T-4534] [yaml_parser.h:63] Missing key: canfd. Using default.
+[11-17 05:59:00.461785] [info] [T-4534] [yaml_parser.h:63] Missing key: fb_current_per_cnt. Using default.
+[11-17 05:59:00.461787] [info] [T-4534] [yaml_parser.h:63] Missing key: fb_vel_per_cnt. Using default.
+[11-17 05:59:00.461788] [info] [T-4534] [yaml_parser.h:63] Missing key: cmd_vel_per_cnt. Using default.
+[11-17 05:59:00.461792] [info] [T-4534] [yaml_parser.h:63] Missing key: pos_p. Using default.
+[11-17 05:59:00.461794] [info] [T-4534] [yaml_parser.h:63] Missing key: pos_i. Using default.
+[11-17 05:59:00.461795] [info] [T-4534] [yaml_parser.h:63] Missing key: pos_d. Using default.
+[11-17 05:59:00.461797] [info] [T-4534] [yaml_parser.h:63] Missing key: motor_uid. Using default.
+[11-17 05:59:00.461799] [info] [T-4534] [yaml_parser.h:63] Missing key: motor_model. Using default.
+[11-17 05:59:00.461800] [info] [T-4534] [yaml_parser.h:63] Missing key: motor_subtype. Using default.
+[11-17 05:59:00.461802] [info] [T-4534] [yaml_parser.h:63] Missing key: canfd. Using default.
+[11-17 05:59:00.461809] [info] [T-4534] [yaml_parser.h:63] Missing key: fb_current_per_cnt. Using default.
+[11-17 05:59:00.461811] [info] [T-4534] [yaml_parser.h:63] Missing key: fb_vel_per_cnt. Using default.
+[11-17 05:59:00.461813] [info] [T-4534] [yaml_parser.h:63] Missing key: cmd_vel_per_cnt. Using default.
+[11-17 05:59:00.461817] [info] [T-4534] [yaml_parser.h:63] Missing key: pos_p. Using default.
+[11-17 05:59:00.461818] [info] [T-4534] [yaml_parser.h:63] Missing key: pos_i. Using default.
+[11-17 05:59:00.461820] [info] [T-4534] [yaml_parser.h:63] Missing key: pos_d. Using default.
+[11-17 05:59:00.461821] [info] [T-4534] [yaml_parser.h:63] Missing key: motor_uid. Using default.
+[11-17 05:59:00.461823] [info] [T-4534] [yaml_parser.h:63] Missing key: motor_model. Using default.
+[11-17 05:59:00.461825] [info] [T-4534] [yaml_parser.h:63] Missing key: motor_subtype. Using default.
+[11-17 05:59:00.461826] [info] [T-4534] [yaml_parser.h:63] Missing key: canfd. Using default.
+[11-17 05:59:00.461833] [info] [T-4534] [yaml_parser.h:63] Missing key: fb_current_per_cnt. Using default.
+[11-17 05:59:00.461835] [info] [T-4534] [yaml_parser.h:63] Missing key: fb_vel_per_cnt. Using default.
+[11-17 05:59:00.461837] [info] [T-4534] [yaml_parser.h:63] Missing key: cmd_vel_per_cnt. Using default.
+[11-17 05:59:00.461841] [info] [T-4534] [yaml_parser.h:63] Missing key: pos_p. Using default.
+[11-17 05:59:00.461842] [info] [T-4534] [yaml_parser.h:63] Missing key: pos_i. Using default.
+[11-17 05:59:00.461844] [info] [T-4534] [yaml_parser.h:63] Missing key: pos_d. Using default.
+[11-17 05:59:00.461845] [info] [T-4534] [yaml_parser.h:63] Missing key: motor_uid. Using default.
+[11-17 05:59:00.461847] [info] [T-4534] [yaml_parser.h:63] Missing key: motor_model. Using default.
+[11-17 05:59:00.461849] [info] [T-4534] [yaml_parser.h:63] Missing key: motor_subtype. Using default.
+[11-17 05:59:00.461850] [info] [T-4534] [yaml_parser.h:63] Missing key: canfd. Using default.
+[11-17 05:59:00.461865] [info] [T-4534] [yaml_parser.h:63] Missing key: fb_current_per_cnt. Using default.
+[11-17 05:59:00.461868] [info] [T-4534] [yaml_parser.h:63] Missing key: fb_vel_per_cnt. Using default.
+[11-17 05:59:00.461869] [info] [T-4534] [yaml_parser.h:63] Missing key: cmd_vel_per_cnt. Using default.
+[11-17 05:59:00.461873] [info] [T-4534] [yaml_parser.h:63] Missing key: pos_p. Using default.
+[11-17 05:59:00.461875] [info] [T-4534] [yaml_parser.h:63] Missing key: pos_i. Using default.
+[11-17 05:59:00.461876] [info] [T-4534] [yaml_parser.h:63] Missing key: pos_d. Using default.
+[11-17 05:59:00.461877] [info] [T-4534] [yaml_parser.h:63] Missing key: motor_uid. Using default.
+[11-17 05:59:00.461880] [info] [T-4534] [yaml_parser.h:63] Missing key: motor_model. Using default.
+[11-17 05:59:00.461881] [info] [T-4534] [yaml_parser.h:63] Missing key: motor_subtype. Using default.
+[11-17 05:59:00.461883] [info] [T-4534] [yaml_parser.h:63] Missing key: canfd. Using default.
+[11-17 05:59:00.461890] [info] [T-4534] [yaml_parser.h:63] Missing key: fb_current_per_cnt. Using default.
+[11-17 05:59:00.461892] [info] [T-4534] [yaml_parser.h:63] Missing key: fb_vel_per_cnt. Using default.
+[11-17 05:59:00.461894] [info] [T-4534] [yaml_parser.h:63] Missing key: cmd_vel_per_cnt. Using default.
+[11-17 05:59:00.461898] [info] [T-4534] [yaml_parser.h:63] Missing key: pos_p. Using default.
+[11-17 05:59:00.461900] [info] [T-4534] [yaml_parser.h:63] Missing key: pos_i. Using default.
+[11-17 05:59:00.461901] [info] [T-4534] [yaml_parser.h:63] Missing key: pos_d. Using default.
+[11-17 05:59:00.461905] [info] [T-4534] [yaml_parser.h:63] Missing key: motor_subtype. Using default.
+[11-17 05:59:00.461907] [info] [T-4534] [yaml_parser.h:63] Missing key: canfd. Using default.
+[11-17 05:59:00.461914] [info] [T-4534] [yaml_parser.h:63] Missing key: fb_current_per_cnt. Using default.
+[11-17 05:59:00.461917] [info] [T-4534] [yaml_parser.h:63] Missing key: fb_vel_per_cnt. Using default.
+[11-17 05:59:00.461919] [info] [T-4534] [yaml_parser.h:63] Missing key: cmd_vel_per_cnt. Using default.
+[11-17 05:59:00.461923] [info] [T-4534] [yaml_parser.h:63] Missing key: pos_p. Using default.
+[11-17 05:59:00.461924] [info] [T-4534] [yaml_parser.h:63] Missing key: pos_i. Using default.
+[11-17 05:59:00.461926] [info] [T-4534] [yaml_parser.h:63] Missing key: pos_d. Using default.
+[11-17 05:59:00.461930] [info] [T-4534] [yaml_parser.h:63] Missing key: motor_subtype. Using default.
+[11-17 05:59:00.461932] [info] [T-4534] [yaml_parser.h:63] Missing key: canfd. Using default.
+[11-17 05:59:00.461939] [info] [T-4534] [yaml_parser.h:63] Missing key: fb_current_per_cnt. Using default.
+[11-17 05:59:00.461941] [info] [T-4534] [yaml_parser.h:63] Missing key: fb_vel_per_cnt. Using default.
+[11-17 05:59:00.461943] [info] [T-4534] [yaml_parser.h:63] Missing key: cmd_vel_per_cnt. Using default.
+[11-17 05:59:00.461947] [info] [T-4534] [yaml_parser.h:63] Missing key: pos_p. Using default.
+[11-17 05:59:00.461949] [info] [T-4534] [yaml_parser.h:63] Missing key: pos_i. Using default.
+[11-17 05:59:00.461950] [info] [T-4534] [yaml_parser.h:63] Missing key: pos_d. Using default.
+[11-17 05:59:00.461954] [info] [T-4534] [yaml_parser.h:63] Missing key: motor_subtype. Using default.
+[11-17 05:59:00.461956] [info] [T-4534] [yaml_parser.h:63] Missing key: canfd. Using default.
+[11-17 05:59:00.461963] [info] [T-4534] [yaml_parser.h:63] Missing key: fb_current_per_cnt. Using default.
+[11-17 05:59:00.461965] [info] [T-4534] [yaml_parser.h:63] Missing key: fb_vel_per_cnt. Using default.
+[11-17 05:59:00.461967] [info] [T-4534] [yaml_parser.h:63] Missing key: cmd_vel_per_cnt. Using default.
+[11-17 05:59:00.461971] [info] [T-4534] [yaml_parser.h:63] Missing key: pos_p. Using default.
+[11-17 05:59:00.461973] [info] [T-4534] [yaml_parser.h:63] Missing key: pos_i. Using default.
+[11-17 05:59:00.461974] [info] [T-4534] [yaml_parser.h:63] Missing key: pos_d. Using default.
+[11-17 05:59:00.461978] [info] [T-4534] [yaml_parser.h:63] Missing key: motor_subtype. Using default.
+[11-17 05:59:00.461980] [info] [T-4534] [yaml_parser.h:63] Missing key: canfd. Using default.
+[11-17 05:59:00.461987] [info] [T-4534] [yaml_parser.h:63] Missing key: fb_current_per_cnt. Using default.
+[11-17 05:59:00.461989] [info] [T-4534] [yaml_parser.h:63] Missing key: fb_vel_per_cnt. Using default.
+[11-17 05:59:00.461991] [info] [T-4534] [yaml_parser.h:63] Missing key: cmd_vel_per_cnt. Using default.
+[11-17 05:59:00.461995] [info] [T-4534] [yaml_parser.h:63] Missing key: pos_p. Using default.
+[11-17 05:59:00.461997] [info] [T-4534] [yaml_parser.h:63] Missing key: pos_i. Using default.
+[11-17 05:59:00.461998] [info] [T-4534] [yaml_parser.h:63] Missing key: pos_d. Using default.
+[11-17 05:59:00.462002] [info] [T-4534] [yaml_parser.h:63] Missing key: motor_subtype. Using default.
+[11-17 05:59:00.462004] [info] [T-4534] [yaml_parser.h:63] Missing key: canfd. Using default.
+[11-17 05:59:00.462011] [info] [T-4534] [yaml_parser.h:63] Missing key: fb_current_per_cnt. Using default.
+[11-17 05:59:00.462013] [info] [T-4534] [yaml_parser.h:63] Missing key: fb_vel_per_cnt. Using default.
+[11-17 05:59:00.462015] [info] [T-4534] [yaml_parser.h:63] Missing key: cmd_vel_per_cnt. Using default.
+[11-17 05:59:00.462019] [info] [T-4534] [yaml_parser.h:63] Missing key: pos_p. Using default.
+[11-17 05:59:00.462021] [info] [T-4534] [yaml_parser.h:63] Missing key: pos_i. Using default.
+[11-17 05:59:00.462022] [info] [T-4534] [yaml_parser.h:63] Missing key: pos_d. Using default.
+[11-17 05:59:00.462026] [info] [T-4534] [yaml_parser.h:63] Missing key: motor_subtype. Using default.
+[11-17 05:59:00.462028] [info] [T-4534] [yaml_parser.h:63] Missing key: canfd. Using default.
+[11-17 05:59:00.462035] [info] [T-4534] [yaml_parser.h:63] Missing key: fb_current_per_cnt. Using default.
+[11-17 05:59:00.462037] [info] [T-4534] [yaml_parser.h:63] Missing key: fb_vel_per_cnt. Using default.
+[11-17 05:59:00.462039] [info] [T-4534] [yaml_parser.h:63] Missing key: cmd_vel_per_cnt. Using default.
+[11-17 05:59:00.462043] [info] [T-4534] [yaml_parser.h:63] Missing key: pos_p. Using default.
+[11-17 05:59:00.462045] [info] [T-4534] [yaml_parser.h:63] Missing key: pos_i. Using default.
+[11-17 05:59:00.462046] [info] [T-4534] [yaml_parser.h:63] Missing key: pos_d. Using default.
+[11-17 05:59:00.462050] [info] [T-4534] [yaml_parser.h:63] Missing key: motor_subtype. Using default.
+[11-17 05:59:00.462052] [info] [T-4534] [yaml_parser.h:63] Missing key: canfd. Using default.
+[11-17 05:59:00.462068] [info] [T-4534] [yaml_parser.h:63] Missing key: fb_current_per_cnt. Using default.
+[11-17 05:59:00.462071] [info] [T-4534] [yaml_parser.h:63] Missing key: fb_vel_per_cnt. Using default.
+[11-17 05:59:00.462073] [info] [T-4534] [yaml_parser.h:63] Missing key: cmd_vel_per_cnt. Using default.
+[11-17 05:59:00.462077] [info] [T-4534] [yaml_parser.h:63] Missing key: pos_p. Using default.
+[11-17 05:59:00.462079] [info] [T-4534] [yaml_parser.h:63] Missing key: pos_i. Using default.
+[11-17 05:59:00.462080] [info] [T-4534] [yaml_parser.h:63] Missing key: pos_d. Using default.
+[11-17 05:59:00.462084] [info] [T-4534] [yaml_parser.h:63] Missing key: motor_subtype. Using default.
+[11-17 05:59:00.462086] [info] [T-4534] [yaml_parser.h:63] Missing key: canfd. Using default.
+[11-17 05:59:00.462093] [info] [T-4534] [yaml_parser.h:63] Missing key: fb_current_per_cnt. Using default.
+[11-17 05:59:00.462095] [info] [T-4534] [yaml_parser.h:63] Missing key: fb_vel_per_cnt. Using default.
+[11-17 05:59:00.462097] [info] [T-4534] [yaml_parser.h:63] Missing key: cmd_vel_per_cnt. Using default.
+[11-17 05:59:00.462101] [info] [T-4534] [yaml_parser.h:63] Missing key: pos_p. Using default.
+[11-17 05:59:00.462103] [info] [T-4534] [yaml_parser.h:63] Missing key: pos_i. Using default.
+[11-17 05:59:00.462105] [info] [T-4534] [yaml_parser.h:63] Missing key: pos_d. Using default.
+[11-17 05:59:00.462109] [info] [T-4534] [yaml_parser.h:63] Missing key: motor_subtype. Using default.
+[11-17 05:59:00.462110] [info] [T-4534] [yaml_parser.h:63] Missing key: canfd. Using default.
+[11-17 05:59:00.462117] [info] [T-4534] [yaml_parser.h:63] Missing key: fb_current_per_cnt. Using default.
+[11-17 05:59:00.462120] [info] [T-4534] [yaml_parser.h:63] Missing key: fb_vel_per_cnt. Using default.
+[11-17 05:59:00.462121] [info] [T-4534] [yaml_parser.h:63] Missing key: cmd_vel_per_cnt. Using default.
+[11-17 05:59:00.462126] [info] [T-4534] [yaml_parser.h:63] Missing key: pos_p. Using default.
+[11-17 05:59:00.462127] [info] [T-4534] [yaml_parser.h:63] Missing key: pos_i. Using default.
+[11-17 05:59:00.462129] [info] [T-4534] [yaml_parser.h:63] Missing key: pos_d. Using default.
+[11-17 05:59:00.462133] [info] [T-4534] [yaml_parser.h:63] Missing key: motor_subtype. Using default.
+[11-17 05:59:00.462134] [info] [T-4534] [yaml_parser.h:63] Missing key: canfd. Using default.
+[11-17 05:59:00.462141] [info] [T-4534] [yaml_parser.h:63] Missing key: fb_current_per_cnt. Using default.
+[11-17 05:59:00.462144] [info] [T-4534] [yaml_parser.h:63] Missing key: fb_vel_per_cnt. Using default.
+[11-17 05:59:00.462146] [info] [T-4534] [yaml_parser.h:63] Missing key: cmd_vel_per_cnt. Using default.
+[11-17 05:59:00.462150] [info] [T-4534] [yaml_parser.h:63] Missing key: pos_p. Using default.
+[11-17 05:59:00.462151] [info] [T-4534] [yaml_parser.h:63] Missing key: pos_i. Using default.
+[11-17 05:59:00.462153] [info] [T-4534] [yaml_parser.h:63] Missing key: pos_d. Using default.
+[11-17 05:59:00.462157] [info] [T-4534] [yaml_parser.h:63] Missing key: motor_subtype. Using default.
+[11-17 05:59:00.462158] [info] [T-4534] [yaml_parser.h:63] Missing key: canfd. Using default.
+[11-17 05:59:00.462165] [info] [T-4534] [yaml_parser.h:63] Missing key: fb_current_per_cnt. Using default.
+[11-17 05:59:00.462168] [info] [T-4534] [yaml_parser.h:63] Missing key: fb_vel_per_cnt. Using default.
+[11-17 05:59:00.462169] [info] [T-4534] [yaml_parser.h:63] Missing key: cmd_vel_per_cnt. Using default.
+[11-17 05:59:00.462174] [info] [T-4534] [yaml_parser.h:63] Missing key: pos_p. Using default.
+[11-17 05:59:00.462175] [info] [T-4534] [yaml_parser.h:63] Missing key: pos_i. Using default.
+[11-17 05:59:00.462177] [info] [T-4534] [yaml_parser.h:63] Missing key: pos_d. Using default.
+[11-17 05:59:00.462181] [info] [T-4534] [yaml_parser.h:63] Missing key: motor_subtype. Using default.
+[11-17 05:59:00.462182] [info] [T-4534] [yaml_parser.h:63] Missing key: canfd. Using default.
+[11-17 05:59:00.462184] [info] [T-4534] [robot_config_parser.cpp:327] joint mapping size = 7, max_can_channel_num = 9
+[11-17 05:59:00.462186] [info] [T-4534] [:] String to battery typebaifan
+[11-17 05:59:00.462193] [info] [T-4534] [:] String to joystick typeJ1
+[11-17 05:59:00.462198] [info] [T-4534] [robot_config_parser.cpp:339] Robot run cycle 2000
+[11-17 05:59:00.462201] [info] [T-4534] [robot_config_parser.cpp:364] RobotConfigParser::Parse()
+[11-17 05:59:00.463024] [info] [T-4534] [RsRobotCore.cpp:247] cfg print INI
+
+[11-17 05:59:00.463107] [info] [T-4534] [yaml_parser.h:63] Missing key: enable_rt_timeout_injection. Using default.
+[11-17 05:59:00.463115] [warning] [T-4534] [system_settings_parser.cpp:69] Failed to load low battery protection settings, use default settings
+[11-17 05:59:00.463118] [warning] [T-4534] [system_settings_parser.cpp:74] Failed to load joint filter settings, use default settings
+[11-17 05:59:00.463596] [info] [T-4534] [RsRobotCore.cpp:117] Robot model is Booster K1
+[11-17 05:59:00.463599] [info] [T-4534] [RsRobotCore.cpp:291] Joint filter type set to FirstOrderLowPass
+[11-17 05:59:00.464358] [info] [T-4713] [RsRThread.cpp:76] thread pid  4713 priority is 39
+
+[11-17 05:59:00.507975] [info] [T-4713] [RsRThread.cpp:109] this thread is running processor : 4
+[11-17 05:59:01.299883] [error] [T-4713] [RsRobotCore.cpp:68] [Duration timeout] name:t_recv_from_comm time:791.869
+[11-17 05:59:01.299898] [error] [T-4713] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:791.904
+[11-17 05:59:01.299904] [info] [T-4713] [RsRobotCore.cpp:373] robotcore boot damping ready
+[11-17 05:59:03.683193] [info] [T-4712] [RsRobotCore.cpp:169] robotcore register shm: name = rs-gait-app
+
+[11-17 05:59:04.063456] [error] [T-4713] [RsRobotCore.cpp:68] [Duration timeout] name:t_recv_from_comm time:381.329
+[11-17 05:59:04.063474] [error] [T-4713] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:381.376
+[11-17 05:59:04.065306] [info] [T-4713] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-17 05:59:04.067362] [info] [T-4713] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-17 05:59:04.069408] [info] [T-4713] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-17 05:59:04.071161] [error] [T-4713] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:3.57129
+[11-17 05:59:04.072985] [info] [T-4713] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-17 05:59:04.074998] [info] [T-4713] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-17 05:59:04.077038] [info] [T-4713] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-17 05:59:04.079066] [info] [T-4713] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-17 05:59:04.086822] [error] [T-4713] [RsRobotCore.cpp:68] [Duration timeout] name:t_recv_from_comm time:7.74172
+[11-17 05:59:04.086824] [error] [T-4713] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:9.5769
+[11-17 05:59:04.088650] [info] [T-4713] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-17 05:59:04.090679] [info] [T-4713] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-17 05:59:04.092696] [info] [T-4713] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-17 05:59:04.094720] [info] [T-4713] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-17 05:59:04.096758] [info] [T-4713] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-17 05:59:04.098798] [info] [T-4713] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-17 05:59:04.100797] [info] [T-4713] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-17 05:59:04.102826] [info] [T-4713] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-17 05:59:04.104844] [info] [T-4713] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-17 05:59:04.106875] [info] [T-4713] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-17 05:59:04.108926] [info] [T-4713] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-17 05:59:04.110665] [error] [T-4713] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:3.56717
+[11-17 05:59:04.112488] [info] [T-4713] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-17 05:59:04.114491] [info] [T-4713] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-17 05:59:04.116535] [info] [T-4713] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-17 05:59:04.118557] [info] [T-4713] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-17 05:59:04.120587] [info] [T-4713] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-17 05:59:04.122605] [info] [T-4713] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-17 05:59:04.124635] [info] [T-4713] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-17 05:59:04.126669] [info] [T-4713] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-17 05:59:04.128674] [info] [T-4713] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-17 05:59:04.130706] [info] [T-4713] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-17 05:59:04.132723] [info] [T-4713] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-17 05:59:04.134749] [info] [T-4713] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-17 05:59:04.136762] [info] [T-4713] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-17 05:59:04.138804] [info] [T-4713] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-17 05:59:04.140828] [info] [T-4713] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-17 05:59:04.142857] [info] [T-4713] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-17 05:59:04.144904] [info] [T-4713] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-17 05:59:04.146912] [info] [T-4713] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-17 05:59:04.148943] [info] [T-4713] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-17 05:59:04.150983] [info] [T-4713] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-17 05:59:04.153028] [info] [T-4713] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-17 05:59:04.155054] [info] [T-4713] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-17 05:59:04.157074] [info] [T-4713] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-17 05:59:04.159097] [info] [T-4713] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-17 05:59:04.161121] [info] [T-4713] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-17 05:59:04.163140] [info] [T-4713] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-17 05:59:04.165155] [info] [T-4713] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-17 05:59:04.167186] [info] [T-4713] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-17 05:59:04.169210] [info] [T-4713] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-17 05:59:04.171243] [info] [T-4713] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-17 05:59:04.173278] [info] [T-4713] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-17 05:59:04.175296] [info] [T-4713] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-17 05:59:04.177311] [info] [T-4713] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-17 05:59:04.179342] [info] [T-4713] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-17 05:59:04.181429] [info] [T-4713] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-17 05:59:04.183405] [info] [T-4713] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-17 05:59:04.185343] [error] [T-4713] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:3.75185
+[11-17 05:59:04.187180] [info] [T-4713] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-17 05:59:04.218989] [error] [T-4713] [RsRobotCore.cpp:68] [Duration timeout] name:t_recv_from_comm time:31.7833
+[11-17 05:59:04.218994] [error] [T-4713] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:33.6561
+[11-17 05:59:04.220824] [info] [T-4713] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-17 05:59:04.232328] [error] [T-4713] [RsRobotCore.cpp:68] [Duration timeout] name:t_recv_from_comm time:11.4845
+[11-17 05:59:04.232331] [error] [T-4713] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:13.3371
+[11-17 05:59:04.234159] [info] [T-4713] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-17 05:59:04.374516] [error] [T-4713] [RsRobotCore.cpp:68] [Duration timeout] name:t_recv_from_comm time:140.328
+[11-17 05:59:04.374523] [error] [T-4713] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:142.191
+[11-17 05:59:04.376357] [info] [T-4713] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-17 05:59:04.382415] [error] [T-4713] [RsRobotCore.cpp:68] [Duration timeout] name:t_recv_from_comm time:6.03014
+[11-17 05:59:04.382419] [error] [T-4713] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:7.89625
+[11-17 05:59:04.384247] [info] [T-4713] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-17 05:59:04.390598] [error] [T-4713] [RsRobotCore.cpp:68] [Duration timeout] name:t_recv_from_comm time:6.33571
+[11-17 05:59:04.390600] [error] [T-4713] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:8.18067
+[11-17 05:59:04.394455] [info] [T-4713] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-17 05:59:04.396507] [info] [T-4713] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-17 05:59:04.398535] [info] [T-4713] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-17 05:59:04.400548] [info] [T-4713] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-17 05:59:04.402577] [info] [T-4713] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-17 05:59:04.404604] [info] [T-4713] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-17 05:59:04.406632] [info] [T-4713] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-17 05:59:04.408651] [info] [T-4713] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-17 05:59:04.410692] [info] [T-4713] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-17 05:59:04.412731] [info] [T-4713] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-17 05:59:04.414745] [info] [T-4713] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-17 05:59:04.416779] [info] [T-4713] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-17 05:59:04.418794] [info] [T-4713] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-17 05:59:04.420840] [info] [T-4713] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-17 05:59:04.422846] [info] [T-4713] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-17 05:59:04.424875] [info] [T-4713] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-17 05:59:04.426921] [info] [T-4713] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-17 05:59:04.428958] [info] [T-4713] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-17 05:59:04.431001] [info] [T-4713] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-17 05:59:04.433031] [info] [T-4713] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-17 05:59:04.435063] [info] [T-4713] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-17 05:59:04.437109] [info] [T-4713] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-17 05:59:04.439247] [info] [T-4713] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-17 05:59:04.440141] [error] [T-4713] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.71172
+[11-17 05:51:41.351095] [error] [T-4713] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.78344
+[11-17 05:52:31.002531] [error] [T-4713] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.71094
+[11-17 06:00:59.398986] [error] [T-4713] [RsRobotCore.cpp:68] [Duration timeout] name:t_recv_from_comm time:2.54535
+[11-17 06:00:59.399005] [error] [T-4713] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.94414
+[11-17 06:01:15.774828] [error] [T-4713] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.53201
+[11-17 06:03:13.064643] [error] [T-4713] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.53457
+[11-17 06:04:56.441944] [error] [T-4713] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.80626
+[11-17 06:05:25.076144] [error] [T-4713] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.50678
+[11-17 06:06:38.458402] [error] [T-4713] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.58109
+[11-17 06:07:22.085227] [error] [T-4713] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.68791
+[11-17 06:07:57.807264] [error] [T-4713] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.60213
+[11-17 06:08:13.088980] [error] [T-4713] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.65682
+[11-17 06:08:28.089523] [error] [T-4713] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.51078
+[11-17 06:09:11.479662] [error] [T-4713] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.61708
+[11-17 06:11:27.820698] [error] [T-4713] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.56599
+[11-17 06:13:27.166178] [error] [T-4713] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.52558
+[11-17 06:17:20.569932] [error] [T-4713] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.83334
+[11-17 06:20:23.597481] [error] [T-4713] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.52073
+[11-17 06:20:30.263320] [error] [T-4713] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.65604

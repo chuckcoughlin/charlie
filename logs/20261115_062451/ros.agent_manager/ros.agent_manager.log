@@ -1,0 +1,6 @@
+2026-11-14T22:24:52.936141Z  INFO waiting for dependencies dependencies=ros.booster.rpc_bridge.motion
+2026-11-14T22:24:57.137853Z  INFO dependency online dependency="ros.booster.rpc_bridge.motion"
+[INFO] [launch]: All log files can be found below /home/booster/.ros/log/2026-11-15-06-24-57-842138-robot-5320
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [booster_agent_manager_node-1]: process started with pid [5492]
+2026-11-14T22:25:16.752139Z  INFO wrapped process exited pid=5682 exit_code=137

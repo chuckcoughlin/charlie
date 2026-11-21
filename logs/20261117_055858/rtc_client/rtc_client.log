@@ -1,0 +1,27 @@
+[11-17 05:59:00.380817] [info] [T-4529] [main_container.cpp:74] RtcClientContainer bootstrap
+[11-17 05:59:04.582318] [info] [T-4529] [main_container.cpp:79] RtcClientContainer dependent online: audio
+[11-17 05:59:09.595475] [info] [T-4529] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-17 05:59:09.599825] [info] [T-4529] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-17 05:59:09.601438] [info] [T-4529] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-17 05:59:09.602894] [info] [T-4529] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-17 05:59:09.608148] [info] [T-4529] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-17 05:59:09.614559] [info] [T-4529] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-17 05:59:09.618139] [info] [T-4529] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-17 05:59:09.620285] [info] [T-4529] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-17 05:59:09.624919] [info] [T-4529] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-17 05:59:09.628409] [info] [T-4529] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-17 05:59:09.630368] [info] [T-4529] [:] ChannelSubscriber::InitChannel: setting reliability: 0, queue_capacity: 64
+[11-17 05:59:09.632105] [info] [T-4529] [rtc_chat_manager.cc:256] RTC chat manager inited
+[11-17 05:59:09.633808] [info] [T-4529] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-17 05:59:09.640281] [info] [T-4529] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-17 05:59:09.642355] [info] [T-4529] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-17 05:59:09.657193] [info] [T-4529] [rtc_chat_manager.cc:217] RemoteLogger robot meta synced at startup, sn=01012026070010
+[11-17 05:59:09.660429] [info] [T-4529] [sound_manager.cc:12] Sound manager inited
+[11-17 05:59:09.675287] [info] [T-4529] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-17 05:59:09.678838] [info] [T-4529] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-17 05:59:09.683174] [info] [T-4529] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-17 05:59:09.685176] [info] [T-4529] [:] ChannelSubscriber::InitChannel: setting reliability: 0, queue_capacity: 64
+[11-17 05:59:09.690950] [info] [T-4529] [:] ChannelSubscriber::InitChannel: setting reliability: 0, queue_capacity: 64
+[11-17 05:59:09.737147] [info] [T-4529] [rtc_audio_service_bridge.cc:195] RtcAudioServiceBridge constructed
+[11-17 05:59:09.741111] [info] [T-4529] [rtc_engine_wrapper.cc:502] RTCVideoEngineWrapper inited
+[11-17 05:59:09.744488] [info] [T-4529] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024

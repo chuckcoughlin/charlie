@@ -14,19 +14,11 @@ Output: List of TrajectoryData objects suitable for robot.execute_trajectory()
 """
 
 import json
+import math
 from typing import List
 from boosteros.robots.booster import BoosterRobot
 from boosteros.types import TrajectoryData, TrajectoryMeta, JointTrajectoryPoint, JointState
 from boosteros.types import time as nanoTime
-
-# Conversion factor: Easy Teach stores joint positions in millidegrees (0.001 degrees)
-# Booster SDK expects positions in radians
-MILLIDEGREES_TO_RADIANS = 0.001 * 3.141592653589793 / 180.0
-
-
-def millidegrees_to_radians(value: int) -> float:
-    """Convert a joint position from millidegrees to radians."""
-    return value * MILLIDEGREES_TO_RADIANS
 
 # JSON is the result of an EasyTeach session
 def jsonToTrajectory(robot:BoosterRobot,json_string: str,logger) -> TrajectoryData:
@@ -64,8 +56,7 @@ def jsonToTrajectory(robot:BoosterRobot,json_string: str,logger) -> TrajectoryDa
     duration = nanoTime.Duration(0)
     for frame in frames:
         ts = int(frame["ts"]) # ms -> seconds
-        # positions = [millidegrees_to_radians(v) for v in frame["a"]]
-        positions = [v*(0.0001) for v in frame["a"]]
+        positions = [v for v in frame["a"]]
         joints : list[JointState] = [] 
         for i,position in enumerate(positions):
             js = JointState(

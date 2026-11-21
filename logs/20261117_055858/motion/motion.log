@@ -1,0 +1,1513 @@
+[11-17 05:58:59.981899] [info] [T-4494] [meta_info_reader.cpp:399] robot info file path = /opt/booster/robot_info.txt
+[11-17 05:58:59.982042] [info] [T-4494] [yaml_parser.h:63] Missing key: Feature. Using default.
+[11-17 05:58:59.982044] [info] [T-4494] [yaml_parser.h:63] Missing key: Hand Type. Using default.
+[11-17 05:58:59.982046] [info] [T-4494] [yaml_parser.h:63] Missing key: Region. Using default.
+[11-17 05:58:59.982048] [info] [T-4494] [yaml_parser.h:63] Missing key: UWB WebSocket Address. Using default.
+[11-17 05:58:59.982050] [info] [T-4494] [yaml_parser.h:63] Missing key: UWB Robot Tag. Using default.
+[11-17 05:58:59.982051] [info] [T-4494] [yaml_parser.h:63] Missing key: UWB Robot Tag ID . Using default.
+[11-17 05:58:59.982053] [info] [T-4494] [yaml_parser.h:63] Missing key: UWB Robot Matrix Row. Using default.
+[11-17 05:58:59.982054] [info] [T-4494] [yaml_parser.h:63] Missing key: UWB Robot Matrix Col. Using default.
+[11-17 05:58:59.982342] [info] [T-4494] [meta_info_reader.cpp:477] Robot info = 
+name: Booster K1
+model: Booster K1
+delivery_time: 2026-07-01
+nick_name: Charlie
+edition: K1 Geek
+region: Global
+model_version: 1.2.1
+feature: 
+sn: 01012026070010
+hand_type: 
+optional_extras = 
+- camera: realsense
+[11-17 05:58:59.982567] [info] [T-4494] [meta_info_reader.cpp:502] version file path = /opt/booster/version.txt
+[11-17 05:58:59.982569] [info] [T-4494] [meta_info_reader.cpp:503] firmware version = 1.8.0.9-release-02011-2026-09-14-global
+[11-17 05:59:00.175169] [info] [T-4494] [main_container.cpp:106] Motion container bootstrap
+[11-17 05:59:00.175499] [info] [T-4494] [main_container.cpp:110] Motion container dependent online: rs_message
+[11-17 05:59:00.507994] [info] [T-4494] [main_container.cpp:110] Motion container dependent online: robot_core
+[11-17 05:59:00.775916] [info] [T-4494] [main_container.cpp:110] Motion container dependent online: device_gateway
+[11-17 05:59:00.776081] [info] [T-4494] [yaml_parser.h:63] Missing key: enable_rt_timeout_injection. Using default.
+[11-17 05:59:00.776087] [warning] [T-4494] [system_settings_parser.cpp:69] Failed to load low battery protection settings, use default settings
+[11-17 05:59:00.776090] [warning] [T-4494] [system_settings_parser.cpp:74] Failed to load joint filter settings, use default settings
+[11-17 05:59:00.776117] [info] [T-4494] [RsGaitApp.cpp:309] Gait running mode: real
+[11-17 05:59:00.783087] [info] [T-4494] [RsGaitApp.cpp:345] Motion: config file path: /opt/booster/Gait/configs/K1/config.lua
+[11-17 05:59:00.783129] [info] [T-4494] [RsGaitApp.cpp:367] Motion: Used config file: /opt/booster/Gait/configs/K1/config.lua
+[11-17 05:59:00.819467] [info] [T-4494] [MotionRemoteLogger.cpp:117] Motion RemoteLogger initialized
+[11-17 05:59:00.844546] [info] [T-4494] [module_scheduler.cpp:94] Loading 'lib/libbiped_dcm_planner.so'.
+[11-17 05:59:00.851449] [info] [T-4494] [module_scheduler.cpp:94] Loading 'lib/libbiped_planner.so'.
+[11-17 05:59:00.855899] [info] [T-4494] [module_scheduler.cpp:94] Loading 'lib/libcommon_wbc.so'.
+[11-17 05:59:00.867836] [info] [T-4494] [module_scheduler.cpp:94] Loading 'lib/libfall_down_recovery.so'.
+[11-17 05:59:00.871155] [info] [T-4494] [module_scheduler.cpp:94] Loading 'lib/liblegged_estimate_convert.so'.
+[11-17 05:59:00.875319] [info] [T-4494] [module_scheduler.cpp:94] Loading 'lib/libmodule_motion_state_publisher.so'.
+[11-17 05:59:00.875427] [info] [T-4494] [module_scheduler.cpp:94] Loading 'lib/libmodule_rviz_publisher.so'.
+[11-17 05:59:00.875594] [info] [T-4494] [module_scheduler.cpp:94] Loading 'lib/libmodule_source.so'.
+[11-17 05:59:00.915405] [info] [T-4494] [module_scheduler.cpp:94] Loading 'lib/libparallel_mech.so'.
+[11-17 05:59:00.922520] [info] [T-4494] [module_scheduler.cpp:94] Loading 'lib/libplanner_wbc_convert.so'.
+[11-17 05:59:00.929320] [info] [T-4494] [module_scheduler.cpp:94] Loading 'lib/libpvt.so'.
+[11-17 05:59:00.932808] [info] [T-4494] [module_scheduler.cpp:94] Loading 'lib/libpvt_cmd_intercept.so'.
+[11-17 05:59:00.937183] [info] [T-4494] [module_scheduler.cpp:94] Loading 'lib/librl_locomotion.so'.
+[11-17 05:59:01.578836] [info] [T-4494] [module_scheduler.cpp:94] Loading 'lib/librs_sdk_interface.so'.
+[11-17 05:59:01.578975] [info] [T-4494] [module_scheduler.cpp:94] Loading 'lib/librsm_modules.so'.
+[11-17 05:59:01.597049] [info] [T-4494] [module_scheduler.cpp:94] Loading 'lib/libspecial.so'.
+[11-17 05:59:01.597173] [info] [T-4494] [module_scheduler.cpp:94] Loading 'lib/libstate_estimate.so'.
+[11-17 05:59:01.605904] [info] [T-4494] [module_scheduler.cpp:609] booster_motion: use gait dir = /var/log/booster/20261117_055858/motion
+
+[11-17 05:59:01.606931] [info] [T-4494] [:] ChannelSubscriber::InitChannel: setting reliability: 0, queue_capacity: 64
+[11-17 05:59:01.612059] [info] [T-4494] [:] ChannelSubscriber::InitChannel: setting reliability: 0, queue_capacity: 64
+[11-17 05:59:01.615845] [info] [T-4494] [yaml_parser.h:63] Missing key: enable_rt_timeout_injection. Using default.
+[11-17 05:59:01.615885] [warning] [T-4494] [system_settings_parser.cpp:69] Failed to load low battery protection settings, use default settings
+[11-17 05:59:01.615907] [warning] [T-4494] [system_settings_parser.cpp:74] Failed to load joint filter settings, use default settings
+[11-17 05:59:01.615956] [info] [T-4494] [command_manager_v2.cpp:161] CommandManagerV2 constructed.
+[11-17 05:59:01.617632] [info] [T-5083] [cpuutils.h:220] this thread is running processor : 4
+[11-17 05:59:01.617660] [info] [T-5083] [lasting_thread_func.cpp:15] Bind thread to cpu core 4
+[11-17 05:59:01.619360] [info] [T-5082] [cpuutils.h:220] this thread is running processor : 4
+[11-17 05:59:01.619374] [info] [T-5082] [lasting_thread_func.cpp:15] Bind thread to cpu core 4
+[11-17 05:59:01.619398] [info] [T-5086] [cpuutils.h:220] this thread is running processor : 4
+[11-17 05:59:01.619408] [info] [T-5086] [lasting_thread_func.cpp:15] Bind thread to cpu core 4
+[11-17 05:59:01.619506] [info] [T-5084] [cpuutils.h:220] this thread is running processor : 5
+[11-17 05:59:01.619633] [info] [T-5085] [cpuutils.h:220] this thread is running processor : 4
+[11-17 05:59:01.619644] [info] [T-5085] [lasting_thread_func.cpp:15] Bind thread to cpu core 4
+[11-17 05:59:01.619679] [info] [T-5081] [cpuutils.h:220] this thread is running processor : 4
+[11-17 05:59:01.619681] [info] [T-5081] [lasting_thread_func.cpp:15] Bind thread to cpu core 4
+[11-17 05:59:01.634425] [info] [T-4494] [:] ChannelSubscriber::InitChannel: setting reliability: 0, queue_capacity: 64
+[11-17 05:59:01.636267] [info] [T-4494] [:] ChannelSubscriber::InitChannel: setting reliability: 0, queue_capacity: 64
+[11-17 05:59:01.638820] [info] [T-4494] [yaml_parser.h:63] Missing key: enable_rt_timeout_injection. Using default.
+[11-17 05:59:01.638855] [warning] [T-4494] [system_settings_parser.cpp:69] Failed to load low battery protection settings, use default settings
+[11-17 05:59:01.638878] [warning] [T-4494] [system_settings_parser.cpp:74] Failed to load joint filter settings, use default settings
+[11-17 05:59:01.641772] [info] [T-4494] [module_scheduler.cpp:252] Update Param for module: action_hub
+[11-17 05:59:01.641820] [info] [T-4494] [hand_end_effector_action.cpp:23] Loading robot model from URDF: /opt/booster/Gait/configs/booster_assets/robots/K1/K1_22dof.urdf
+[11-17 05:59:01.642372] [info] [T-5097] [cpuutils.h:220] this thread is running processor : 4
+[11-17 05:59:01.642385] [info] [T-5097] [lasting_thread_func.cpp:15] Bind thread to cpu core 4
+[11-17 05:59:01.642453] [info] [T-5098] [cpuutils.h:220] this thread is running processor : 4
+[11-17 05:59:01.642462] [info] [T-5098] [lasting_thread_func.cpp:15] Bind thread to cpu core 4
+[11-17 05:59:01.644847] [info] [T-5099] [cpuutils.h:220] this thread is running processor : 4
+[11-17 05:59:01.644859] [info] [T-5099] [lasting_thread_func.cpp:15] Bind thread to cpu core 4
+[11-17 05:59:01.645366] [info] [T-5100] [cpuutils.h:220] this thread is running processor : 4
+[11-17 05:59:01.645374] [info] [T-5100] [lasting_thread_func.cpp:15] Bind thread to cpu core 4
+[11-17 05:59:01.646174] [info] [T-5088] [cpuutils.h:220] this thread is running processor : 4
+[11-17 05:59:01.646182] [info] [T-5088] [lasting_thread_func.cpp:15] Bind thread to cpu core 4
+[11-17 05:59:01.649000] [info] [T-4494] [hand_end_effector_action.cpp:26] Number of joints in the robot model: 22
+[11-17 05:59:01.649152] [info] [T-4494] [biped_hand_command_planner_action.cpp:25] Biped Hand Command Planner Action is enabled.
+[11-17 05:59:01.649181] [info] [T-4494] [biped_hand_command_planner_action.cpp:29] Loading robot model from URDF: /opt/booster/Gait/configs/booster_assets/robots/K1/K1_22dof.urdf
+[11-17 05:59:01.650919] [info] [T-5087] [cpuutils.h:220] this thread is running processor : 4
+[11-17 05:59:01.650930] [info] [T-5087] [lasting_thread_func.cpp:15] Bind thread to cpu core 4
+[11-17 05:59:01.654526] [info] [T-4494] [biped_hand_command_planner_action.cpp:32] Number of joints in the robot model: 22
+[11-17 05:59:01.654574] [info] [T-4494] [biped_hand_command_planner_action.cpp:115] The number of trajectory files to be loaded is:9
+[11-17 05:59:01.654596] [info] [T-4494] [:] ../configs/K1/dance_new_year_k1.txt
+[11-17 05:59:01.755272] [info] [T-4494] [biped_hand_command_planner_action.cpp:120] The number of data read from the file is:13715
+[11-17 05:59:01.755317] [info] [T-4494] [:] ../configs/K1/dance_boxing_k1.txt
+[11-17 05:59:01.770151] [info] [T-4494] [biped_hand_command_planner_action.cpp:120] The number of data read from the file is:1782
+[11-17 05:59:01.770188] [info] [T-4494] [:] ../configs/K1/dance_nezha_k1.txt
+[11-17 05:59:02.001061] [info] [T-4494] [biped_hand_command_planner_action.cpp:120] The number of data read from the file is:28103
+[11-17 05:59:02.001105] [info] [T-4494] [:] ../configs/K1/dance_towards_future_k1.txt
+[11-17 05:59:02.212742] [info] [T-4494] [biped_hand_command_planner_action.cpp:120] The number of data read from the file is:25478
+[11-17 05:59:02.212783] [info] [T-4494] [:] ../configs/K1/gesture_maneki_neko_k1.txt
+[11-17 05:59:02.238702] [info] [T-4494] [biped_hand_command_planner_action.cpp:120] The number of data read from the file is:3385
+[11-17 05:59:02.238745] [info] [T-4494] [:] ../configs/K1/gesture_pogba_k1.txt
+[11-17 05:59:02.247702] [info] [T-4494] [biped_hand_command_planner_action.cpp:120] The number of data read from the file is:1150
+[11-17 05:59:02.247801] [info] [T-4494] [:] ../configs/K1/gesture_ultraman_k1.txt
+[11-17 05:59:02.269847] [info] [T-4494] [biped_hand_command_planner_action.cpp:120] The number of data read from the file is:2447
+[11-17 05:59:02.269918] [info] [T-4494] [:] ../configs/K1/gesture_chinese_greet_k1.txt
+[11-17 05:59:02.286834] [info] [T-4494] [biped_hand_command_planner_action.cpp:120] The number of data read from the file is:1947
+[11-17 05:59:02.286877] [info] [T-4494] [:] ../configs/K1/gesture_greet_k1.txt
+[11-17 05:59:02.316796] [info] [T-4494] [biped_hand_command_planner_action.cpp:120] The number of data read from the file is:3829
+[11-17 05:59:02.316849] [info] [T-4494] [module_scheduler.cpp:252] Update Param for module: amp_locomotion_run
+[11-17 05:59:02.429709] [info] [T-4494] [module_scheduler.cpp:252] Update Param for module: amp_locomotion_run_fallen_portal_collect
+[11-17 05:59:02.429786] [info] [T-4494] [module_scheduler.cpp:252] Update Param for module: amp_locomotion_run_fallen_portal_publish
+[11-17 05:59:02.429808] [info] [T-4494] [module_scheduler.cpp:252] Update Param for module: amp_locomotion_run_v2
+[11-17 05:59:02.507372] [info] [T-4494] [module_scheduler.cpp:252] Update Param for module: amp_locomotion_run_v2_fallen_portal_collect
+[11-17 05:59:02.507487] [info] [T-4494] [module_scheduler.cpp:252] Update Param for module: amp_locomotion_run_v2_fallen_portal_publish
+[11-17 05:59:02.507512] [info] [T-4494] [module_scheduler.cpp:252] Update Param for module: command_manager
+[11-17 05:59:02.507625] [info] [T-4494] [module_scheduler.cpp:252] Update Param for module: commander1
+[11-17 05:59:02.507676] [info] [T-4494] [module_scheduler.cpp:252] Update Param for module: common_legged_ekf
+[11-17 05:59:02.507784] [info] [T-4494] [config_manager.hpp:17] Get File Contents: file = /opt/booster/Gait/configs/K1/config.toml
+[11-17 05:59:02.514444] [info] [T-4494] [module_scheduler.cpp:252] Update Param for module: contact_probability_portal_collect
+[11-17 05:59:02.514492] [info] [T-4494] [module_scheduler.cpp:252] Update Param for module: contact_probability_portal_publish
+[11-17 05:59:02.514512] [info] [T-4494] [module_scheduler.cpp:252] Update Param for module: custom_traj
+[11-17 05:59:02.514600] [info] [T-4494] [module_scheduler.cpp:252] Update Param for module: custom_traj_finished_portal_collect
+[11-17 05:59:02.514625] [info] [T-4494] [module_scheduler.cpp:252] Update Param for module: custom_traj_finished_portal_publish
+[11-17 05:59:02.514643] [info] [T-4494] [module_scheduler.cpp:252] Update Param for module: damping_mode
+[11-17 05:59:02.514664] [info] [T-4494] [module_scheduler.cpp:252] Update Param for module: dcm_mode_portal_collect
+[11-17 05:59:02.514683] [info] [T-4494] [module_scheduler.cpp:252] Update Param for module: dcm_mode_portal_publish
+[11-17 05:59:02.514700] [info] [T-4494] [module_scheduler.cpp:252] Update Param for module: dcm_planner
+[11-17 05:59:02.514887] [info] [T-4494] [module_scheduler.cpp:252] Update Param for module: dcm_planner_wbc_convert
+[11-17 05:59:02.514954] [info] [T-4494] [module_scheduler.cpp:252] Update Param for module: dcm_pvt
+[11-17 05:59:02.520003] [info] [T-4494] [module_scheduler.cpp:252] Update Param for module: dcm_wbc_common
+[11-17 05:59:02.520103] [info] [T-4494] [config_manager.hpp:17] Get File Contents: file = /opt/booster/Gait/configs/K1/config.toml
+[11-17 05:59:02.526874] [info] [T-4494] [module_scheduler.cpp:252] Update Param for module: debugging_mode
+[11-17 05:59:02.526928] [info] [T-4494] [module_scheduler.cpp:252] Update Param for module: fall_down_recovery
+[11-17 05:59:02.526993] [info] [T-4494] [module_scheduler.cpp:252] Update Param for module: fdr_state_portal_collect
+[11-17 05:59:02.527018] [info] [T-4494] [module_scheduler.cpp:252] Update Param for module: fdr_state_portal_publish
+[11-17 05:59:02.527037] [info] [T-4494] [module_scheduler.cpp:252] Update Param for module: hand_direct_command_planner
+[11-17 05:59:02.532057] [info] [T-4494] [module_scheduler.cpp:252] Update Param for module: hand_direct_command_portal_collect
+[11-17 05:59:02.532107] [info] [T-4494] [module_scheduler.cpp:252] Update Param for module: hand_direct_command_portal_publish
+[11-17 05:59:02.532129] [info] [T-4494] [module_scheduler.cpp:252] Update Param for module: hand_planner
+[11-17 05:59:02.532563] [info] [T-4494] [module_scheduler.cpp:252] Update Param for module: intercept_motor_cmd
+[11-17 05:59:02.533295] [info] [T-4494] [module_scheduler.cpp:252] Update Param for module: is_recovery_avalible_portal_collect
+[11-17 05:59:02.533387] [info] [T-4494] [module_scheduler.cpp:252] Update Param for module: is_recovery_avalible_portal_publish
+[11-17 05:59:02.533413] [info] [T-4494] [module_scheduler.cpp:252] Update Param for module: joint_map_input
+[11-17 05:59:02.533445] [info] [T-4494] [module_scheduler.cpp:252] Update Param for module: joint_map_output
+[11-17 05:59:02.533471] [info] [T-4494] [module_scheduler.cpp:252] Update Param for module: legged_estimate_convert
+[11-17 05:59:02.533546] [info] [T-4494] [config_manager.hpp:17] Get File Contents: file = /opt/booster/Gait/configs/K1/config.toml
+[11-17 05:59:02.534763] [info] [T-4494] [module_scheduler.cpp:252] Update Param for module: lion_dance_commander1
+[11-17 05:59:02.534820] [info] [T-4494] [module_scheduler.cpp:252] Update Param for module: odom_estimator
+[11-17 05:59:02.535432] [info] [T-4494] [:] [UrdfParser] Parsed 26 links, 22 joints from K1
+[11-17 05:59:02.535494] [info] [T-4494] [:] [FK] Trunk link: world (index 0)
+[11-17 05:59:02.535516] [info] [T-4494] [:] [FK] Loaded 22 joints for FK
+[11-17 05:59:02.542210] [info] [T-4494] [:] [StlLoader] Loaded Left_Foot: 44895 triangles, 134685 vertices
+[11-17 05:59:02.548272] [info] [T-4494] [:] [StlLoader] Loaded Right_Foot: 44918 triangles, 134754 vertices
+[11-17 05:59:02.548818] [info] [T-4494] [module_scheduler.cpp:252] Update Param for module: parallel_input_switch
+[11-17 05:59:02.548858] [info] [T-4494] [module_scheduler.cpp:252] Update Param for module: parallel_mech_input
+[11-17 05:59:02.548934] [info] [T-4494] [module_scheduler.cpp:252] Update Param for module: parallel_mech_output
+[11-17 05:59:02.548970] [info] [T-4494] [module_scheduler.cpp:252] Update Param for module: planner_pvt_switch
+[11-17 05:59:02.548990] [info] [T-4494] [module_scheduler.cpp:252] Update Param for module: planner_pvt_switch_parallel
+[11-17 05:59:02.549008] [info] [T-4494] [module_scheduler.cpp:252] Update Param for module: publisher
+[11-17 05:59:02.549060] [info] [T-4494] [motion_state_publisher.cpp:289] read head_point from param dict: 0.0613 0 0.108
+[11-17 05:59:02.554343] [info] [T-4494] [motion_state_publisher.cpp:77] [ros, imu, jointstate],body_frame_id: trunk
+[11-17 05:59:02.556945] [info] [T-4494] [:] String to imu typehipuc_hi13r4n
+[11-17 05:59:02.557006] [info] [T-4494] [robot_config_parser.cpp:50] hand_config not found
+[11-17 05:59:02.557030] [info] [T-4494] [:] String to adc typeadc_monitor
+[11-17 05:59:02.557091] [info] [T-4494] [robot_config_parser.cpp:38] adc_config push adc can 0  id  0 type 0
+[11-17 05:59:02.557117] [warning] [T-4494] [robot_config_parser.cpp:374] net2can_config not found, set the default num 5
+[11-17 05:59:02.557154] [info] [T-4494] [yaml_parser.h:63] Missing key: fb_current_per_cnt. Using default.
+[11-17 05:59:02.557176] [info] [T-4494] [yaml_parser.h:63] Missing key: fb_vel_per_cnt. Using default.
+[11-17 05:59:02.557195] [info] [T-4494] [yaml_parser.h:63] Missing key: cmd_vel_per_cnt. Using default.
+[11-17 05:59:02.557319] [info] [T-4494] [yaml_parser.h:63] Missing key: pos_p. Using default.
+[11-17 05:59:02.557346] [info] [T-4494] [yaml_parser.h:63] Missing key: pos_i. Using default.
+[11-17 05:59:02.557367] [info] [T-4494] [yaml_parser.h:63] Missing key: pos_d. Using default.
+[11-17 05:59:02.557420] [info] [T-4494] [yaml_parser.h:63] Missing key: motor_uid. Using default.
+[11-17 05:59:02.557447] [info] [T-4494] [yaml_parser.h:63] Missing key: motor_subtype. Using default.
+[11-17 05:59:02.557469] [info] [T-4494] [yaml_parser.h:63] Missing key: canfd. Using default.
+[11-17 05:59:02.557532] [info] [T-4494] [yaml_parser.h:63] Missing key: fb_current_per_cnt. Using default.
+[11-17 05:59:02.557561] [info] [T-4494] [yaml_parser.h:63] Missing key: fb_vel_per_cnt. Using default.
+[11-17 05:59:02.557582] [info] [T-4494] [yaml_parser.h:63] Missing key: cmd_vel_per_cnt. Using default.
+[11-17 05:59:02.557606] [info] [T-4494] [yaml_parser.h:63] Missing key: pos_p. Using default.
+[11-17 05:59:02.557661] [info] [T-4494] [yaml_parser.h:63] Missing key: pos_i. Using default.
+[11-17 05:59:02.557685] [info] [T-4494] [yaml_parser.h:63] Missing key: pos_d. Using default.
+[11-17 05:59:02.557706] [info] [T-4494] [yaml_parser.h:63] Missing key: motor_uid. Using default.
+[11-17 05:59:02.557728] [info] [T-4494] [yaml_parser.h:63] Missing key: motor_subtype. Using default.
+[11-17 05:59:02.557774] [info] [T-4494] [yaml_parser.h:63] Missing key: canfd. Using default.
+[11-17 05:59:02.557808] [info] [T-4494] [yaml_parser.h:63] Missing key: fb_current_per_cnt. Using default.
+[11-17 05:59:02.557831] [info] [T-4494] [yaml_parser.h:63] Missing key: fb_vel_per_cnt. Using default.
+[11-17 05:59:02.557850] [info] [T-4494] [yaml_parser.h:63] Missing key: cmd_vel_per_cnt. Using default.
+[11-17 05:59:02.557873] [info] [T-4494] [yaml_parser.h:63] Missing key: pos_p. Using default.
+[11-17 05:59:02.557891] [info] [T-4494] [yaml_parser.h:63] Missing key: pos_i. Using default.
+[11-17 05:59:02.557909] [info] [T-4494] [yaml_parser.h:63] Missing key: pos_d. Using default.
+[11-17 05:59:02.557928] [info] [T-4494] [yaml_parser.h:63] Missing key: motor_uid. Using default.
+[11-17 05:59:02.557947] [info] [T-4494] [yaml_parser.h:63] Missing key: motor_model. Using default.
+[11-17 05:59:02.557965] [info] [T-4494] [yaml_parser.h:63] Missing key: motor_subtype. Using default.
+[11-17 05:59:02.558016] [info] [T-4494] [yaml_parser.h:63] Missing key: canfd. Using default.
+[11-17 05:59:02.558050] [info] [T-4494] [yaml_parser.h:63] Missing key: fb_current_per_cnt. Using default.
+[11-17 05:59:02.558072] [info] [T-4494] [yaml_parser.h:63] Missing key: fb_vel_per_cnt. Using default.
+[11-17 05:59:02.558112] [info] [T-4494] [yaml_parser.h:63] Missing key: cmd_vel_per_cnt. Using default.
+[11-17 05:59:02.558144] [info] [T-4494] [yaml_parser.h:63] Missing key: pos_p. Using default.
+[11-17 05:59:02.558168] [info] [T-4494] [yaml_parser.h:63] Missing key: pos_i. Using default.
+[11-17 05:59:02.558188] [info] [T-4494] [yaml_parser.h:63] Missing key: pos_d. Using default.
+[11-17 05:59:02.558206] [info] [T-4494] [yaml_parser.h:63] Missing key: motor_uid. Using default.
+[11-17 05:59:02.558226] [info] [T-4494] [yaml_parser.h:63] Missing key: motor_model. Using default.
+[11-17 05:59:02.558244] [info] [T-4494] [yaml_parser.h:63] Missing key: motor_subtype. Using default.
+[11-17 05:59:02.558262] [info] [T-4494] [yaml_parser.h:63] Missing key: canfd. Using default.
+[11-17 05:59:02.558288] [info] [T-4494] [yaml_parser.h:63] Missing key: fb_current_per_cnt. Using default.
+[11-17 05:59:02.558307] [info] [T-4494] [yaml_parser.h:63] Missing key: fb_vel_per_cnt. Using default.
+[11-17 05:59:02.558325] [info] [T-4494] [yaml_parser.h:63] Missing key: cmd_vel_per_cnt. Using default.
+[11-17 05:59:02.558346] [info] [T-4494] [yaml_parser.h:63] Missing key: pos_p. Using default.
+[11-17 05:59:02.558386] [info] [T-4494] [yaml_parser.h:63] Missing key: pos_i. Using default.
+[11-17 05:59:02.558404] [info] [T-4494] [yaml_parser.h:63] Missing key: pos_d. Using default.
+[11-17 05:59:02.559111] [info] [T-4494] [yaml_parser.h:63] Missing key: motor_uid. Using default.
+[11-17 05:59:02.559144] [info] [T-4494] [yaml_parser.h:63] Missing key: motor_model. Using default.
+[11-17 05:59:02.559165] [info] [T-4494] [yaml_parser.h:63] Missing key: motor_subtype. Using default.
+[11-17 05:59:02.559183] [info] [T-4494] [yaml_parser.h:63] Missing key: canfd. Using default.
+[11-17 05:59:02.559216] [info] [T-4494] [yaml_parser.h:63] Missing key: fb_current_per_cnt. Using default.
+[11-17 05:59:02.559236] [info] [T-4494] [yaml_parser.h:63] Missing key: fb_vel_per_cnt. Using default.
+[11-17 05:59:02.559255] [info] [T-4494] [yaml_parser.h:63] Missing key: cmd_vel_per_cnt. Using default.
+[11-17 05:59:02.559278] [info] [T-4494] [yaml_parser.h:63] Missing key: pos_p. Using default.
+[11-17 05:59:02.559296] [info] [T-4494] [yaml_parser.h:63] Missing key: pos_i. Using default.
+[11-17 05:59:02.559349] [info] [T-4494] [yaml_parser.h:63] Missing key: pos_d. Using default.
+[11-17 05:59:02.559378] [info] [T-4494] [yaml_parser.h:63] Missing key: motor_uid. Using default.
+[11-17 05:59:02.559401] [info] [T-4494] [yaml_parser.h:63] Missing key: motor_model. Using default.
+[11-17 05:59:02.559421] [info] [T-4494] [yaml_parser.h:63] Missing key: motor_subtype. Using default.
+[11-17 05:59:02.559499] [info] [T-4494] [yaml_parser.h:63] Missing key: canfd. Using default.
+[11-17 05:59:02.559581] [info] [T-4494] [yaml_parser.h:63] Missing key: fb_current_per_cnt. Using default.
+[11-17 05:59:02.559608] [info] [T-4494] [yaml_parser.h:63] Missing key: fb_vel_per_cnt. Using default.
+[11-17 05:59:02.559629] [info] [T-4494] [yaml_parser.h:63] Missing key: cmd_vel_per_cnt. Using default.
+[11-17 05:59:02.560096] [info] [T-4494] [yaml_parser.h:63] Missing key: pos_p. Using default.
+[11-17 05:59:02.560124] [info] [T-4494] [yaml_parser.h:63] Missing key: pos_i. Using default.
+[11-17 05:59:02.560143] [info] [T-4494] [yaml_parser.h:63] Missing key: pos_d. Using default.
+[11-17 05:59:02.560191] [info] [T-4494] [yaml_parser.h:63] Missing key: motor_uid. Using default.
+[11-17 05:59:02.560215] [info] [T-4494] [yaml_parser.h:63] Missing key: motor_model. Using default.
+[11-17 05:59:02.560234] [info] [T-4494] [yaml_parser.h:63] Missing key: motor_subtype. Using default.
+[11-17 05:59:02.560253] [info] [T-4494] [yaml_parser.h:63] Missing key: canfd. Using default.
+[11-17 05:59:02.560281] [info] [T-4494] [yaml_parser.h:63] Missing key: fb_current_per_cnt. Using default.
+[11-17 05:59:02.560302] [info] [T-4494] [yaml_parser.h:63] Missing key: fb_vel_per_cnt. Using default.
+[11-17 05:59:02.560320] [info] [T-4494] [yaml_parser.h:63] Missing key: cmd_vel_per_cnt. Using default.
+[11-17 05:59:02.560342] [info] [T-4494] [yaml_parser.h:63] Missing key: pos_p. Using default.
+[11-17 05:59:02.560360] [info] [T-4494] [yaml_parser.h:63] Missing key: pos_i. Using default.
+[11-17 05:59:02.560378] [info] [T-4494] [yaml_parser.h:63] Missing key: pos_d. Using default.
+[11-17 05:59:02.560396] [info] [T-4494] [yaml_parser.h:63] Missing key: motor_uid. Using default.
+[11-17 05:59:02.560415] [info] [T-4494] [yaml_parser.h:63] Missing key: motor_model. Using default.
+[11-17 05:59:02.560433] [info] [T-4494] [yaml_parser.h:63] Missing key: motor_subtype. Using default.
+[11-17 05:59:02.560452] [info] [T-4494] [yaml_parser.h:63] Missing key: canfd. Using default.
+[11-17 05:59:02.560480] [info] [T-4494] [yaml_parser.h:63] Missing key: fb_current_per_cnt. Using default.
+[11-17 05:59:02.560499] [info] [T-4494] [yaml_parser.h:63] Missing key: fb_vel_per_cnt. Using default.
+[11-17 05:59:02.560517] [info] [T-4494] [yaml_parser.h:63] Missing key: cmd_vel_per_cnt. Using default.
+[11-17 05:59:02.560560] [info] [T-4494] [yaml_parser.h:63] Missing key: pos_p. Using default.
+[11-17 05:59:02.560579] [info] [T-4494] [yaml_parser.h:63] Missing key: pos_i. Using default.
+[11-17 05:59:02.560596] [info] [T-4494] [yaml_parser.h:63] Missing key: pos_d. Using default.
+[11-17 05:59:02.560614] [info] [T-4494] [yaml_parser.h:63] Missing key: motor_uid. Using default.
+[11-17 05:59:02.560633] [info] [T-4494] [yaml_parser.h:63] Missing key: motor_model. Using default.
+[11-17 05:59:02.560681] [info] [T-4494] [yaml_parser.h:63] Missing key: motor_subtype. Using default.
+[11-17 05:59:02.560700] [info] [T-4494] [yaml_parser.h:63] Missing key: canfd. Using default.
+[11-17 05:59:02.560891] [info] [T-4494] [yaml_parser.h:63] Missing key: fb_current_per_cnt. Using default.
+[11-17 05:59:02.560925] [info] [T-4494] [yaml_parser.h:63] Missing key: fb_vel_per_cnt. Using default.
+[11-17 05:59:02.560950] [info] [T-4494] [yaml_parser.h:63] Missing key: cmd_vel_per_cnt. Using default.
+[11-17 05:59:02.560978] [info] [T-4494] [yaml_parser.h:63] Missing key: pos_p. Using default.
+[11-17 05:59:02.560999] [info] [T-4494] [yaml_parser.h:63] Missing key: pos_i. Using default.
+[11-17 05:59:02.561018] [info] [T-4494] [yaml_parser.h:63] Missing key: pos_d. Using default.
+[11-17 05:59:02.561065] [info] [T-4494] [yaml_parser.h:63] Missing key: motor_uid. Using default.
+[11-17 05:59:02.561087] [info] [T-4494] [yaml_parser.h:63] Missing key: motor_model. Using default.
+[11-17 05:59:02.561105] [info] [T-4494] [yaml_parser.h:63] Missing key: motor_subtype. Using default.
+[11-17 05:59:02.561124] [info] [T-4494] [yaml_parser.h:63] Missing key: canfd. Using default.
+[11-17 05:59:02.561154] [info] [T-4494] [yaml_parser.h:63] Missing key: fb_current_per_cnt. Using default.
+[11-17 05:59:02.561175] [info] [T-4494] [yaml_parser.h:63] Missing key: fb_vel_per_cnt. Using default.
+[11-17 05:59:02.561193] [info] [T-4494] [yaml_parser.h:63] Missing key: cmd_vel_per_cnt. Using default.
+[11-17 05:59:02.561216] [info] [T-4494] [yaml_parser.h:63] Missing key: pos_p. Using default.
+[11-17 05:59:02.561235] [info] [T-4494] [yaml_parser.h:63] Missing key: pos_i. Using default.
+[11-17 05:59:02.561253] [info] [T-4494] [yaml_parser.h:63] Missing key: pos_d. Using default.
+[11-17 05:59:02.561274] [info] [T-4494] [yaml_parser.h:63] Missing key: motor_subtype. Using default.
+[11-17 05:59:02.561292] [info] [T-4494] [yaml_parser.h:63] Missing key: canfd. Using default.
+[11-17 05:59:02.561319] [info] [T-4494] [yaml_parser.h:63] Missing key: fb_current_per_cnt. Using default.
+[11-17 05:59:02.561339] [info] [T-4494] [yaml_parser.h:63] Missing key: fb_vel_per_cnt. Using default.
+[11-17 05:59:02.561358] [info] [T-4494] [yaml_parser.h:63] Missing key: cmd_vel_per_cnt. Using default.
+[11-17 05:59:02.561415] [info] [T-4494] [yaml_parser.h:63] Missing key: pos_p. Using default.
+[11-17 05:59:02.561436] [info] [T-4494] [yaml_parser.h:63] Missing key: pos_i. Using default.
+[11-17 05:59:02.561455] [info] [T-4494] [yaml_parser.h:63] Missing key: pos_d. Using default.
+[11-17 05:59:02.561477] [info] [T-4494] [yaml_parser.h:63] Missing key: motor_subtype. Using default.
+[11-17 05:59:02.561526] [info] [T-4494] [yaml_parser.h:63] Missing key: canfd. Using default.
+[11-17 05:59:02.561562] [info] [T-4494] [yaml_parser.h:63] Missing key: fb_current_per_cnt. Using default.
+[11-17 05:59:02.561584] [info] [T-4494] [yaml_parser.h:63] Missing key: fb_vel_per_cnt. Using default.
+[11-17 05:59:02.561650] [info] [T-4494] [yaml_parser.h:63] Missing key: cmd_vel_per_cnt. Using default.
+[11-17 05:59:02.561678] [info] [T-4494] [yaml_parser.h:63] Missing key: pos_p. Using default.
+[11-17 05:59:02.561698] [info] [T-4494] [yaml_parser.h:63] Missing key: pos_i. Using default.
+[11-17 05:59:02.561716] [info] [T-4494] [yaml_parser.h:63] Missing key: pos_d. Using default.
+[11-17 05:59:02.561780] [info] [T-4494] [yaml_parser.h:63] Missing key: motor_subtype. Using default.
+[11-17 05:59:02.561802] [info] [T-4494] [yaml_parser.h:63] Missing key: canfd. Using default.
+[11-17 05:59:02.561835] [info] [T-4494] [yaml_parser.h:63] Missing key: fb_current_per_cnt. Using default.
+[11-17 05:59:02.561857] [info] [T-4494] [yaml_parser.h:63] Missing key: fb_vel_per_cnt. Using default.
+[11-17 05:59:02.561877] [info] [T-4494] [yaml_parser.h:63] Missing key: cmd_vel_per_cnt. Using default.
+[11-17 05:59:02.561900] [info] [T-4494] [yaml_parser.h:63] Missing key: pos_p. Using default.
+[11-17 05:59:02.561918] [info] [T-4494] [yaml_parser.h:63] Missing key: pos_i. Using default.
+[11-17 05:59:02.561995] [info] [T-4494] [yaml_parser.h:63] Missing key: pos_d. Using default.
+[11-17 05:59:02.562021] [info] [T-4494] [yaml_parser.h:63] Missing key: motor_subtype. Using default.
+[11-17 05:59:02.562041] [info] [T-4494] [yaml_parser.h:63] Missing key: canfd. Using default.
+[11-17 05:59:02.562101] [info] [T-4494] [yaml_parser.h:63] Missing key: fb_current_per_cnt. Using default.
+[11-17 05:59:02.562124] [info] [T-4494] [yaml_parser.h:63] Missing key: fb_vel_per_cnt. Using default.
+[11-17 05:59:02.562144] [info] [T-4494] [yaml_parser.h:63] Missing key: cmd_vel_per_cnt. Using default.
+[11-17 05:59:02.562168] [info] [T-4494] [yaml_parser.h:63] Missing key: pos_p. Using default.
+[11-17 05:59:02.562218] [info] [T-4494] [yaml_parser.h:63] Missing key: pos_i. Using default.
+[11-17 05:59:02.562244] [info] [T-4494] [yaml_parser.h:63] Missing key: pos_d. Using default.
+[11-17 05:59:02.562269] [info] [T-4494] [yaml_parser.h:63] Missing key: motor_subtype. Using default.
+[11-17 05:59:02.562288] [info] [T-4494] [yaml_parser.h:63] Missing key: canfd. Using default.
+[11-17 05:59:02.562319] [info] [T-4494] [yaml_parser.h:63] Missing key: fb_current_per_cnt. Using default.
+[11-17 05:59:02.562340] [info] [T-4494] [yaml_parser.h:63] Missing key: fb_vel_per_cnt. Using default.
+[11-17 05:59:02.562359] [info] [T-4494] [yaml_parser.h:63] Missing key: cmd_vel_per_cnt. Using default.
+[11-17 05:59:02.562382] [info] [T-4494] [yaml_parser.h:63] Missing key: pos_p. Using default.
+[11-17 05:59:02.562400] [info] [T-4494] [yaml_parser.h:63] Missing key: pos_i. Using default.
+[11-17 05:59:02.562419] [info] [T-4494] [yaml_parser.h:63] Missing key: pos_d. Using default.
+[11-17 05:59:02.562440] [info] [T-4494] [yaml_parser.h:63] Missing key: motor_subtype. Using default.
+[11-17 05:59:02.562458] [info] [T-4494] [yaml_parser.h:63] Missing key: canfd. Using default.
+[11-17 05:59:02.562487] [info] [T-4494] [yaml_parser.h:63] Missing key: fb_current_per_cnt. Using default.
+[11-17 05:59:02.562507] [info] [T-4494] [yaml_parser.h:63] Missing key: fb_vel_per_cnt. Using default.
+[11-17 05:59:02.562525] [info] [T-4494] [yaml_parser.h:63] Missing key: cmd_vel_per_cnt. Using default.
+[11-17 05:59:02.562548] [info] [T-4494] [yaml_parser.h:63] Missing key: pos_p. Using default.
+[11-17 05:59:02.562566] [info] [T-4494] [yaml_parser.h:63] Missing key: pos_i. Using default.
+[11-17 05:59:02.562585] [info] [T-4494] [yaml_parser.h:63] Missing key: pos_d. Using default.
+[11-17 05:59:02.562606] [info] [T-4494] [yaml_parser.h:63] Missing key: motor_subtype. Using default.
+[11-17 05:59:02.562625] [info] [T-4494] [yaml_parser.h:63] Missing key: canfd. Using default.
+[11-17 05:59:02.562655] [info] [T-4494] [yaml_parser.h:63] Missing key: fb_current_per_cnt. Using default.
+[11-17 05:59:02.562675] [info] [T-4494] [yaml_parser.h:63] Missing key: fb_vel_per_cnt. Using default.
+[11-17 05:59:02.562716] [info] [T-4494] [yaml_parser.h:63] Missing key: cmd_vel_per_cnt. Using default.
+[11-17 05:59:02.562893] [info] [T-4494] [yaml_parser.h:63] Missing key: pos_p. Using default.
+[11-17 05:59:02.562925] [info] [T-4494] [yaml_parser.h:63] Missing key: pos_i. Using default.
+[11-17 05:59:02.562946] [info] [T-4494] [yaml_parser.h:63] Missing key: pos_d. Using default.
+[11-17 05:59:02.562968] [info] [T-4494] [yaml_parser.h:63] Missing key: motor_subtype. Using default.
+[11-17 05:59:02.562987] [info] [T-4494] [yaml_parser.h:63] Missing key: canfd. Using default.
+[11-17 05:59:02.563020] [info] [T-4494] [yaml_parser.h:63] Missing key: fb_current_per_cnt. Using default.
+[11-17 05:59:02.563041] [info] [T-4494] [yaml_parser.h:63] Missing key: fb_vel_per_cnt. Using default.
+[11-17 05:59:02.563060] [info] [T-4494] [yaml_parser.h:63] Missing key: cmd_vel_per_cnt. Using default.
+[11-17 05:59:02.563113] [info] [T-4494] [yaml_parser.h:63] Missing key: pos_p. Using default.
+[11-17 05:59:02.563137] [info] [T-4494] [yaml_parser.h:63] Missing key: pos_i. Using default.
+[11-17 05:59:02.563157] [info] [T-4494] [yaml_parser.h:63] Missing key: pos_d. Using default.
+[11-17 05:59:02.563201] [info] [T-4494] [yaml_parser.h:63] Missing key: motor_subtype. Using default.
+[11-17 05:59:02.563222] [info] [T-4494] [yaml_parser.h:63] Missing key: canfd. Using default.
+[11-17 05:59:02.563251] [info] [T-4494] [yaml_parser.h:63] Missing key: fb_current_per_cnt. Using default.
+[11-17 05:59:02.563272] [info] [T-4494] [yaml_parser.h:63] Missing key: fb_vel_per_cnt. Using default.
+[11-17 05:59:02.563316] [info] [T-4494] [yaml_parser.h:63] Missing key: cmd_vel_per_cnt. Using default.
+[11-17 05:59:02.563351] [info] [T-4494] [yaml_parser.h:63] Missing key: pos_p. Using default.
+[11-17 05:59:02.563373] [info] [T-4494] [yaml_parser.h:63] Missing key: pos_i. Using default.
+[11-17 05:59:02.563393] [info] [T-4494] [yaml_parser.h:63] Missing key: pos_d. Using default.
+[11-17 05:59:02.563445] [info] [T-4494] [yaml_parser.h:63] Missing key: motor_subtype. Using default.
+[11-17 05:59:02.563468] [info] [T-4494] [yaml_parser.h:63] Missing key: canfd. Using default.
+[11-17 05:59:02.563504] [info] [T-4494] [yaml_parser.h:63] Missing key: fb_current_per_cnt. Using default.
+[11-17 05:59:02.563595] [info] [T-4494] [yaml_parser.h:63] Missing key: fb_vel_per_cnt. Using default.
+[11-17 05:59:02.563624] [info] [T-4494] [yaml_parser.h:63] Missing key: cmd_vel_per_cnt. Using default.
+[11-17 05:59:02.563694] [info] [T-4494] [yaml_parser.h:63] Missing key: pos_p. Using default.
+[11-17 05:59:02.563720] [info] [T-4494] [yaml_parser.h:63] Missing key: pos_i. Using default.
+[11-17 05:59:02.563741] [info] [T-4494] [yaml_parser.h:63] Missing key: pos_d. Using default.
+[11-17 05:59:02.563822] [info] [T-4494] [yaml_parser.h:63] Missing key: motor_subtype. Using default.
+[11-17 05:59:02.563846] [info] [T-4494] [yaml_parser.h:63] Missing key: canfd. Using default.
+[11-17 05:59:02.563879] [info] [T-4494] [yaml_parser.h:63] Missing key: fb_current_per_cnt. Using default.
+[11-17 05:59:02.563901] [info] [T-4494] [yaml_parser.h:63] Missing key: fb_vel_per_cnt. Using default.
+[11-17 05:59:02.563920] [info] [T-4494] [yaml_parser.h:63] Missing key: cmd_vel_per_cnt. Using default.
+[11-17 05:59:02.563943] [info] [T-4494] [yaml_parser.h:63] Missing key: pos_p. Using default.
+[11-17 05:59:02.563961] [info] [T-4494] [yaml_parser.h:63] Missing key: pos_i. Using default.
+[11-17 05:59:02.563980] [info] [T-4494] [yaml_parser.h:63] Missing key: pos_d. Using default.
+[11-17 05:59:02.564038] [info] [T-4494] [yaml_parser.h:63] Missing key: motor_subtype. Using default.
+[11-17 05:59:02.564060] [info] [T-4494] [yaml_parser.h:63] Missing key: canfd. Using default.
+[11-17 05:59:02.564081] [info] [T-4494] [robot_config_parser.cpp:327] joint mapping size = 7, max_can_channel_num = 9
+[11-17 05:59:02.564129] [info] [T-4494] [:] String to battery typebaifan
+[11-17 05:59:02.564168] [info] [T-4494] [:] String to joystick typeJ1
+[11-17 05:59:02.564200] [info] [T-4494] [robot_config_parser.cpp:339] Robot run cycle 2000
+[11-17 05:59:02.564245] [info] [T-4494] [robot_config_parser.cpp:364] RobotConfigParser::Parse()
+[11-17 05:59:02.564278] [info] [T-4494] [motion_state_publisher.cpp:374] robot config parsed, joint size = 22
+[11-17 05:59:02.565154] [info] [T-4494] [motion_state_publisher.cpp:414] Camera extrinsics loaded successfully from YAML.
+[11-17 05:59:02.576563] [info] [T-4494] [:] ChannelSubscriber::InitChannel: setting reliability: 0, queue_capacity: 64
+[11-17 05:59:02.579969] [info] [T-4494] [module_scheduler.cpp:252] Update Param for module: rl_locomotion_old
+[11-17 05:59:02.634829] [info] [T-4494] [rma_run_body_control_k1_module.cpp:203] Initialized fix_arm_position_ from config: 0
+[11-17 05:59:02.634913] [info] [T-4494] [rma_run_body_control_k1_module.cpp:226] Fixed arm position loaded but disabled. Can be toggled at runtime. Left arm: [-0.711149  -1.17624  0.136596  -2.32278], Right arm: [-0.816168   1.37621  0.408907   2.21508]
+[11-17 05:59:02.634974] [info] [T-4494] [rma_run_body_control_k1_module.cpp:231] Arm interpolation duration: 1 seconds
+[11-17 05:59:02.635023] [info] [T-4494] [module_scheduler.cpp:252] Update Param for module: rl_locomotion_old_fallen_portal_collect
+[11-17 05:59:02.635108] [info] [T-4494] [module_scheduler.cpp:252] Update Param for module: rl_locomotion_old_fallen_portal_publish
+[11-17 05:59:02.635132] [info] [T-4494] [module_scheduler.cpp:252] Update Param for module: rl_locomotion_run
+[11-17 05:59:02.755671] [info] [T-4494] [rma_amp_lab_leg_body_control_k1.cpp:577] Initialized fix_arm_position_ from config: 0
+[11-17 05:59:02.755777] [info] [T-4494] [rma_amp_lab_leg_body_control_k1.cpp:600] Fixed arm position loaded but disabled. Can be toggled at runtime. Left arm: [-0.816168  -1.37621  0.408907  -2.21508], Right arm: [-0.816168   1.37621  0.408907   2.21508]
+[11-17 05:59:02.755803] [info] [T-4494] [rma_amp_lab_leg_body_control_k1.cpp:605] Arm interpolation duration: 1 seconds
+[11-17 05:59:02.761096] [info] [T-4494] [module_scheduler.cpp:252] Update Param for module: rl_locomotion_run_fallen_portal_collect
+[11-17 05:59:02.761145] [info] [T-4494] [module_scheduler.cpp:252] Update Param for module: rl_locomotion_run_fallen_portal_publish
+[11-17 05:59:02.761167] [info] [T-4494] [module_scheduler.cpp:252] Update Param for module: rl_traj_fdr
+[11-17 05:59:02.826579] [info] [T-4494] [module_scheduler.cpp:252] Update Param for module: rl_traj_fdr_bmm
+[11-17 05:59:02.854347] [info] [T-4494] [module_scheduler.cpp:252] Update Param for module: rl_traj_fdr_state_portal_collect
+[11-17 05:59:02.854408] [info] [T-4494] [module_scheduler.cpp:252] Update Param for module: rl_traj_fdr_state_portal_publish
+[11-17 05:59:02.854431] [info] [T-4494] [module_scheduler.cpp:252] Update Param for module: robot_state_manager
+[11-17 05:59:02.854475] [info] [T-4494] [mode.hpp:266] Mode: DampingMode registered body controls:
+[11-17 05:59:02.854495] [info] [T-4494] [mode.hpp:268] DampingBodyControl
+[11-17 05:59:02.854523] [info] [T-4494] [mode.hpp:266] Mode: PrepareMode registered body controls:
+[11-17 05:59:02.854541] [info] [T-4494] [mode.hpp:268] TrajTrackBodyControl
+[11-17 05:59:02.854559] [info] [T-4494] [mode.hpp:268] PrepareBodyControl
+[11-17 05:59:02.854587] [warning] [T-4494] [mode.hpp:50] Not exist body control registered in mode: BoosterAgentMode
+[11-17 05:59:02.854606] [info] [T-4494] [mode.hpp:266] Mode: BoosterAgentMode registered body controls:
+[11-17 05:59:02.854623] [info] [T-4494] [mode.hpp:268] VisualKickV1BodyControl
+[11-17 05:59:02.854640] [info] [T-4494] [mode.hpp:268] LionDancePrepareBodyControl
+[11-17 05:59:02.854657] [info] [T-4494] [mode.hpp:268] AMPGaitBodyControlV2
+[11-17 05:59:02.854853] [info] [T-4494] [mode.hpp:268] AMPGaitBodyControl
+[11-17 05:59:02.854881] [info] [T-4494] [mode.hpp:268] NestedTrajectoryBodyControl
+[11-17 05:59:02.854902] [info] [T-4494] [mode.hpp:268] TrajTrackBodyControlBmm
+[11-17 05:59:02.854921] [info] [T-4494] [mode.hpp:268] OldGaitBodyControl
+[11-17 05:59:02.854939] [info] [T-4494] [mode.hpp:268] TrajTrackBodyControl
+[11-17 05:59:02.854957] [info] [T-4494] [mode.hpp:268] VisualKickBodyControl
+[11-17 05:59:02.854996] [info] [T-4494] [mode.hpp:268] FallDownRecoveryBmm
+[11-17 05:59:02.855013] [info] [T-4494] [mode.hpp:268] FallDownRecovery
+[11-17 05:59:02.855030] [info] [T-4494] [mode.hpp:268] HumanlikeGaitBodyControl
+[11-17 05:59:02.855048] [info] [T-4494] [booster_modes.hpp:138] wbcgait enable in booster agent mode
+[11-17 05:59:02.855078] [info] [T-4494] [body_control.hpp:229] BodyControl: VisualKickV1BodyControl registered actions:
+[11-17 05:59:02.855121] [info] [T-4494] [body_control.hpp:231]  HeadAction
+[11-17 05:59:02.855150] [info] [T-4494] [body_control.hpp:229] BodyControl: AMPGaitBodyControlV2 registered actions:
+[11-17 05:59:02.855169] [info] [T-4494] [body_control.hpp:231]  HeadAction
+[11-17 05:59:02.855189] [info] [T-4494] [body_control.hpp:229] BodyControl: AMPGaitBodyControl registered actions:
+[11-17 05:59:02.855207] [info] [T-4494] [body_control.hpp:231]  HeadAction
+[11-17 05:59:02.855232] [info] [T-4494] [body_control.hpp:229] BodyControl: OldGaitBodyControl registered actions:
+[11-17 05:59:02.855249] [info] [T-4494] [body_control.hpp:231]  HandEndEffectorAction
+[11-17 05:59:02.855268] [info] [T-4494] [body_control.hpp:231]  UpperBodyCustomControlAction
+[11-17 05:59:02.855370] [info] [T-4494] [body_control.hpp:231]  BipedHandCommandPlannerAction
+[11-17 05:59:02.855395] [info] [T-4494] [body_control.hpp:231]  HeadAction
+[11-17 05:59:02.855413] [info] [T-4494] [body_control.hpp:231]  WaveHandAction
+[11-17 05:59:02.855435] [info] [T-4494] [body_control.hpp:229] BodyControl: VisualKickBodyControl registered actions:
+[11-17 05:59:02.855481] [info] [T-4494] [body_control.hpp:231]  HeadAction
+[11-17 05:59:02.855511] [info] [T-4494] [body_control.hpp:229] BodyControl: HumanlikeGaitBodyControl registered actions:
+[11-17 05:59:02.855531] [info] [T-4494] [body_control.hpp:231]  HandEndEffectorAction
+[11-17 05:59:02.855567] [info] [T-4494] [body_control.hpp:231]  UpperBodyCustomControlAction
+[11-17 05:59:02.855616] [info] [T-4494] [body_control.hpp:231]  BipedHandCommandPlannerAction
+[11-17 05:59:02.855638] [info] [T-4494] [body_control.hpp:231]  HeadAction
+[11-17 05:59:02.855656] [info] [T-4494] [body_control.hpp:231]  WaveHandAction
+[11-17 05:59:02.855676] [info] [T-4494] [mode.hpp:266] Mode: CustomMode registered body controls:
+[11-17 05:59:02.855731] [info] [T-4494] [mode.hpp:268] CustomBodyControl
+[11-17 05:59:02.855757] [info] [T-4494] [mode_manager.cpp:189] Robocup mode enabled
+[11-17 05:59:02.855780] [info] [T-4494] [mode.hpp:266] Mode: RobocupMode registered body controls:
+[11-17 05:59:02.855798] [info] [T-4494] [mode.hpp:268] TrajTrackBodyControlBmm
+[11-17 05:59:02.855815] [info] [T-4494] [mode.hpp:268] VisualKickV1BodyControl
+[11-17 05:59:02.855832] [info] [T-4494] [mode.hpp:268] HumanlikeGaitBodyControl
+[11-17 05:59:02.855849] [info] [T-4494] [mode.hpp:268] FallDownRecoveryBmm
+[11-17 05:59:02.855866] [info] [T-4494] [mode.hpp:268] FallDownRecovery
+[11-17 05:59:02.855883] [info] [T-4494] [mode.hpp:268] VisualKickBodyControl
+[11-17 05:59:02.855901] [info] [T-4494] [booster_modes.hpp:361] wbcgait enable in RobocupMode
+[11-17 05:59:02.855951] [info] [T-4494] [mode_manager.cpp:208] Remote controller disabled, switch to damping mode
+[11-17 05:59:02.855979] [info] [T-4494] [mode_manager.cpp:249] AxisMove watchdog timeout: 500 ms
+[11-17 05:59:02.858320] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.858372] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.858396] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.858418] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.858454] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.858476] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.858497] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.858518] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.858538] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.858559] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.858583] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.858604] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.858624] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.858645] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.858666] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.858687] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.858709] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.858896] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.858927] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.858993] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.859015] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.859037] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.859057] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.859112] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.859137] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.859160] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.859180] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.859200] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.859221] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.859240] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.859260] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.859280] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.859401] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.859428] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.859499] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.859528] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.859585] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.859635] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.859659] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.859681] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.859700] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.859749] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.859774] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.859796] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.859817] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.859837] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.859857] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.859877] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.859897] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.859917] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.859938] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.859996] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.860024] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.860047] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.860096] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.860127] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.860152] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.860175] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.860260] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.860300] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.860324] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.860344] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.860365] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.860385] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.860431] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.860452] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.860472] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.860493] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.860512] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.860533] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.860553] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.860576] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.863026] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.863094] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.863126] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.863152] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.863179] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.863203] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.863227] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.863249] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.863269] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.863290] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.863312] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.863332] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.863352] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.863371] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.863392] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.863449] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.863475] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.863497] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.863518] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.863591] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.863619] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.863698] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.863723] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.863743] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.863763] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.863858] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.863885] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.863906] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.863927] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.863947] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.863967] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.863987] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.864041] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.864066] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.864089] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.864135] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.864164] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.864187] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.864207] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.864228] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.864283] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.864309] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.864331] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.864351] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.864371] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.864391] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.864411] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.864432] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.864452] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.864472] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.864491] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.864511] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.864531] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.864551] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.864571] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.864592] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.864612] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.864632] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.864651] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.864681] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.864703] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.864723] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.864762] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.864945] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.865006] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.865062] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.865089] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.865111] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.865132] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.865151] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.865171] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.865195] [info] [T-4494] [yaml_parser.h:63] Missing key: hold_duration_ms. Using default.
+[11-17 05:59:02.873226] [info] [T-4494] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-17 05:59:02.889020] [warning] [T-4494] [booster_api_msg_server.cpp:95] LowCmd subscriber uses isolated DDS participant
+[11-17 05:59:02.889274] [info] [T-4494] [booster_api_msg_server.cpp:298] LowCmd transport scheduling boost enabled, detailed_stats=0
+[11-17 05:59:02.889322] [info] [T-4494] [:] ChannelSubscriber::InitChannel: setting reliability: 0, queue_capacity: 64
+[11-17 05:59:02.890968] [info] [T-4494] [:] ChannelSubscriber::InitChannel: setting reliability: 0, queue_capacity: 64
+[11-17 05:59:02.915065] [info] [T-4494] [yaml_parser.h:63] Missing key: enable_rt_timeout_injection. Using default.
+[11-17 05:59:02.915120] [warning] [T-4494] [system_settings_parser.cpp:69] Failed to load low battery protection settings, use default settings
+[11-17 05:59:02.915144] [warning] [T-4494] [system_settings_parser.cpp:74] Failed to load joint filter settings, use default settings
+[11-17 05:59:02.915163] [info] [T-4494] [mode_manager.cpp:288] Low battery protection config, enable_low_battery_protection = true
+[11-17 05:59:02.915186] [info] [T-4494] [module_scheduler.cpp:252] Update Param for module: rviz
+[11-17 05:59:02.915779] [info] [T-4494] [module_scheduler.cpp:252] Update Param for module: simulator_in
+[11-17 05:59:02.915836] [info] [T-4494] [module_scheduler.cpp:252] Update Param for module: simulator_out
+[11-17 05:59:02.915870] [info] [T-4494] [rs_sdk_output.cpp:73] Booster SDK Param: is_real_bot = 1
+[11-17 05:59:02.915889] [info] [T-4494] [module_scheduler.cpp:252] Update Param for module: single_traj_track
+[11-17 05:59:02.936134] [error] [T-4494] [:] error: 
+[11-17 05:59:02.940063] [error] [T-4494] [:] open file failed because of errno 2 on fopen: No such file or directory, file path: lib/K1/dance/k1_dance_2025-05-27-21-10-38.pt
+[11-17 05:59:02.940110] [error] [T-4494] [:] Exception raised from RAIIFile at /workspace/repo/shared-file-system/extern-module/pytorch-2.8.0-cpu/caffe2/serialize/file_adapter.cc:24 (most recent call first):
+[11-17 05:59:02.940131] [error] [T-4494] [:] frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0xcc (0x7f4f2231fc in /opt/booster/lib/libc10.so)
+[11-17 05:59:02.940149] [error] [T-4494] [:] frame #1: c10::detail::torchCheckFail(char const*, char const*, unsigned int, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&) + 0x80 (0x7f4f1ba7fc in /opt/booster/lib/libc10.so)
+[11-17 05:59:02.940167] [error] [T-4494] [:] frame #2: caffe2::serialize::FileAdapter::RAIIFile::RAIIFile(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&) + 0x144 (0x7f536398f4 in /opt/booster/lib/libtorch_cpu.so)
+[11-17 05:59:02.940185] [error] [T-4494] [:] frame #3: caffe2::serialize::FileAdapter::FileAdapter(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&) + 0x48 (0x7f53639978 in /opt/booster/lib/libtorch_cpu.so)
+[11-17 05:59:02.940202] [error] [T-4494] [:] frame #4: caffe2::serialize::PyTorchStreamReader::PyTorchStreamReader(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&) + 0x84 (0x7f53638498 in /opt/booster/lib/libtorch_cpu.so)
+[11-17 05:59:02.940273] [error] [T-4494] [:] frame #5: torch::jit::import_ir_module(std::shared_ptr<torch::jit::CompilationUnit>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, std::optional<c10::Device>, std::unordered_map<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::hash<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::equal_to<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::allocator<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > >&, bool, bool) + 0x220 (0x7f54938bf0 in /opt/booster/lib/libtorch_cpu.so)
+[11-17 05:59:02.940296] [error] [T-4494] [:] frame #6: torch::jit::import_ir_module(std::shared_ptr<torch::jit::CompilationUnit>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, std::optional<c10::Device>, bool) + 0x84 (0x7f54938ed4 in /opt/booster/lib/libtorch_cpu.so)
+[11-17 05:59:02.940314] [error] [T-4494] [:] frame #7: torch::jit::load(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, std::optional<c10::Device>, bool) + 0xe8 (0x7f54939048 in /opt/booster/lib/libtorch_cpu.so)
+[11-17 05:59:02.940331] [error] [T-4494] [:] frame #8: module::rsm::TrajTrack::UpdateParam(utils::data_form::MultiClassDict const&) + 0xd6c (0x7f4ecb522c in lib/librsm_modules.so)
+[11-17 05:59:02.940348] [error] [T-4494] [:] frame #9: module_scheduler::ModuleScheduler::CreateModules(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&) + 0x1818 (0x5562c377f8 in /opt/booster/bin/container/motion)
+[11-17 05:59:02.940407] [error] [T-4494] [:] frame #10: RsGaitApp::initGait(booster_framework::common::RunningMode, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, booster::simulation::SimTransport) + 0x5bc (0x5562785b10 in /opt/booster/bin/container/motion)
+[11-17 05:59:02.940428] [error] [T-4494] [:] frame #11: MotionContainer::dependent_online(char const*) + 0x430 (0x556277a990 in /opt/booster/bin/container/motion)
+[11-17 05:59:02.940445] [error] [T-4494] [:] frame #12: BoosterContainer::handle_ipc_message(ipc_msg*) + 0x58 (0x7f83476228 in /opt/booster/lib/libbooster_container.so)
+[11-17 05:59:02.940462] [error] [T-4494] [:] frame #13: BoosterContainer::handle_read_event() + 0xc4 (0x7f83476488 in /opt/booster/lib/libbooster_container.so)
+[11-17 05:59:02.940479] [error] [T-4494] [:] frame #14: BoosterContainer::start() + 0x128 (0x7f834766ec in /opt/booster/lib/libbooster_container.so)
+[11-17 05:59:02.940562] [error] [T-4494] [:] frame #15: main + 0x160 (0x5562779260 in /opt/booster/bin/container/motion)
+[11-17 05:59:02.940587] [error] [T-4494] [:] frame #16: <unknown function> + 0x27400 (0x7f82147400 in /lib/aarch64-linux-gnu/libc.so.6)
+[11-17 05:59:02.940635] [error] [T-4494] [:] frame #17: __libc_start_main + 0x98 (0x7f821474d8 in /lib/aarch64-linux-gnu/libc.so.6)
+[11-17 05:59:02.940659] [error] [T-4494] [:] frame #18: _start + 0x30 (0x5562751df0 in /opt/booster/bin/container/motion)
+[11-17 05:59:02.940695] [info] [T-4494] [module_scheduler.cpp:252] Update Param for module: stance_mode_portal_collect
+[11-17 05:59:02.940755] [info] [T-4494] [module_scheduler.cpp:252] Update Param for module: stance_mode_portal_publish
+[11-17 05:59:02.940787] [info] [T-4494] [module_scheduler.cpp:252] Update Param for module: stance_planner
+[11-17 05:59:02.940939] [info] [T-4494] [module_scheduler.cpp:252] Update Param for module: stance_planner_wbc_convert
+[11-17 05:59:02.941041] [info] [T-4494] [module_scheduler.cpp:252] Update Param for module: stance_pvt
+[11-17 05:59:02.947783] [info] [T-4494] [module_scheduler.cpp:252] Update Param for module: stance_wbc_common
+[11-17 05:59:02.948016] [info] [T-4494] [config_manager.hpp:17] Get File Contents: file = /opt/booster/Gait/configs/K1/config.toml
+[11-17 05:59:02.957038] [info] [T-4494] [module_scheduler.cpp:252] Update Param for module: stand_up_type_idx_portal_collect
+[11-17 05:59:02.957153] [info] [T-4494] [module_scheduler.cpp:252] Update Param for module: stand_up_type_idx_portal_publish
+[11-17 05:59:02.957182] [info] [T-4494] [module_scheduler.cpp:252] Update Param for module: traj_track_bmm
+[11-17 05:59:02.979979] [info] [T-4494] [model_resource_manager.cpp:397] ModelResourceManager: Loaded Static Traj trajectories/traj_1
+[11-17 05:59:03.000160] [info] [T-4494] [model_resource_manager.cpp:397] ModelResourceManager: Loaded Static Traj trajectories/traj_2
+[11-17 05:59:03.017947] [info] [T-4494] [model_resource_manager.cpp:397] ModelResourceManager: Loaded Static Traj trajectories/traj_3
+[11-17 05:59:03.034871] [info] [T-4494] [model_resource_manager.cpp:397] ModelResourceManager: Loaded Static Traj trajectories/traj_4
+[11-17 05:59:03.063939] [info] [T-4494] [model_resource_manager.cpp:397] ModelResourceManager: Loaded Static Traj trajectories/traj_5
+[11-17 05:59:03.080609] [info] [T-4494] [model_resource_manager.cpp:397] ModelResourceManager: Loaded Static Traj trajectories/traj_6
+[11-17 05:59:03.094884] [info] [T-4494] [model_resource_manager.cpp:397] ModelResourceManager: Loaded Static Traj trajectories/traj_7
+[11-17 05:59:03.123935] [info] [T-4494] [model_resource_manager.cpp:397] ModelResourceManager: Loaded Static Traj trajectories/traj_8
+[11-17 05:59:03.140579] [info] [T-4494] [model_resource_manager.cpp:397] ModelResourceManager: Loaded Static Traj trajectories/traj_9
+[11-17 05:59:03.153396] [info] [T-4494] [model_resource_manager.cpp:397] ModelResourceManager: Loaded Static Traj trajectories/traj_10
+[11-17 05:59:03.174559] [info] [T-4494] [model_resource_manager.cpp:397] ModelResourceManager: Loaded Static Traj trajectories/traj_11
+[11-17 05:59:03.194988] [info] [T-4494] [model_resource_manager.cpp:397] ModelResourceManager: Loaded Static Traj trajectories/traj_12
+[11-17 05:59:03.214645] [info] [T-4494] [model_resource_manager.cpp:397] ModelResourceManager: Loaded Static Traj trajectories/traj_13
+[11-17 05:59:03.231823] [info] [T-4494] [model_resource_manager.cpp:397] ModelResourceManager: Loaded Static Traj trajectories/traj_14
+[11-17 05:59:03.247283] [info] [T-4494] [model_resource_manager.cpp:397] ModelResourceManager: Loaded Static Traj trajectories/traj_15
+[11-17 05:59:03.268097] [info] [T-4494] [model_resource_manager.cpp:397] ModelResourceManager: Loaded Static Traj trajectories/traj_16
+[11-17 05:59:03.268356] [info] [T-4494] [module_scheduler.cpp:252] Update Param for module: visual_kick
+[11-17 05:59:03.554201] [info] [T-4494] [module_scheduler.cpp:252] Update Param for module: visual_kick_v1
+[11-17 05:59:03.681389] [info] [T-4494] [RsGaitApp.cpp:400] initGait: Set CPU index to 5
+[11-17 05:59:03.681925] [info] [T-4494] [ThreadCpuDiagnostics.cpp:1972] RT diagnostics started: cpu_collect_delay_ms=100 dump_interval_ms=5000 max_dump_files=50 perf=enabled
+[11-17 05:59:03.683687] [info] [T-5305] [RsRThread.cpp:76] thread pid  5305 priority is 39
+
+[11-17 05:59:03.687629] [info] [T-5301] [cpuutils.h:220] this thread is running processor : 0
+[11-17 05:59:03.687664] [info] [T-5301] [ThreadCpuDiagnostics.cpp:2113] RT diagnostics worker bound to CPU 0, gait CPU 5
+[11-17 05:59:04.389243] [info] [T-5305] [RsRThread.cpp:109] this thread is running processor : 5
+[11-17 05:59:04.389262] [info] [T-5305] [RsGaitApp.cpp:174] Gait start
+[11-17 05:59:04.389287] [info] [T-5305] [RsGaitApp.cpp:223] schd started
+[11-17 05:59:04.436818] [error] [T-5305] [RsGaitApp.cpp:54] [Duration timeout] name:t_recv_from_core time:46.3955
+[11-17 05:59:04.436867] [error] [T-5305] [RsGaitApp.cpp:54] [Duration timeout] name:t_call_ms time:46.4989
+[11-17 05:59:04.439891] [error] [T-5305] [RsGaitApp.cpp:54] [Duration timeout] name:t_schd_call_ms time:2.89875
+[11-17 05:59:04.439913] [error] [T-5305] [RsGaitApp.cpp:54] [Duration timeout] name:t_run_ctrl time:2.95364
+[11-17 05:59:04.439918] [error] [T-5305] [RsGaitApp.cpp:54] [Duration timeout] name:t_exec_ms time:3.05473
+[11-17 05:59:04.439924] [error] [T-5305] [RsGaitApp.cpp:283] [Duration breakdown] t_run_ctrl:2.95364 t_run_ctrl_cpu:2.19583 t_exec_cpu:2.29526 t_schd_call_ms:2.89875 t_copy_out_ms:0.000364
+[11-17 05:59:04.961537] [info] [T-5301] [ThreadCpuDiagnostics.cpp:1414] RT perf recorder started for gait tid 5305 at 49Hz path=/usr/lib/linux-tools/5.15.153-qki-consolidate-android13-8-g412c9682f705-dirty/perf
+[11-17 05:59:05.801853] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2032
+[11-17 05:59:05.832936] [info] [T-5165] [model_resource_manager.cpp:434] LoadUserResource: Loaded policy from /opt/booster/booster_agent_data/data/skill_library/skills/com.boosterobotics.skill.siuuu/payload/models/robocup_siuuu.pt
+[11-17 05:59:05.834882] [info] [T-5165] [model_resource_manager.cpp:452] LoadUserResource: Loaded trajectory tensors from /opt/booster/booster_agent_data/data/skill_library/skills/com.boosterobotics.skill.siuuu/payload/models/robocup_siuuu_traj.pt
+[11-17 05:59:05.834954] [info] [T-5165] [model_resource_manager.cpp:486] LoadUserResource: Successfully loaded UUID 3e7630d2-ae9e-4fa8-8490-58a8ecbdde5c
+[11-17 05:59:05.834981] [info] [T-5165] [booster_api_rpc_server.cpp:2378] Successfully loaded custom trajectory with TID: 3e7630d2-ae9e-4fa8-8490-58a8ecbdde5c
+[11-17 05:59:05.841069] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2032
+[11-17 05:59:05.877714] [info] [T-5169] [model_resource_manager.cpp:434] LoadUserResource: Loaded policy from /opt/booster/booster_agent_data/data/skill_library/skills/com.boosterobotics.skill.arms_crossed/payload/models/robocup_arms_crossed.pt
+[11-17 05:59:05.879683] [info] [T-5169] [model_resource_manager.cpp:452] LoadUserResource: Loaded trajectory tensors from /opt/booster/booster_agent_data/data/skill_library/skills/com.boosterobotics.skill.arms_crossed/payload/models/robocup_arms_crossed_traj.pt
+[11-17 05:59:05.879790] [info] [T-5169] [model_resource_manager.cpp:486] LoadUserResource: Successfully loaded UUID 8321c771-b382-44cf-92df-1da880bf06d6
+[11-17 05:59:05.879817] [info] [T-5169] [booster_api_rpc_server.cpp:2378] Successfully loaded custom trajectory with TID: 8321c771-b382-44cf-92df-1da880bf06d6
+[11-17 05:59:05.883088] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2032
+[11-17 05:59:05.915914] [info] [T-5168] [model_resource_manager.cpp:434] LoadUserResource: Loaded policy from /opt/booster/booster_agent_data/data/skill_library/skills/com.boosterobotics.skill.point_to_sky/payload/models/robocup_point_to_sky.pt
+[11-17 05:59:05.918403] [info] [T-5168] [model_resource_manager.cpp:452] LoadUserResource: Loaded trajectory tensors from /opt/booster/booster_agent_data/data/skill_library/skills/com.boosterobotics.skill.point_to_sky/payload/models/robocup_point_to_sky_traj.pt
+[11-17 05:59:05.918471] [info] [T-5168] [model_resource_manager.cpp:486] LoadUserResource: Successfully loaded UUID 20a82d73-e36e-4836-83be-5f2762609c50
+[11-17 05:59:05.919433] [info] [T-5168] [booster_api_rpc_server.cpp:2378] Successfully loaded custom trajectory with TID: 20a82d73-e36e-4836-83be-5f2762609c50
+[11-17 05:59:05.921830] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2032
+[11-17 05:59:05.952422] [info] [T-5165] [model_resource_manager.cpp:434] LoadUserResource: Loaded policy from /opt/booster/booster_agent_data/data/skill_library/skills/com.boosterobotics.skill.cradle_dance/payload/models/robocup_cradle.pt
+[11-17 05:59:05.958564] [info] [T-5165] [model_resource_manager.cpp:452] LoadUserResource: Loaded trajectory tensors from /opt/booster/booster_agent_data/data/skill_library/skills/com.boosterobotics.skill.cradle_dance/payload/models/robocup_cradle_traj.pt
+[11-17 05:59:05.958642] [info] [T-5165] [model_resource_manager.cpp:486] LoadUserResource: Successfully loaded UUID d766bc35-cd36-430f-8971-566ac662b274
+[11-17 05:59:05.958666] [info] [T-5165] [booster_api_rpc_server.cpp:2378] Successfully loaded custom trajectory with TID: d766bc35-cd36-430f-8971-566ac662b274
+[11-17 05:59:09.528029] [info] [T-5169] [booster_button_service.cpp:67] Button Event: button=1 event=0 PRESS_DOWN
+[11-17 05:59:09.528052] [info] [T-5169] [body_control.hpp:54] OnExit DampingBodyControl
+[11-17 05:59:09.528054] [info] [T-5169] [mode.hpp:173] OnExit DampingMode
+[11-17 05:59:09.528063] [info] [T-5169] [mode.hpp:165] OnEnter PrepareMode
+[11-17 05:59:09.528064] [info] [T-5169] [body_control.hpp:51] OnEnter PrepareBodyControl
+[11-17 05:59:09.528066] [info] [T-5169] [mode_manager.cpp:835] exec switch to prepare
+[11-17 05:59:09.655796] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:59:09.660394] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:59:09.767262] [info] [T-5165] [booster_button_service.cpp:67] Button Event: button=1 event=1 PRESS_UP
+[11-17 05:59:09.767274] [info] [T-5165] [mode_manager.cpp:793] Change mode: 2 , robot already in this mode
+[11-17 05:59:09.767275] [info] [T-5165] [mode_manager.cpp:794] No need to reset for mode: 2
+[11-17 05:59:09.875084] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:59:10.097288] [info] [T-5168] [booster_button_service.cpp:67] Button Event: button=1 event=2 SINGLE_CLICK
+[11-17 05:59:10.097302] [info] [T-5168] [mode_manager.cpp:793] Change mode: 2 , robot already in this mode
+[11-17 05:59:10.097303] [info] [T-5168] [mode_manager.cpp:794] No need to reset for mode: 2
+[11-17 05:59:14.662460] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:59:14.878992] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:59:19.664481] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:59:19.880966] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:50:45.278386] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:50:45.494807] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:50:50.280963] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:50:50.497441] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:50:52.856659] [info] [T-4862] [:]  --response code: 200  msg: {"code":0,"message":"success"}
+[11-17 05:50:52.856785] [info] [T-4862] [:] free client buffer size: 12
+[11-17 05:50:52.857116] [info] [T-4862] [:] free client buffer size: 12, success
+[11-17 05:50:55.282692] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:50:55.500004] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:51:00.285444] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:51:00.501439] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:51:05.287458] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:51:05.503139] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:51:10.289590] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:51:10.504429] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:51:15.291646] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:51:15.505960] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:51:20.295059] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:51:20.507766] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:51:25.297522] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:51:25.510196] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:51:30.298740] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:51:30.513265] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:51:35.301093] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:51:35.515797] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:51:40.302870] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:51:40.517266] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:51:41.351157] [error] [T-5305] [RsGaitApp.cpp:54] [Duration timeout] name:t_recv_from_core time:2.52355
+[11-17 05:51:41.351174] [error] [T-5305] [RsGaitApp.cpp:54] [Duration timeout] name:t_call_ms time:2.56031
+[11-17 05:51:45.305832] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:51:45.522002] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:51:50.309399] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:51:50.523833] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:51:53.852254] [info] [T-4862] [:]  --response code: 200  msg: {"code":0,"message":"success"}
+[11-17 05:51:53.852293] [info] [T-4862] [:] free client buffer size: 12
+[11-17 05:51:53.852391] [info] [T-4862] [:] free client buffer size: 12, success
+[11-17 05:51:55.311781] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:51:55.526201] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:52:00.314062] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:52:00.527812] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:52:05.316876] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:52:05.530946] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:52:10.319978] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:52:10.532988] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:52:15.324109] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:52:15.534624] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:52:20.325865] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:52:20.536855] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:52:25.327803] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:52:25.538614] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:52:30.330759] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:52:30.541349] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:52:35.335102] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:52:35.543556] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:52:40.337484] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:52:40.545890] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:52:45.340292] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:52:45.547600] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:52:50.343121] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:52:50.552437] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:52:55.345568] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:52:55.553904] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:53:00.348174] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:53:00.556543] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:53:05.351313] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:53:05.559459] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:53:10.353118] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:53:10.561694] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:53:15.355205] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:53:15.563836] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:53:20.356954] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:53:20.565562] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:53:25.359579] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:53:25.567348] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:53:30.362614] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:53:30.569539] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:53:35.364482] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:53:35.571208] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:53:40.366363] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:53:40.572819] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:53:45.369786] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:53:45.574817] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:53:50.371618] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:53:50.578178] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:53:55.373715] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:53:55.580059] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:54:00.375798] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:54:00.581962] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:54:05.378826] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:54:05.583917] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:54:10.381153] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:54:10.586304] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:54:15.383512] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:54:15.588145] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:54:20.385438] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:54:20.589879] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:54:25.387261] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:54:25.592125] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:54:30.389853] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:54:30.594512] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:54:35.392540] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:54:35.597134] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:54:40.394385] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:54:40.598690] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:54:45.396186] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:54:45.600597] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:54:50.398376] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:54:50.602342] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:54:55.401599] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:54:55.604055] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:55:00.404703] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:55:00.606506] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:55:05.407183] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:55:05.608358] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:55:10.409633] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:55:10.609960] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:55:15.411581] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:55:15.612010] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:55:20.414410] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:55:20.613214] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:55:25.416539] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:55:25.615376] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:55:30.418315] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:55:30.617097] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:55:35.420549] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:55:35.619110] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:55:40.423107] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:55:40.621643] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:55:45.425250] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:55:45.623384] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:55:50.427654] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:55:50.625018] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:55:55.430014] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:55:55.628495] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:56:00.432351] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:56:00.630863] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:56:05.434209] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:56:05.633038] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:56:10.439734] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:56:10.635141] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:56:15.442518] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:56:15.637905] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:56:20.445201] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:56:20.641188] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:56:25.447014] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:56:25.643416] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:56:30.449613] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:56:30.646163] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:56:35.454638] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:56:35.649573] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:56:40.457414] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:56:40.651783] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:56:45.460218] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:56:45.653532] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:56:50.462639] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:56:50.656024] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:56:55.465790] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:56:55.657717] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:57:00.468062] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:57:00.659531] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:57:05.472368] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:57:05.661958] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:57:10.474770] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:57:10.663669] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:57:15.476540] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:57:15.665768] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:57:20.478398] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:57:20.668104] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:57:25.481240] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:57:25.669681] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:57:30.483647] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:57:30.671705] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:57:35.486186] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:57:35.674343] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:57:40.488638] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:57:40.676957] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:57:45.491159] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:57:45.679514] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:57:50.493722] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:57:50.681388] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:57:55.496494] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:57:55.684767] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:58:00.499173] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:58:00.687026] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:58:05.501252] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:58:05.689559] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:58:10.503695] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:58:10.690945] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:58:15.505312] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:58:15.693122] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:58:20.507471] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:58:20.695800] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:58:25.510620] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:58:25.698932] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:58:30.515086] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:58:30.701461] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:58:35.516522] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:58:35.702753] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:58:40.519792] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:58:40.705052] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:58:45.521951] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:58:45.706777] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:58:50.523729] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:58:50.709312] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:58:55.525588] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:58:55.711624] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:59:00.528094] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:59:00.714458] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:59:05.530121] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:59:05.715707] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:59:10.532916] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:59:10.717175] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:59:15.534794] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:59:15.718965] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:59:20.537450] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:59:20.720430] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:59:25.540012] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:59:25.722102] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:59:30.542628] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:59:30.723546] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:59:35.544645] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:59:35.724916] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:59:40.548604] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:59:40.727555] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:59:45.551822] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:59:45.729338] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:59:50.554885] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:59:50.731015] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:59:55.557309] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 05:59:55.733284] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:00:00.559372] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:00:00.735614] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:00:05.561345] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:00:05.737489] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:00:10.563781] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:00:10.740011] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:00:15.567786] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:00:15.741736] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:00:20.570046] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:00:20.744024] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:00:25.571883] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:00:25.745628] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:00:30.575337] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:00:30.747493] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:00:35.577807] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:00:35.750023] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:00:40.579976] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:00:40.753445] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:00:45.581766] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:00:45.755770] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:00:50.590013] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:00:50.758221] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:00:55.592485] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:00:55.760615] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:00:59.399088] [error] [T-5305] [RsGaitApp.cpp:54] [Duration timeout] name:t_recv_from_core time:2.67336
+[11-17 06:00:59.399143] [error] [T-5305] [RsGaitApp.cpp:54] [Duration timeout] name:t_call_ms time:2.74018
+[11-17 06:01:00.594416] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:01:00.762466] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:01:05.596318] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:01:05.764017] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:01:10.599672] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:01:10.765692] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:01:15.602945] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:01:15.767312] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:01:20.604979] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:01:20.770875] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:01:24.987463] [info] [T-4862] [:]  --response code: 200  msg: {"code":0,"message":"success"}
+[11-17 06:01:24.987502] [info] [T-4862] [:] free client buffer size: 12
+[11-17 06:01:24.987595] [info] [T-4862] [:] free client buffer size: 12, success
+[11-17 06:01:25.608726] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:01:25.772687] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:01:30.611892] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:01:30.776150] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:01:35.613858] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:01:35.778064] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:01:40.615619] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:01:40.779511] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:01:45.618073] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:01:45.782427] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:01:50.620914] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:01:50.783861] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:01:55.622949] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:01:55.787006] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:02:00.626563] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:02:00.789562] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:02:05.633961] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:02:05.792321] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:02:10.637186] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:02:10.794006] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:02:15.639808] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:02:15.795827] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:02:20.641577] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:02:20.797524] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:02:25.644390] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:02:25.800195] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:02:30.646302] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:02:30.802201] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:02:35.649879] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:02:35.803839] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:02:40.651961] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:02:40.805485] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:02:45.654624] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:02:45.806663] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:02:50.656452] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:02:50.808728] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:02:55.658514] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:02:55.810446] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:03:00.659870] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:03:00.812090] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:03:05.662056] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:03:05.813794] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:03:10.664411] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:03:10.816324] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:03:15.668936] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:03:15.818169] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:03:20.673900] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:03:20.820044] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:03:25.676526] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:03:25.821992] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:03:30.679666] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:03:30.823755] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:03:35.681905] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:03:35.825513] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:03:40.683863] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:03:40.827440] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:03:45.686762] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:03:45.829463] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:03:50.691044] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:03:50.830937] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:03:55.694388] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:03:55.834452] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:04:00.696192] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:04:00.836283] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:04:05.698261] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:04:05.838076] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:04:10.700435] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:04:10.840037] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:04:15.703298] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:04:15.841703] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:04:20.709465] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:04:20.843135] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:04:25.712356] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:04:25.846179] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:04:30.714624] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:04:30.848439] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:04:35.718112] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:04:35.850002] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:04:40.719701] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:04:40.851776] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:04:45.722149] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:04:45.853689] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:04:50.724388] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:04:50.855727] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:04:55.727590] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:04:55.857151] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:04:56.442003] [error] [T-5305] [RsGaitApp.cpp:54] [Duration timeout] name:t_recv_from_core time:2.50324
+[11-17 06:04:56.442020] [error] [T-5305] [RsGaitApp.cpp:54] [Duration timeout] name:t_call_ms time:2.57199
+[11-17 06:05:00.729613] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:05:00.858624] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:05:05.730926] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:05:05.861946] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:05:10.734224] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:05:10.863829] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:05:15.736414] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:05:15.867593] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:05:20.738139] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:05:20.869613] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:05:25.741229] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:05:25.872813] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:05:26.061855] [info] [T-4862] [:]  --response code: 200  msg: {"code":0,"message":"success"}
+[11-17 06:05:26.061898] [info] [T-4862] [:] free client buffer size: 12
+[11-17 06:05:26.062005] [info] [T-4862] [:] free client buffer size: 12, success
+[11-17 06:05:30.743293] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:05:30.878041] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:05:35.746307] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:05:35.879533] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:05:40.748130] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:05:40.881262] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:05:45.750770] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:05:45.882681] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:05:50.752703] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:05:50.884100] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:05:55.754850] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:05:55.886514] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:06:00.758228] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:06:00.887888] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:06:05.760930] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:06:05.889272] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:06:10.763728] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:06:10.891303] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:06:15.765515] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:06:15.892564] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:06:20.768102] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:06:20.893930] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:06:25.771271] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:06:25.895292] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:06:30.773713] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:06:30.897232] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:06:35.777512] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:06:35.899606] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:06:40.779862] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:06:40.901503] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:06:45.783226] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:06:45.903254] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:06:50.786639] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:06:50.905629] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:06:55.789087] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:06:55.908229] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:07:00.791905] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:07:00.910971] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:07:05.795027] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:07:05.913697] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:07:10.797243] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:07:10.915284] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:07:15.799110] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:07:15.916818] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:07:20.802369] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:07:20.918465] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:07:25.805720] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:07:25.921059] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:07:30.810186] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:07:30.923574] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:07:35.812817] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:07:35.926239] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:07:40.815679] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:07:40.927746] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:07:45.817899] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:07:45.929916] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:07:50.819966] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:07:50.931145] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:07:55.822661] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:07:55.932746] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:08:00.824973] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:08:00.934263] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:08:05.826760] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:08:05.937715] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:08:10.828082] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:08:10.939439] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:08:15.831164] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:08:15.941822] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:08:20.833909] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:08:20.943981] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:08:25.835763] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:08:25.946082] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:08:30.837673] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:08:30.948741] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:08:35.840257] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:08:35.950250] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:08:40.843447] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:08:40.953121] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:08:45.845630] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:08:45.955036] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:08:50.847492] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:08:50.957908] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:08:55.849670] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:08:55.960381] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:09:00.851600] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:09:00.961638] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:09:05.856111] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:09:05.963417] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:09:10.858095] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:09:10.965395] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:09:15.865720] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:09:15.967910] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:09:20.869870] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:09:20.969322] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:09:25.873235] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:09:25.971544] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:09:30.875229] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:09:30.974586] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:09:35.877528] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:09:35.977687] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:09:40.881253] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:09:40.979827] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:09:45.883056] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:09:45.981611] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:09:50.885712] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:09:50.983234] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:09:55.887879] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:09:55.985217] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:10:00.891144] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:10:00.988346] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:10:05.898267] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:10:05.990100] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:10:10.900703] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:10:10.992201] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:10:15.905443] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:10:15.994848] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:10:20.908452] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:10:20.997527] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:10:25.910331] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:10:26.001289] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:10:30.913198] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:10:31.002596] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:10:35.914861] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:10:36.004038] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:10:40.916832] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:10:41.005994] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:10:45.918921] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:10:46.007674] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:10:50.921657] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:10:51.009586] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:10:55.928156] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:10:56.011194] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:11:00.929891] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:11:01.012675] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:11:05.932142] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:11:06.015260] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:11:10.934312] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:11:11.020648] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:11:15.937009] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:11:16.022251] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:11:20.940253] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:11:21.023742] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:11:25.943022] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:11:26.026026] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:11:30.947078] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:11:31.028480] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:11:35.948963] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:11:36.030103] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:11:40.950554] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:11:41.031655] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:11:45.952654] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:11:46.033252] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:11:50.953853] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:11:51.034682] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:11:55.956237] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:11:56.037256] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:12:00.958875] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:12:01.039240] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:12:05.962658] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:12:06.041675] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:12:10.966889] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:12:11.043789] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:12:15.970133] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:12:16.045625] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:12:20.973523] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:12:21.047181] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:12:25.975644] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:12:26.050256] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:12:30.977723] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:12:31.052535] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:12:35.979815] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:12:36.054707] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:12:40.985060] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:12:41.056649] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:12:45.987417] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:12:46.058485] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:12:50.990491] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:12:51.061212] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:12:55.992629] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:12:56.063574] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:13:00.996565] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:13:01.065448] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:13:05.999120] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:13:06.068115] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:13:11.001716] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:13:11.071832] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:13:16.003539] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:13:16.074518] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:13:21.006283] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:13:21.077259] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:13:26.009911] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:13:26.078805] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:13:31.012076] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:13:31.080574] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:13:36.015388] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:13:36.082299] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:13:41.017856] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:13:41.084324] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:13:46.021498] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:13:46.088276] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:13:51.023440] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:13:51.090189] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:13:56.025490] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:13:56.091468] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:14:01.027290] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:14:01.093261] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:14:06.029569] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:14:06.094693] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:14:11.032698] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:14:11.097405] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:14:16.034937] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:14:16.099075] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:14:21.037583] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:14:21.100958] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:14:26.039530] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:14:26.102583] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:14:31.042360] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:14:31.105243] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:14:36.044351] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:14:36.107102] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:14:41.046231] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:14:41.108972] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:14:46.047840] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:14:46.110531] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:14:51.051134] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:14:51.115999] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:14:56.053480] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:14:56.117952] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:15:01.056612] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:15:01.119926] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:15:06.060790] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:15:06.121729] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:15:11.062926] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:15:11.123657] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:15:16.064909] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:15:16.125299] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:15:21.067984] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:15:21.127047] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:15:26.071476] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:15:26.129977] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:15:31.073718] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:15:31.132531] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:15:36.081557] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:15:36.134123] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:15:41.084495] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:15:41.135851] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:15:46.087800] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:15:46.137975] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:15:51.090594] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:15:51.139326] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:15:56.094468] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:15:56.141274] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:16:01.101526] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:16:01.142575] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:16:06.102966] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:16:06.143871] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:16:11.104959] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:16:11.146528] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:16:16.107347] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:16:16.148017] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:16:21.110442] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:16:21.151065] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:16:26.114081] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:16:26.154497] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:16:31.116323] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:16:31.157027] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:16:36.118570] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:16:36.158888] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:16:41.120407] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:16:41.160120] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:16:46.123395] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:16:46.164019] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:16:51.127316] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:16:51.167351] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:16:56.129951] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:16:56.169162] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:17:01.132269] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:17:01.170778] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:17:06.135510] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:17:06.173894] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:17:11.138483] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:17:11.175260] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:17:16.141776] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:17:16.176680] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:17:20.570026] [error] [T-5305] [RsGaitApp.cpp:54] [Duration timeout] name:t_recv_from_core time:2.57891
+[11-17 06:17:20.570045] [error] [T-5305] [RsGaitApp.cpp:54] [Duration timeout] name:t_call_ms time:2.63709
+[11-17 06:17:21.143630] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:17:21.179459] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:17:26.145779] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:17:26.182412] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:17:27.127200] [info] [T-4862] [:]  --response code: 200  msg: {"code":0,"message":"success"}
+[11-17 06:17:27.127240] [info] [T-4862] [:] free client buffer size: 12
+[11-17 06:17:27.128374] [info] [T-4862] [:] free client buffer size: 12, success
+[11-17 06:17:31.147596] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:17:31.184288] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:17:36.150445] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:17:36.186873] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:17:41.155741] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:17:41.188321] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:17:46.157776] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:17:46.191850] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:17:51.159485] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:17:51.193792] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:17:56.161419] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:17:56.195339] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:18:01.163396] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:18:01.197121] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:18:06.166997] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:18:06.198470] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:18:11.169488] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:18:11.199832] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:18:16.171187] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:18:16.201571] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:18:21.173145] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:18:21.203793] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:18:26.176061] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:18:26.206071] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:18:31.180808] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:18:31.207272] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:18:36.183050] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:18:36.209254] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:18:41.186313] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:18:41.210946] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:18:46.188220] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:18:46.214115] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:18:51.191099] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:18:51.215744] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:18:56.193624] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:18:56.217884] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:19:01.196614] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:19:01.219141] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:19:06.198497] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:19:06.221172] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:19:11.200619] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:19:11.222326] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:19:16.203993] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:19:16.224095] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:19:21.205870] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:19:21.225978] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:19:26.207702] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:19:26.227987] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:19:31.210632] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:19:31.230885] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:19:36.212474] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:19:36.232614] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:19:41.214995] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:19:41.233782] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:19:46.218980] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:19:46.235240] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:19:51.221203] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:19:51.237193] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:19:56.225167] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:19:56.239223] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:20:01.228021] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:20:01.241004] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:20:06.230021] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:20:06.244260] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:20:11.233140] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:20:11.246832] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:20:16.234664] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:20:16.248345] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:20:21.239822] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:20:21.250109] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:20:26.243420] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:20:26.251474] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:20:31.246211] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:20:31.252837] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:20:36.247282] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:20:36.254078] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:20:41.251419] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:20:41.256800] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:20:46.254134] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:20:46.258645] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:20:51.256184] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:20:51.260212] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:20:56.258736] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:20:56.261832] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:21:01.262012] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:21:01.263595] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:21:06.263397] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:21:06.265387] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:21:11.264859] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:21:11.268317] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:21:16.268350] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:21:16.270772] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:21:21.270225] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:21:21.272365] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:21:26.273451] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:21:26.275421] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:21:31.275584] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:21:31.276975] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:21:36.278643] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:21:36.280683] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:21:41.280701] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:21:41.282664] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:21:46.283084] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:21:46.285191] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:21:51.285122] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:21:51.287028] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:21:56.287045] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:21:56.288576] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:22:01.288714] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:22:01.292134] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:22:06.291731] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:22:06.293773] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:22:11.294485] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:22:11.295340] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:22:16.297722] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:22:16.298684] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:22:21.300248] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:22:21.301971] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:22:26.301825] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:22:26.305230] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:22:31.304433] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:22:31.306991] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:22:36.306927] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:22:36.309003] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:22:41.310116] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:22:41.312070] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:22:46.312033] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:22:46.314019] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:22:51.314906] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:22:51.316622] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:22:56.316714] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:22:56.318624] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:23:01.322372] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:23:01.324711] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:23:06.323999] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:23:06.326706] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:23:11.326517] [info] [T-5169] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:23:11.328606] [info] [T-5165] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:23:16.329557] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:23:16.330326] [info] [T-5168] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:23:21.332326] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022
+[11-17 06:23:21.334111] [info] [T-5166] [booster_api_rpc_server.cpp:1278] Received api request with id: 2022

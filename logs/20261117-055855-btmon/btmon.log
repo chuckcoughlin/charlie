@@ -1,0 +1,857 @@
+[2026-11-17 05:58:45.140202833] Bluetooth monitor ver 5.64
+[2026-11-17 05:58:40.245251833] = Note: Linux version 5.15.153-qki-consolidate-android13-8-g412c96..   0.745049
+[2026-11-17 05:58:40.245254833] = Note: Bluetooth subsystem version 2.22                               0.745052
+[2026-11-17 05:58:40.245255833] = New Index: C0:09:25:E8:3A:92 (Primary,UART,hci0)              [hci0] 0.745053
+[2026-11-17 05:58:40.245256833] = Open Index: C0:09:25:E8:3A:92                                 [hci0] 0.745054
+[2026-11-17 05:58:40.245257833] = Index Info: C0:09:25:E8:3A.. (Marvell Technology Group Ltd.)  [hci0] 0.745055
+[2026-11-17 05:58:40.245259833] @ MGMT Open: bluetoothd (privileged) version 1.21             {0x0001} 0.745057
+[2026-11-17 05:58:42.175868833] = Close Index: C0:09:25:E8:3A:92                                [hci0] 2.675666
+[2026-11-17 05:58:46.341101833] @ MGMT Command: Set Powered (0x0005) plen 1            {0x0001} [hci0] 6.840899
+        Powered: Enabled (0x01)
+[2026-11-17 05:58:46.341237833] = Open Index: C0:09:25:E8:3A:92                                 [hci0] 6.841035
+[2026-11-17 05:58:46.341286833] < HCI Command: Read Local Supported... (0x04|0x0003) plen 0  #1 [hci0] 6.841084
+[2026-11-17 05:58:46.345157833] > HCI Event: Command Complete (0x0e) plen 12                 #2 [hci0] 6.844955
+      Read Local Supported Features (0x04|0x0003) ncmd 1
+        Status: Success (0x00)
+        Features: 0xff 0xfe 0x8f 0xfe 0xdb 0xff 0x7b 0x87
+          3 slot packets
+          5 slot packets
+          Encryption
+          Slot offset
+          Timing accuracy
+          Role switch
+          Hold mode
+          Sniff mode
+          Power control requests
+          Channel quality driven data rate (CQDDR)
+          SCO link
+          HV2 packets
+          HV3 packets
+          u-law log synchronous data
+          A-law log synchronous data
+          CVSD synchronous data
+          Paging parameter negotiation
+          Power control
+          Transparent synchronous data
+          Broadcast Encryption
+          Enhanced Data Rate ACL 2 Mbps mode
+          Enhanced Data Rate ACL 3 Mbps mode
+          Enhanced inquiry scan
+          Interlaced inquiry scan
+          Interlaced page scan
+          RSSI with inquiry results
+          Extended SCO link (EV3 packets)
+          EV4 packets
+          EV5 packets
+          AFH capable peripheral
+          AFH classification peripheral
+          LE Supported (Controller)
+          3-slot Enhanced Data Rate ACL packets
+          5-slot Enhanced Data Rate ACL packets
+          Sniff subrating
+          Pause encryption
+          AFH capable central
+          AFH classification central
+          Enhanced Data Rate eSCO 2 Mbps mode
+          Enhanced Data Rate eSCO 3 Mbps mode
+          3-slot Enhanced Data Rate eSCO packets
+          Extended Inquiry Response
+          Simultaneous LE and BR/EDR (Controller)
+          Secure Simple Pairing
+          Encapsulated PDU
+          Erroneous Data Reporting
+          Non-flushable Packet Boundary Flag
+          Link Supervision Timeout Changed Event
+          Inquiry TX Power Level
+          Enhanced Power Control
+          Extended features
+[2026-11-17 05:58:46.345216833] < HCI Command: Read Local Version In.. (0x04|0x0001) plen 0  #3 [hci0] 6.845014
+[2026-11-17 05:58:46.349243833] > HCI Event: Command Complete (0x0e) plen 12                 #4 [hci0] 6.849041
+      Read Local Version Information (0x04|0x0001) ncmd 1
+        Status: Success (0x00)
+        HCI version: Reserved (0x0d) - Revision 33536 (0x8300)
+        LMP version: Reserved (0x0d) - Subversion 4249 (0x1099)
+        Manufacturer: Marvell Technology Group Ltd. (72)
+[2026-11-17 05:58:46.349287833] < HCI Command: Read BD ADDR (0x04|0x0009) plen 0             #5 [hci0] 6.849085
+[2026-11-17 05:58:46.352958833] > HCI Event: Command Complete (0x0e) plen 10                 #6 [hci0] 6.852756
+      Read BD ADDR (0x04|0x0009) ncmd 1
+        Status: Success (0x00)
+        Address: C0:09:25:E8:3A:92 (OUI C0-09-25)
+[2026-11-17 05:58:46.353053833] < HCI Command: Read Buffer Size (0x04|0x0005) plen 0         #7 [hci0] 6.852851
+[2026-11-17 05:58:46.356784833] > HCI Event: Command Complete (0x0e) plen 11                 #8 [hci0] 6.856582
+      Read Buffer Size (0x04|0x0005) ncmd 1
+        Status: Success (0x00)
+        ACL MTU: 1016 ACL max packet: 5
+        SCO MTU: 60   SCO max packet: 12
+[2026-11-17 05:58:46.356857833] < HCI Command: Read Class of Device (0x03|0x0023) plen 0     #9 [hci0] 6.856655
+[2026-11-17 05:58:46.360275833] > HCI Event: Command Complete (0x0e) plen 7                 #10 [hci0] 6.860073
+      Read Class of Device (0x03|0x0023) ncmd 1
+        Status: Success (0x00)
+        Class: 0x000000
+          Major class: Miscellaneous
+          Minor class: 0x00
+[2026-11-17 05:58:46.360298833] < HCI Command: Read Local Name (0x03|0x0014) plen 0         #11 [hci0] 6.860096
+[2026-11-17 05:58:46.384987833] > HCI Event: Command Complete (0x0e) plen 252               #12 [hci0] 6.884785
+      Read Local Name (0x03|0x0014) ncmd 1
+        Status: Success (0x00)
+        Name: 
+[2026-11-17 05:58:46.385058833] < HCI Command: Read Voice Setting (0x03|0x0025) plen 0      #13 [hci0] 6.884856
+[2026-11-17 05:58:46.388517833] > HCI Event: Command Complete (0x0e) plen 6                 #14 [hci0] 6.888315
+      Read Voice Setting (0x03|0x0025) ncmd 1
+        Status: Success (0x00)
+        Setting: 0x0060
+          Input Coding: Linear
+          Input Data Format: 2's complement
+          Input Sample Size: 16-bit
+          # of bits padding at MSB: 0
+          Air Coding Format: CVSD
+[2026-11-17 05:58:46.388544833] < HCI Command: Read Number of Suppo.. (0x03|0x0038) plen 0  #15 [hci0] 6.888342
+[2026-11-17 05:58:46.391982833] > HCI Event: Command Complete (0x0e) plen 5                 #16 [hci0] 6.891780
+      Read Number of Supported IAC (0x03|0x0038) ncmd 1
+        Status: Success (0x00)
+        Number of IAC: 2
+[2026-11-17 05:58:46.392002833] < HCI Command: Read Current IAC LAP (0x03|0x0039) plen 0    #17 [hci0] 6.891800
+[2026-11-17 05:58:46.395666833] > HCI Event: Command Complete (0x0e) plen 8                 #18 [hci0] 6.895464
+      Read Current IAC LAP (0x03|0x0039) ncmd 1
+        Status: Success (0x00)
+        Number of IAC: 1
+        Access code: 0x9e8b33 (General Inquiry)
+[2026-11-17 05:58:46.395688833] < HCI Command: Set Event Filter (0x03|0x0005) plen 1        #19 [hci0] 6.895486
+        Type: Clear All Filters (0x00)
+[2026-11-17 05:58:46.399013833] > HCI Event: Command Complete (0x0e) plen 4                 #20 [hci0] 6.898811
+      Set Event Filter (0x03|0x0005) ncmd 1
+        Status: Success (0x00)
+[2026-11-17 05:58:46.399075833] < HCI Command: Write Connection Acc.. (0x03|0x0016) plen 2  #21 [hci0] 6.898873
+        Timeout: 20000.000 msec (0x7d00)
+[2026-11-17 05:58:46.402374833] > HCI Event: Command Complete (0x0e) plen 4                 #22 [hci0] 6.902172
+      Write Connection Accept Timeout (0x03|0x0016) ncmd 1
+        Status: Success (0x00)
+[2026-11-17 05:58:46.402435833] < HCI Command: LE Read Buffer Size (0x08|0x0002) plen 0     #23 [hci0] 6.902233
+[2026-11-17 05:58:46.405932833] > HCI Event: Command Complete (0x0e) plen 7                 #24 [hci0] 6.905730
+      LE Read Buffer Size (0x08|0x0002) ncmd 1
+        Status: Success (0x00)
+        Data packet length: 256
+        Num data packets: 16
+[2026-11-17 05:58:46.405954833] < HCI Command: LE Read Local Suppor.. (0x08|0x0003) plen 0  #25 [hci0] 6.905752
+[2026-11-17 05:58:46.409821833] > HCI Event: Command Complete (0x0e) plen 12                #26 [hci0] 6.909619
+      LE Read Local Supported Features (0x08|0x0003) ncmd 1
+        Status: Success (0x00)
+        Features: 0x6f 0x01 0x00 0x00 0x00 0x00 0x00 0x00
+          LE Encryption
+          Connection Parameter Request Procedure
+          Extended Reject Indication
+          Peripheral-initiated Features Exchange
+          LE Data Packet Length Extension
+          LL Privacy
+          LE 2M PHY
+[2026-11-17 05:58:46.409842833] < HCI Command: LE Read Supported St.. (0x08|0x001c) plen 0  #27 [hci0] 6.909640
+[2026-11-17 05:58:46.413805833] > HCI Event: Command Complete (0x0e) plen 12                #28 [hci0] 6.913603
+      LE Read Supported States (0x08|0x001c) ncmd 1
+        Status: Success (0x00)
+        States: 0x000003ffffffffff
+          Non-connectable Advertising State
+          Scannable Advertising State
+          Connectable Advertising State
+          High Duty Cycle Directed Advertising State
+          Passive Scanning State
+          Active Scanning State
+          Initiating State
+            and Connection State (Central Role)
+          Connection State (Peripheral Role)
+          Non-connectable Advertising State
+            and Passive Scanning State
+          Scannable Advertising State
+            and Passive Scanning State
+          Connectable Advertising State
+            and Passive Scanning State
+          High Duty Cycle Directed Advertising State
+            and Passive Scanning State
+          Non-connectable Advertising State
+            and Active Scanning State
+          Scannable Advertising State
+            and Active Scanning State
+          Connectable Advertising State
+            and Active Scanning State
+          High Duty Cycle Directed Advertising State
+            and Active Scanning State
+          Non-connectable Advertising State
+            and Initiating State
+          Scannable Advertising State
+            and Initiating State
+          Non-connectable Advertising State
+            and Connection State (Central Role)
+          Scannable Advertising State
+            and Connection State (Central Role)
+          Non-connectable Advertising State
+            and Connection State (Peripheral Role)
+          Scannable Advertising State
+            and Connection State (Peripheral Role)
+          Passive Scanning State
+            and Initiating State
+          Active Scanning State
+            and Initiating State
+          Passive Scanning State
+            and Connection State (Central Role)
+          Active Scanning State
+            and Connection State (Central Role)
+          Passive Scanning State
+            and Connection State (Peripheral Role)
+          Active Scanning State
+            and Connection State (Peripheral Role)
+          Initiating State
+            and Connection State (Central Role)
+            and Central Role & Central Role
+          Low Duty Cycle Directed Advertising State
+          Low Duty Cycle Directed Advertising State
+            and Passive Scanning State
+          Low Duty Cycle Directed Advertising State
+            and Active Scanning State
+          Connectable Advertising State
+            and Initiating State
+            and Central Role & Peripheral Role
+          High Duty Cycle Directed Advertising State
+            and Initiating State
+            and Central Role & Peripheral Role
+          Low Duty Cycle Directed Advertising State
+            and Initiating State
+            and Central Role & Peripheral Role
+          Connectable Advertising State
+            and Connection State (Central Role)
+            and Central Role & Peripheral Role
+          High Duty Cycle Directed Advertising State
+            and Connection State (Central Role)
+            and Central Role & Peripheral Role
+          Low Duty Cycle Directed Advertising State
+            and Connection State (Central Role)
+            and Central Role & Peripheral Role
+          Connectable Advertising State
+            and Connection State (Peripheral Role)
+            and Central Role & Peripheral Role
+          High Duty Cycle Directed Advertising State
+            and Connection State (Peripheral Role)
+            and Peripheral Role & Peripheral Role
+          Low Duty Cycle Directed Advertising State
+            and Connection State (Peripheral Role)
+            and Peripheral Role & Peripheral Role
+          Initiating State
+            and Connection State (Peripheral Role)
+            and Central Role & Peripheral Role
+[2026-11-17 05:58:46.413824833] < HCI Command: Read Local Supported.. (0x04|0x0002) plen 0  #29 [hci0] 6.913622
+[2026-11-17 05:58:46.422552833] > HCI Event: Command Complete (0x0e) plen 68                #30 [hci0] 6.922350
+      Read Local Supported Commands (0x04|0x0002) ncmd 1
+        Status: Success (0x00)
+        Commands: 211 entries
+          Inquiry (Octet 0 - Bit 0)
+          Inquiry Cancel (Octet 0 - Bit 1)
+          Periodic Inquiry Mode (Octet 0 - Bit 2)
+          Exit Periodic Inquiry Mode (Octet 0 - Bit 3)
+          Create Connection (Octet 0 - Bit 4)
+          Disconnect (Octet 0 - Bit 5)
+          Add SCO Connection (Octet 0 - Bit 6)
+          Create Connection Cancel (Octet 0 - Bit 7)
+          Accept Connection Request (Octet 1 - Bit 0)
+          Reject Connection Request (Octet 1 - Bit 1)
+          Link Key Request Reply (Octet 1 - Bit 2)
+          Link Key Request Negative Reply (Octet 1 - Bit 3)
+          PIN Code Request Reply (Octet 1 - Bit 4)
+          PIN Code Request Negative Reply (Octet 1 - Bit 5)
+          Change Connection Packet Type (Octet 1 - Bit 6)
+          Authentication Requested (Octet 1 - Bit 7)
+          Set Connection Encryption (Octet 2 - Bit 0)
+          Change Connection Link Key (Octet 2 - Bit 1)
+          Temporary Link Key (Octet 2 - Bit 2)
+          Remote Name Request (Octet 2 - Bit 3)
+          Remote Name Request Cancel (Octet 2 - Bit 4)
+          Read Remote Supported Features (Octet 2 - Bit 5)
+          Read Remote Extended Features (Octet 2 - Bit 6)
+          Read Remote Version Information (Octet 2 - Bit 7)
+          Read Clock Offset (Octet 3 - Bit 0)
+          Read LMP Handle (Octet 3 - Bit 1)
+          Hold Mode (Octet 4 - Bit 1)
+          Sniff Mode (Octet 4 - Bit 2)
+          Exit Sniff Mode (Octet 4 - Bit 3)
+          QoS Setup (Octet 4 - Bit 6)
+          Role Discovery (Octet 4 - Bit 7)
+          Switch Role (Octet 5 - Bit 0)
+          Read Link Policy Settings (Octet 5 - Bit 1)
+          Write Link Policy Settings (Octet 5 - Bit 2)
+          Read Default Link Policy Settings (Octet 5 - Bit 3)
+          Write Default Link Policy Settings (Octet 5 - Bit 4)
+          Flow Specification (Octet 5 - Bit 5)
+          Set Event Mask (Octet 5 - Bit 6)
+          Reset (Octet 5 - Bit 7)
+          Set Event Filter (Octet 6 - Bit 0)
+          Flush (Octet 6 - Bit 1)
+          Read PIN Type (Octet 6 - Bit 2)
+          Write PIN Type (Octet 6 - Bit 3)
+          Read Stored Link Key (Octet 6 - Bit 5)
+          Write Stored Link Key (Octet 6 - Bit 6)
+          Delete Stored Link Key (Octet 6 - Bit 7)
+          Write Local Name (Octet 7 - Bit 0)
+          Read Local Name (Octet 7 - Bit 1)
+          Read Connection Accept Timeout (Octet 7 - Bit 2)
+          Write Connection Accept Timeout (Octet 7 - Bit 3)
+          Read Page Timeout (Octet 7 - Bit 4)
+          Write Page Timeout (Octet 7 - Bit 5)
+          Read Scan Enable (Octet 7 - Bit 6)
+          Write Scan Enable (Octet 7 - Bit 7)
+          Read Page Scan Activity (Octet 8 - Bit 0)
+          Write Page Scan Activity (Octet 8 - Bit 1)
+          Read Inquiry Scan Activity (Octet 8 - Bit 2)
+          Write Inquiry Scan Activity (Octet 8 - Bit 3)
+          Read Authentication Enable (Octet 8 - Bit 4)
+          Write Authentication Enable (Octet 8 - Bit 5)
+          Read Encryption Mode (Octet 8 - Bit 6)
+          Write Encryption Mode (Octet 8 - Bit 7)
+          Read Class of Device (Octet 9 - Bit 0)
+          Write Class of Device (Octet 9 - Bit 1)
+          Read Voice Setting (Octet 9 - Bit 2)
+          Write Voice Setting (Octet 9 - Bit 3)
+          Read Automatic Flush Timeout (Octet 9 - Bit 4)
+          Write Automatic Flush Timeout (Octet 9 - Bit 5)
+          Read Num Broadcast Retransmissions (Octet 9 - Bit 6)
+          Write Num Broadcast Retransmissions (Octet 9 - Bit 7)
+          Read Hold Mode Activity (Octet 10 - Bit 0)
+          Write Hold Mode Activity (Octet 10 - Bit 1)
+          Read Transmit Power Level (Octet 10 - Bit 2)
+          Set Controller To Host Flow Control (Octet 10 - Bit 5)
+          Host Buffer Size (Octet 10 - Bit 6)
+          Host Number of Completed Packets (Octet 10 - Bit 7)
+          Read Link Supervision Timeout (Octet 11 - Bit 0)
+          Write Link Supervision Timeout (Octet 11 - Bit 1)
+          Read Number of Supported IAC (Octet 11 - Bit 2)
+          Read Current IAC LAP (Octet 11 - Bit 3)
+          Write Current IAC LAP (Octet 11 - Bit 4)
+          Set AFH Host Channel Classification (Octet 12 - Bit 1)
+          Read Inquiry Scan Type (Octet 12 - Bit 4)
+          Write Inquiry Scan Type (Octet 12 - Bit 5)
+          Read Inquiry Mode (Octet 12 - Bit 6)
+          Write Inquiry Mode (Octet 12 - Bit 7)
+          Read Page Scan Type (Octet 13 - Bit 0)
+          Write Page Scan Type (Octet 13 - Bit 1)
+          Read AFH Channel Assessment Mode (Octet 13 - Bit 2)
+          Write AFH Channel Assessment Mode (Octet 13 - Bit 3)
+          Read Local Version Information (Octet 14 - Bit 3)
+          Read Local Supported Features (Octet 14 - Bit 5)
+          Read Local Extended Features (Octet 14 - Bit 6)
+          Read Buffer Size (Octet 14 - Bit 7)
+          Read BD ADDR (Octet 15 - Bit 1)
+          Read Failed Contact Counter (Octet 15 - Bit 2)
+          Reset Failed Contact Counter (Octet 15 - Bit 3)
+          Read Link Quality (Octet 15 - Bit 4)
+          Read RSSI (Octet 15 - Bit 5)
+          Read AFH Channel Map (Octet 15 - Bit 6)
+          Read Clock (Octet 15 - Bit 7)
+          Read Loopback Mode (Octet 16 - Bit 0)
+          Write Loopback Mode (Octet 16 - Bit 1)
+          Enable Device Under Test Mode (Octet 16 - Bit 2)
+          Setup Synchronous Connection (Octet 16 - Bit 3)
+          Accept Synchronous Connection Request (Octet 16 - Bit 4)
+          Reject Synchronous Connection Request (Octet 16 - Bit 5)
+          Read Extended Inquiry Response (Octet 17 - Bit 0)
+          Write Extended Inquiry Response (Octet 17 - Bit 1)
+          Refresh Encryption Key (Octet 17 - Bit 2)
+          Sniff Subrating (Octet 17 - Bit 4)
+          Read Simple Pairing Mode (Octet 17 - Bit 5)
+          Write Simple Pairing Mode (Octet 17 - Bit 6)
+          Read Local OOB Data (Octet 17 - Bit 7)
+          Read Inquiry Response TX Power Level (Octet 18 - Bit 0)
+          Write Inquiry Transmit Power Level (Octet 18 - Bit 1)
+          Read Default Erroneous Data Reporting (Octet 18 - Bit 2)
+          Write Default Erroneous Data Reporting (Octet 18 - Bit 3)
+          IO Capability Request Reply (Octet 18 - Bit 7)
+          User Confirmation Request Reply (Octet 19 - Bit 0)
+          User Confirmation Request Neg Reply (Octet 19 - Bit 1)
+          User Passkey Request Reply (Octet 19 - Bit 2)
+          User Passkey Request Negative Reply (Octet 19 - Bit 3)
+          Remote OOB Data Request Reply (Octet 19 - Bit 4)
+          Write Simple Pairing Debug Mode (Octet 19 - Bit 5)
+          Enhanced Flush (Octet 19 - Bit 6)
+          Remote OOB Data Request Neg Reply (Octet 19 - Bit 7)
+          Send Keypress Notification (Octet 20 - Bit 2)
+          IO Capability Request Negative Reply (Octet 20 - Bit 3)
+          Read Encryption Key Size (Octet 20 - Bit 4)
+          Set Event Mask Page 2 (Octet 22 - Bit 2)
+          Read Enhanced Transmit Power Level (Octet 24 - Bit 0)
+          Read LE Host Supported (Octet 24 - Bit 5)
+          Write LE Host Supported (Octet 24 - Bit 6)
+          LE Set Event Mask (Octet 25 - Bit 0)
+          LE Read Buffer Size (Octet 25 - Bit 1)
+          LE Read Local Supported Features (Octet 25 - Bit 2)
+          LE Set Random Address (Octet 25 - Bit 4)
+          LE Set Advertising Parameters (Octet 25 - Bit 5)
+          LE Read Advertising Channel TX Power (Octet 25 - Bit 6)
+          LE Set Advertising Data (Octet 25 - Bit 7)
+          LE Set Scan Response Data (Octet 26 - Bit 0)
+          LE Set Advertise Enable (Octet 26 - Bit 1)
+          LE Set Scan Parameters (Octet 26 - Bit 2)
+          LE Set Scan Enable (Octet 26 - Bit 3)
+          LE Create Connection (Octet 26 - Bit 4)
+          LE Create Connection Cancel (Octet 26 - Bit 5)
+          LE Read Accept List Size (Octet 26 - Bit 6)
+          LE Clear Accept List (Octet 26 - Bit 7)
+          LE Add Device To Accept List (Octet 27 - Bit 0)
+          LE Remove Device From Accept List (Octet 27 - Bit 1)
+          LE Connection Update (Octet 27 - Bit 2)
+          LE Set Host Channel Classification (Octet 27 - Bit 3)
+          LE Read Channel Map (Octet 27 - Bit 4)
+          LE Read Remote Used Features (Octet 27 - Bit 5)
+          LE Encrypt (Octet 27 - Bit 6)
+          LE Rand (Octet 27 - Bit 7)
+          LE Start Encryption (Octet 28 - Bit 0)
+          LE Long Term Key Request Reply (Octet 28 - Bit 1)
+          LE Long Term Key Request Neg Reply (Octet 28 - Bit 2)
+          LE Read Supported States (Octet 28 - Bit 3)
+          LE Receiver Test (Octet 28 - Bit 4)
+          LE Transmitter Test (Octet 28 - Bit 5)
+          LE Test End (Octet 28 - Bit 6)
+          Enhanced Setup Synchronous Connection (Octet 29 - Bit 3)
+          Enhanced Accept Synchronous Connection Request (Octet 29 - Bit 4)
+          Read Local Supported Codecs (Octet 29 - Bit 5)
+          Set MWS Channel Parameters (Octet 29 - Bit 6)
+          Set External Frame Configuration (Octet 29 - Bit 7)
+          Set Triggered Clock Capture (Octet 30 - Bit 5)
+          Set Connectionless Peripheral Broadcast (Octet 31 - Bit 0)
+          Start Synchronization Train (Octet 31 - Bit 2)
+          Set Reserved LT_ADDR (Octet 31 - Bit 4)
+          Delete Reserved LT_ADDR (Octet 31 - Bit 5)
+          Set Connectionless Peripheral Broadcast Data (Octet 31 - Bit 6)
+          Read Synchronization Train Parameters (Octet 31 - Bit 7)
+          Write Synchronization Train Parameters (Octet 32 - Bit 0)
+          Remote OOB Extended Data Request Reply (Octet 32 - Bit 1)
+          Read Secure Connections Host Support (Octet 32 - Bit 2)
+          Write Secure Connections Host Support (Octet 32 - Bit 3)
+          Read Authenticated Payload Timeout (Octet 32 - Bit 4)
+          Write Authenticated Payload Timeout (Octet 32 - Bit 5)
+          Read Local OOB Extended Data (Octet 32 - Bit 6)
+          Write Secure Connections Test Mode (Octet 32 - Bit 7)
+          Read Extended Page Timeout (Octet 33 - Bit 0)
+          Write Extended Page Timeout (Octet 33 - Bit 1)
+          Read Extended Inquiry Length (Octet 33 - Bit 2)
+          Write Extended Inquiry Length (Octet 33 - Bit 3)
+          LE Remote Connection Parameter Request Reply (Octet 33 - Bit 4)
+          LE Remote Connection Parameter Request Negative Reply (Octet 33 - Bit 5)
+          LE Set Data Length (Octet 33 - Bit 6)
+          LE Read Suggested Default Data Length (Octet 33 - Bit 7)
+          LE Write Suggested Default Data Length (Octet 34 - Bit 0)
+          LE Read Local P-256 Public Key (Octet 34 - Bit 1)
+          LE Generate DHKey (Octet 34 - Bit 2)
+          LE Add Device To Resolving List (Octet 34 - Bit 3)
+          LE Remove Device From Resolving List (Octet 34 - Bit 4)
+          LE Clear Resolving List (Octet 34 - Bit 5)
+          LE Read Resolving List Size (Octet 34 - Bit 6)
+          LE Read Peer Resolvable Address (Octet 34 - Bit 7)
+          LE Read Local Resolvable Address (Octet 35 - Bit 0)
+          LE Set Address Resolution Enable (Octet 35 - Bit 1)
+          LE Set Resolvable Private Address Timeout (Octet 35 - Bit 2)
+          LE Read Maximum Data Length (Octet 35 - Bit 3)
+          LE Read PHY (Octet 35 - Bit 4)
+          LE Set Default PHY (Octet 35 - Bit 5)
+          LE Set PHY (Octet 35 - Bit 6)
+          LE Enhanced Receiver Test (Octet 35 - Bit 7)
+          LE Enhanced Transmitter Test (Octet 36 - Bit 0)
+          LE Set Privacy Mode (Octet 39 - Bit 2)
+          Read Local Simple Pairing Options (Octet 41 - Bit 3)
+[2026-11-17 05:58:46.422573833] < HCI Command: Write Simple Pairing.. (0x03|0x0056) plen 1  #31 [hci0] 6.922371
+        Mode: Enabled (0x01)
+[2026-11-17 05:58:46.425921833] > HCI Event: Command Complete (0x0e) plen 4                 #32 [hci0] 6.925719
+      Write Simple Pairing Mode (0x03|0x0056) ncmd 1
+        Status: Success (0x00)
+[2026-11-17 05:58:46.425941833] < HCI Command: Write Inquiry Mode (0x03|0x0045) plen 1      #33 [hci0] 6.925739
+        Mode: Inquiry Result with RSSI or Extended Inquiry Result (0x02)
+[2026-11-17 05:58:46.429186833] > HCI Event: Command Complete (0x0e) plen 4                 #34 [hci0] 6.928984
+      Write Inquiry Mode (0x03|0x0045) ncmd 1
+        Status: Success (0x00)
+[2026-11-17 05:58:46.429205833] < HCI Command: Read Inquiry Respons.. (0x03|0x0058) plen 0  #35 [hci0] 6.929003
+[2026-11-17 05:58:46.432467833] > HCI Event: Command Complete (0x0e) plen 5                 #36 [hci0] 6.932265
+      Read Inquiry Response TX Power Level (0x03|0x0058) ncmd 1
+        Status: Success (0x00)
+        TX power: 4 dbm (0x04)
+[2026-11-17 05:58:46.432487833] < HCI Command: Read Local Extended... (0x04|0x0004) plen 1  #37 [hci0] 6.932285
+        Page: 1
+[2026-11-17 05:58:46.436574833] > HCI Event: Command Complete (0x0e) plen 14                #38 [hci0] 6.936372
+      Read Local Extended Features (0x04|0x0004) ncmd 1
+        Status: Success (0x00)
+        Page: 1/2
+        Features: 0x01 0x00 0x00 0x00 0x00 0x00 0x00 0x00
+          Secure Simple Pairing (Host Support)
+[2026-11-17 05:58:46.436685833] < HCI Command: Set Event Mask (0x03|0x0001) plen 8          #39 [hci0] 6.936483
+        Mask: 0x3dbff807fffbffff
+          Inquiry Complete
+          Inquiry Result
+          Connection Complete
+          Connection Request
+          Disconnection Complete
+          Authentication Complete
+          Remote Name Request Complete
+          Encryption Change
+          Change Connection Link Key Complete
+          Link Key Type Changed
+          Read Remote Supported Features Complete
+          Read Remote Version Information Complete
+          QoS Setup Complete
+          Command Complete
+          Command Status
+          Hardware Error
+          Flush Occurred
+          Role Change
+          Mode Change
+          Return Link Keys
+          PIN Code Request
+          Link Key Request
+          Link Key Notification
+          Loopback Command
+          Data Buffer Overflow
+          Max Slots Change
+          Read Clock Offset Complete
+          Connection Packet Type Changed
+          QoS Violation
+          Page Scan Mode Change
+          Page Scan Repetition Mode Change
+          Flow Specification Complete
+          Inquiry Result with RSSI
+          Read Remote Extended Features Complete
+          Synchronous Connection Complete
+          Synchronous Connection Changed
+          Sniff Subrating
+          Extended Inquiry Result
+          Encryption Key Refresh Complete
+          IO Capability Request
+          IO Capability Request Reply
+          User Confirmation Request
+          User Passkey Request
+          Remote OOB Data Request
+          Simple Pairing Complete
+          Link Supervision Timeout Changed
+          Enhanced Flush Complete
+          User Passkey Notification
+          Keypress Notification
+          Remote Host Supported Features Notification
+          LE Meta
+[2026-11-17 05:58:46.440568833] > HCI Event: Command Complete (0x0e) plen 4                 #40 [hci0] 6.940366
+      Set Event Mask (0x03|0x0001) ncmd 1
+        Status: Success (0x00)
+[2026-11-17 05:58:46.440600833] < HCI Command: Read Stored Link Key (0x03|0x000d) plen 7    #41 [hci0] 6.940398
+        Address: 00:00:00:00:00:00 (OUI 00-00-00)
+        Read all: 0x01
+[2026-11-17 05:58:46.444818833] > HCI Event: Command Complete (0x0e) plen 8                 #42 [hci0] 6.944616
+      Read Stored Link Key (0x03|0x000d) ncmd 1
+        Status: Success (0x00)
+        Max num keys: 3
+        Num keys: 0
+[2026-11-17 05:58:46.444839833] < HCI Command: Write Default Link P.. (0x02|0x000f) plen 2  #43 [hci0] 6.944637
+        Link policy: 0x0007
+          Enable Role Switch
+          Enable Hold Mode
+          Enable Sniff Mode
+[2026-11-17 05:58:46.448156833] > HCI Event: Command Complete (0x0e) plen 4                 #44 [hci0] 6.947954
+      Write Default Link Policy Settings (0x02|0x000f) ncmd 1
+        Status: Success (0x00)
+[2026-11-17 05:58:46.448175833] < HCI Command: Read Page Scan Activ.. (0x03|0x001b) plen 0  #45 [hci0] 6.947973
+[2026-11-17 05:58:46.451679833] > HCI Event: Command Complete (0x0e) plen 8                 #46 [hci0] 6.951477
+      Read Page Scan Activity (0x03|0x001b) ncmd 1
+        Status: Success (0x00)
+        Interval: 1280.000 msec (0x0800)
+        Window: 11.250 msec (0x0012)
+[2026-11-17 05:58:46.451697833] < HCI Command: Read Default Erroneo.. (0x03|0x005a) plen 0  #47 [hci0] 6.951495
+[2026-11-17 05:58:46.454923833] > HCI Event: Command Complete (0x0e) plen 5                 #48 [hci0] 6.954721
+      Read Default Erroneous Data Reporting (0x03|0x005a) ncmd 1
+        Status: Success (0x00)
+        Mode: Disabled (0x00)
+[2026-11-17 05:58:46.454942833] < HCI Command: Read Page Scan Type (0x03|0x0046) plen 0     #49 [hci0] 6.954740
+[2026-11-17 05:58:46.458156833] > HCI Event: Command Complete (0x0e) plen 5                 #50 [hci0] 6.957954
+      Read Page Scan Type (0x03|0x0046) ncmd 1
+        Status: Success (0x00)
+        Type: Standard Scan (0x00)
+[2026-11-17 05:58:46.458194833] < HCI Command: LE Set Event Mask (0x08|0x0001) plen 8       #51 [hci0] 6.957992
+        Mask: 0x0000000000000bff
+          LE Connection Complete
+          LE Advertising Report
+          LE Connection Update Complete
+          LE Read Remote Used Features Complete
+          LE Long Term Key Request
+          LE Remote Connection Parameter Request
+          LE Data Length Change
+          LE Read Local P-256 Public Key Complete
+          LE Generate DHKey Complete
+          LE Enhanced Connection Complete
+          LE PHY Update Complete
+[2026-11-17 05:58:46.462109833] > HCI Event: Command Complete (0x0e) plen 4                 #52 [hci0] 6.961907
+      LE Set Event Mask (0x08|0x0001) ncmd 1
+        Status: Success (0x00)
+[2026-11-17 05:58:46.462127833] < HCI Command: LE Read Advertising... (0x08|0x0007) plen 0  #53 [hci0] 6.961925
+[2026-11-17 05:58:46.465427833] > HCI Event: Command Complete (0x0e) plen 5                 #54 [hci0] 6.965225
+      LE Read Advertising Channel TX Power (0x08|0x0007) ncmd 1
+        Status: Success (0x00)
+        TX power: 5 dbm (0x05)
+[2026-11-17 05:58:46.465448833] < HCI Command: LE Read Accept List... (0x08|0x000f) plen 0  #55 [hci0] 6.965246
+[2026-11-17 05:58:46.468714833] > HCI Event: Command Complete (0x0e) plen 5                 #56 [hci0] 6.968512
+      LE Read Accept List Size (0x08|0x000f) ncmd 1
+        Status: Success (0x00)
+        Size: 255
+[2026-11-17 05:58:46.468734833] < HCI Command: LE Clear Accept List (0x08|0x0010) plen 0    #57 [hci0] 6.968532
+[2026-11-17 05:58:46.472034833] > HCI Event: Command Complete (0x0e) plen 4                 #58 [hci0] 6.971832
+      LE Clear Accept List (0x08|0x0010) ncmd 1
+        Status: Success (0x00)
+[2026-11-17 05:58:46.472053833] < HCI Command: LE Read Resolving Li.. (0x08|0x002a) plen 0  #59 [hci0] 6.971851
+[2026-11-17 05:58:46.475324833] > HCI Event: Command Complete (0x0e) plen 5                 #60 [hci0] 6.975122
+      LE Read Resolving List Size (0x08|0x002a) ncmd 1
+        Status: Success (0x00)
+        Size: 7
+[2026-11-17 05:58:46.475341833] < HCI Command: LE Clear Resolving L.. (0x08|0x0029) plen 0  #61 [hci0] 6.975139
+[2026-11-17 05:58:46.478535833] > HCI Event: Command Complete (0x0e) plen 4                 #62 [hci0] 6.978333
+      LE Clear Resolving List (0x08|0x0029) ncmd 1
+        Status: Success (0x00)
+[2026-11-17 05:58:46.478555833] < HCI Command: LE Set Resolvable Pr.. (0x08|0x002e) plen 2  #63 [hci0] 6.978353
+        Timeout: 900 seconds
+[2026-11-17 05:58:46.481922833] > HCI Event: Command Complete (0x0e) plen 4                 #64 [hci0] 6.981720
+      LE Set Resolvable Private Address Timeout (0x08|0x002e) ncmd 1
+        Status: Success (0x00)
+[2026-11-17 05:58:46.481942833] < HCI Command: LE Read Maximum Data.. (0x08|0x002f) plen 0  #65 [hci0] 6.981740
+[2026-11-17 05:58:46.485847833] > HCI Event: Command Complete (0x0e) plen 12                #66 [hci0] 6.985645
+      LE Read Maximum Data Length (0x08|0x002f) ncmd 1
+        Status: Success (0x00)
+        Max TX octets: 251
+        Max TX time: 2120
+        Max RX octets: 251
+        Max RX time: 2120
+[2026-11-17 05:58:46.485867833] < HCI Command: LE Read Suggested De.. (0x08|0x0023) plen 0  #67 [hci0] 6.985665
+[2026-11-17 05:58:46.489404833] > HCI Event: Command Complete (0x0e) plen 8                 #68 [hci0] 6.989202
+      LE Read Suggested Default Data Length (0x08|0x0023) ncmd 1
+        Status: Success (0x00)
+        TX octets: 251
+        TX time: 2120
+[2026-11-17 05:58:46.489422833] < HCI Command: Write LE Host Suppor.. (0x03|0x006d) plen 2  #69 [hci0] 6.989220
+        Supported: 0x01
+        Simultaneous: 0x00
+[2026-11-17 05:58:46.492837833] > HCI Event: Command Complete (0x0e) plen 4                 #70 [hci0] 6.992635
+      Write LE Host Supported (0x03|0x006d) ncmd 1
+        Status: Success (0x00)
+[2026-11-17 05:58:46.492857833] < HCI Command: Read Local Extended... (0x04|0x0004) plen 1  #71 [hci0] 6.992655
+        Page: 2
+[2026-11-17 05:58:46.496962833] > HCI Event: Command Complete (0x0e) plen 14                #72 [hci0] 6.996760
+      Read Local Extended Features (0x04|0x0004) ncmd 1
+        Status: Success (0x00)
+        Page: 2/2
+        Features: 0x05 0x00 0x00 0x00 0x00 0x00 0x00 0x00
+          Connectionless Peripheral Broadcast - Central
+          Synchronization Train
+[2026-11-17 05:58:46.497018833] < HCI Command: Delete Stored Link Key (0x03|0x0012) plen 7  #73 [hci0] 6.996816
+        Address: 00:00:00:00:00:00 (OUI 00-00-00)
+        Delete all: 0x01
+[2026-11-17 05:58:46.501073833] > HCI Event: Command Complete (0x0e) plen 6                 #74 [hci0] 7.000871
+      Delete Stored Link Key (0x03|0x0012) ncmd 1
+        Status: Success (0x00)
+        Num keys: 0
+[2026-11-17 05:58:46.501093833] < HCI Command: Set Event Mask Page 2 (0x03|0x0063) plen 8   #75 [hci0] 7.000891
+        Mask: 0x000000000030c000
+          Triggered Clock Capture
+          Synchronization Train Complete
+          Peripheral Page Response Timeout
+          Connectionless Peripheral Broadcast Channel Map Change
+[2026-11-17 05:58:46.504969833] > HCI Event: Command Complete (0x0e) plen 4                 #76 [hci0] 7.004767
+      Set Event Mask Page 2 (0x03|0x0063) ncmd 1
+        Status: Success (0x00)
+[2026-11-17 05:58:46.504985833] < HCI Command: Read Local Supported.. (0x04|0x000b) plen 0  #77 [hci0] 7.004783
+[2026-11-17 05:58:46.508721833] > HCI Event: Command Complete (0x0e) plen 11                #78 [hci0] 7.008519
+      Read Local Supported Codecs (0x04|0x000b) ncmd 1
+        Status: Success (0x00)
+        Number of supported codecs: 5
+          Codec: u-law log (0x00)
+          Codec: A-law log (0x01)
+          Codec: CVSD (0x02)
+          Codec: Transparent (0x03)
+          Codec: mSBC (0x05)
+        Number of vendor codecs: 0
+[2026-11-17 05:58:46.508742833] < HCI Command: Read Local Simple Pa.. (0x04|0x000c) plen 0  #79 [hci0] 7.008540
+[2026-11-17 05:58:46.512072833] > HCI Event: Command Complete (0x0e) plen 6                 #80 [hci0] 7.011870
+      Read Local Simple Pairing Options (0x04|0x000c) ncmd 1
+        Status: Success (0x00)
+        Pairing options: 0x01
+        Max encryption key size: 16 octets
+[2026-11-17 05:58:46.512092833] < HCI Command: Read Synchronization.. (0x03|0x0077) plen 0  #81 [hci0] 7.011890
+[2026-11-17 05:58:46.515904833] > HCI Event: Command Complete (0x0e) plen 11                #82 [hci0] 7.015702
+      Read Synchronization Train Parameters (0x03|0x0077) ncmd 1
+        Status: Success (0x00)
+        Interval: 80.000 msec (0x0080)
+        Timeout: 120000.000 msec (0x0002ee00)
+        Service data: 0x00
+[2026-11-17 05:58:46.515923833] < HCI Command: LE Write Suggested D.. (0x08|0x0024) plen 4  #83 [hci0] 7.015721
+        TX octets: 251
+        TX time: 2120
+[2026-11-17 05:58:46.519491833] > HCI Event: Command Complete (0x0e) plen 4                 #84 [hci0] 7.019289
+      LE Write Suggested Default Data Length (0x08|0x0024) ncmd 1
+        Status: Success (0x00)
+[2026-11-17 05:58:46.519510833] < HCI Command: LE Set Default PHY (0x08|0x0031) plen 3      #85 [hci0] 7.019308
+        All PHYs preference: 0x00
+        TX PHYs preference: 0x01
+          LE 1M
+        RX PHYs preference: 0x01
+          LE 1M
+[2026-11-17 05:58:46.523012833] > HCI Event: Command Complete (0x0e) plen 4                 #86 [hci0] 7.022810
+      LE Set Default PHY (0x08|0x0031) ncmd 1
+        Status: Success (0x00)
+[2026-11-17 05:58:46.523044833] = Index Info: C0:09:25:E8:3A.. (Marvell Technology Group Ltd.)  [hci0] 7.022842
+[2026-11-17 05:58:46.523107833] < HCI Command: LE Set Advertising... (0x08|0x0008) plen 32  #87 [hci0] 7.022905
+        Length: 3
+        TX power: 5 dBm
+[2026-11-17 05:58:46.529182833] > HCI Event: Command Complete (0x0e) plen 4                 #88 [hci0] 7.028980
+      LE Set Advertising Data (0x08|0x0008) ncmd 1
+        Status: Success (0x00)
+[2026-11-17 05:58:46.529203833] < HCI Command: LE Set Scan Respons.. (0x08|0x0009) plen 32  #89 [hci0] 7.029001
+        Length: 8
+        Name (complete): robot
+[2026-11-17 05:58:46.535290833] > HCI Event: Command Complete (0x0e) plen 4                 #90 [hci0] 7.035088
+      LE Set Scan Response Data (0x08|0x0009) ncmd 1
+        Status: Success (0x00)
+[2026-11-17 05:58:46.535315833] < HCI Command: Write Local Name (0x03|0x0013) plen 248      #91 [hci0] 7.035113
+        Name: robot
+[2026-11-17 05:58:46.560642833] > HCI Event: Command Complete (0x0e) plen 4                 #92 [hci0] 7.060440
+      Write Local Name (0x03|0x0013) ncmd 1
+        Status: Success (0x00)
+[2026-11-17 05:58:46.560671833] < HCI Command: Write Extended Inq.. (0x03|0x0052) plen 241  #93 [hci0] 7.060469
+        FEC: Not required (0x00)
+        Name (complete): robot
+        TX power: 4 dBm
+        Device ID: USB Implementer's Forum assigned (0x0002)
+          Vendor: Linux Foundation (0x1d6b)
+          Product: 0x0246
+          Version: 5.4.0 (0x0540)
+        16-bit Service UUIDs (complete): 5 entries
+          Generic Access Profile (0x1800)
+          Generic Attribute Profile (0x1801)
+          Device Information (0x180a)
+          A/V Remote Control (0x110e)
+          A/V Remote Control Target (0x110c)
+[2026-11-17 05:58:46.585619833] > HCI Event: Command Complete (0x0e) plen 4                 #94 [hci0] 7.085417
+      Write Extended Inquiry Response (0x03|0x0052) ncmd 1
+        Status: Success (0x00)
+[2026-11-17 05:58:46.585674833] @ MGMT Event: Command Complete (0x0001) plen 7         {0x0001} [hci0] 7.085472
+      Set Powered (0x0005) plen 4
+        Status: Success (0x00)
+        Current settings: 0x00000ad1
+          Powered
+          Bondable
+          Secure Simple Pairing
+          BR/EDR
+          Low Energy
+          Secure Connections
+[2026-11-17 05:58:46.586919833] @ MGMT Open: 87 (privileged) version 1.21                     {0x0002} 7.086717
+[2026-11-17 05:58:46.586963833] @ MGMT Command: Remove Advertising (0x003f) plen 1     {0x0002} [hci0] 7.086761
+        Instance: 0
+[2026-11-17 05:58:46.586971833] @ MGMT Event: Command Status (0x0002) plen 3           {0x0002} [hci0] 7.086769
+      Remove Advertising (0x003f)
+        Status: Invalid Parameters (0x0d)
+[2026-11-17 05:58:46.587135833] < HCI Command: Write Local Name (0x03|0x0013) plen 248      #95 [hci0] 7.086933
+        Name: Charlie
+[2026-11-17 05:58:46.612525833] > HCI Event: Command Complete (0x0e) plen 4                 #96 [hci0] 7.112323
+      Write Local Name (0x03|0x0013) ncmd 1
+        Status: Success (0x00)
+[2026-11-17 05:58:46.612555833] @ MGMT Event: Local Name Changed (0x0008) plen 260     {0x0002} [hci0] 7.112353
+        Name: Charlie
+        Short name: 
+[2026-11-17 05:58:46.612555833] @ MGMT Event: Local Name Changed (0x0008) plen 260     {0x0001} [hci0] 7.112353
+        Name: Charlie
+        Short name: 
+[2026-11-17 05:58:46.632944833] @ MGMT Command: Add Extended Adver.. (0x0054) plen 18  {0x0002} [hci0] 7.132742
+        Instance: 1
+        Flags: 0x0001000b
+          Switch into Connectable mode
+          Advertise as Discoverable
+          Add Flags field to Advertising Data
+          Unknown advertising flag (0x00010000)
+        Duration: 0
+        Timeout: 0
+        Min advertising interval: 0.000 msec (0x0000)
+        Max advertising interval: 0.000 msec (0x0000)
+        TX power: 0 dbm (0x00)
+[2026-11-17 05:58:46.632968833] @ MGMT Event: Command Complete (0x0001) plen 7         {0x0002} [hci0] 7.132766
+      Add Extended Advertising Parameters (0x0054) plen 4
+        Status: Success (0x00)
+        Instance: 1
+        TX power: 127 dbm (0x7f)
+        Available adv data len: 28
+        Available scan rsp data len: 31
+[2026-11-17 05:58:46.633003833] @ MGMT Command: Add Extended Adver.. (0x0055) plen 30  {0x0002} [hci0] 7.132801
+        Instance: 1
+        Advertising data length: 18
+        128-bit Service UUIDs (complete): 1 entry
+          Vendor specific
+        Scan response length: 9
+        Name (complete): Charlie
+[2026-11-17 05:58:46.633041833] < HCI Command: Read Local Name (0x03|0x0014) plen 0         #97 [hci0] 7.132839
+[2026-11-17 05:58:46.633032833] @ MGMT Event: Advertising Added (0x0023) plen 1        {0x0001} [hci0] 7.132830
+        Instance: 1
+[2026-11-17 05:58:46.657858833] > HCI Event: Command Complete (0x0e) plen 252               #98 [hci0] 7.157656
+      Read Local Name (0x03|0x0014) ncmd 1
+        Status: Success (0x00)
+        Name: Charlie
+[2026-11-17 05:58:46.657886833] < HCI Command: LE Set Advertising... (0x08|0x0008) plen 32  #99 [hci0] 7.157684
+        Length: 21
+        Flags: 0x02
+          LE General Discoverable Mode
+        128-bit Service UUIDs (complete): 1 entry
+          Vendor specific
+[2026-11-17 05:58:46.664073833] > HCI Event: Command Complete (0x0e) plen 4                #100 [hci0] 7.163871
+      LE Set Advertising Data (0x08|0x0008) ncmd 1
+        Status: Success (0x00)
+[2026-11-17 05:58:46.664111833] < HCI Command: LE Set Scan Respon.. (0x08|0x0009) plen 32  #101 [hci0] 7.163909
+        Length: 9
+        Name (complete): Charlie
+[2026-11-17 05:58:46.670183833] > HCI Event: Command Complete (0x0e) plen 4                #102 [hci0] 7.169981
+      LE Set Scan Response Data (0x08|0x0009) ncmd 1
+        Status: Success (0x00)
+[2026-11-17 05:58:46.670208833] < HCI Command: LE Set Advertising.. (0x08|0x0006) plen 15  #103 [hci0] 7.170006
+        Min advertising interval: 152.500 msec (0x00f4)
+        Max advertising interval: 211.250 msec (0x0152)
+        Type: Connectable undirected - ADV_IND (0x00)
+        Own address type: Public (0x00)
+        Direct address type: Public (0x00)
+        Direct address: 00:00:00:00:00:00 (OUI 00-00-00)
+        Channel map: 37, 38, 39 (0x07)
+        Filter policy: Allow Scan Request from Any, Allow Connect Request from Any (0x00)
+[2026-11-17 05:58:46.674859833] > HCI Event: Command Complete (0x0e) plen 4                #104 [hci0] 7.174657
+      LE Set Advertising Parameters (0x08|0x0006) ncmd 1
+        Status: Success (0x00)
+[2026-11-17 05:58:46.674882833] < HCI Command: LE Set Advertise En.. (0x08|0x000a) plen 1  #105 [hci0] 7.174680
+        Advertising: Enabled (0x01)
+[2026-11-17 05:58:46.678586833] > HCI Event: Command Complete (0x0e) plen 4                #106 [hci0] 7.178384
+      LE Set Advertise Enable (0x08|0x000a) ncmd 1
+        Status: Success (0x00)
+[2026-11-17 05:58:46.678620833] @ MGMT Event: Command Complete (0x0001) plen 4         {0x0002} [hci0] 7.178418
+      Add Extended Advertising Data (0x0055) plen 1
+        Status: Success (0x00)
+        Instance: 1
+[2026-11-17 05:58:46.682031833] @ MGMT Command: Add UUID (0x0010) plen 17              {0x0001} [hci0] 7.181829
+        UUID: Vendor specific
+        Service class: 0x00
+[2026-11-17 05:58:46.682051833] < HCI Command: Write Extended In.. (0x03|0x0052) plen 241  #107 [hci0] 7.181849
+        FEC: Not required (0x00)
+        Name (complete): Charlie
+        TX power: 4 dBm
+        Device ID: USB Implementer's Forum assigned (0x0002)
+          Vendor: Linux Foundation (0x1d6b)
+          Product: 0x0246
+          Version: 5.4.0 (0x0540)
+        16-bit Service UUIDs (complete): 5 entries
+          Generic Access Profile (0x1800)
+          Generic Attribute Profile (0x1801)
+          Device Information (0x180a)
+          A/V Remote Control (0x110e)
+          A/V Remote Control Target (0x110c)
+        128-bit Service UUIDs (complete): 1 entry
+          Vendor specific
+[2026-11-17 05:58:46.706984833] > HCI Event: Command Complete (0x0e) plen 4                #108 [hci0] 7.206782
+      Write Extended Inquiry Response (0x03|0x0052) ncmd 1
+        Status: Success (0x00)
+[2026-11-17 05:58:46.707024833] @ MGMT Event: Command Complete (0x0001) plen 6         {0x0001} [hci0] 7.206822
+      Add UUID (0x0010) plen 3
+        Status: Success (0x00)
+        Class: 0x000000
+          Major class: Miscellaneous
+          Minor class: 0x00
+[2026-11-17 05:58:48.300028833] @ MGMT Command: Set IO Capability (0x0018) plen 1      {0x0001} [hci0] 8.799826
+        Capability: KeyboardDisplay (0x04)
+[2026-11-17 05:58:48.300056833] @ MGMT Event: Command Complete (0x0001) plen 3         {0x0001} [hci0] 8.799854
+      Set IO Capability (0x0018) plen 0
+        Status: Success (0x00)

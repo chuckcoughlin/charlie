@@ -13,6 +13,7 @@ from .actions.Bow import Bow
 from .actions.ChainActions import ChainActions
 from .actions.Countin import Countin
 from .actions.DanceJig import DanceJig
+from .actions.Flex import Flex
 from .actions.Stand import Stand
 from .actions.Trial import Trial
 from .actions.Wave import Wave
@@ -28,6 +29,7 @@ class IrishAgent(AgentBase):
         self.bow_action   = Bow(self,robot)
         self.chain_action = ChainActions(self,robot)
         self.count_action = Countin(self,robot)
+        self.flex_action = Flex(self,robot)
         self.jig_action   = DanceJig(self,robot)
         self.stand_action = Stand(self,robot)
         self.trial_action   = Trial(self,robot)
@@ -55,6 +57,7 @@ class IrishAgent(AgentBase):
         self.page_proxy.register_component(self.page_id, self.bow_action.component)
         self.page_proxy.register_component(self.page_id, self.chain_action.component)
         self.page_proxy.register_component(self.page_id, self.count_action.component)
+        self.page_proxy.register_component(self.page_id, self.flex_action.component)
         self.page_proxy.register_component(self.page_id, self.trial_action.component)
         self.page_proxy.register_component(self.page_id, self.jig_action.component)
         self.page_proxy.register_component(self.page_id, self.stand_action.component)

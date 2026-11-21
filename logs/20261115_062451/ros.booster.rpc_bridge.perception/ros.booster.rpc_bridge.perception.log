@@ -1,0 +1,27 @@
+2026-11-14T22:24:53.022639Z  INFO waiting for dependencies dependencies=rtc_client audio lui
+2026-11-14T22:24:57.825248Z  INFO dependency online dependency="audio"
+2026-11-14T22:25:03.227173Z  INFO dependency online dependency="rtc_client"
+2026-11-14T22:25:08.328583Z  INFO dependency online dependency="lui"
+[INFO] [launch]: All log files can be found below /root/.ros/log/2026-11-15-06-25-08-657983-robot-6531
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [launch.user]: booster_rpc_bridge perception launch: camera=BoosterMipi, is_nvidia_platform=False
+[INFO] [rpc_service_node-1]: process started with pid [6568]
+[INFO] [rpc_service_node-2]: process started with pid [6570]
+[INFO] [rpc_service_node-3]: process started with pid [6572]
+[INFO] [rpc_client_node-4]: process started with pid [6584]
+[INFO] [rpc_service_node-5]: process started with pid [6590]
+[rpc_service_node-2] [INFO] [1794695109.044908019] [light_rpc_service_bridge]: Initializing Bridge: TopicPrefix=[LightControlApiTopic], Service=[booster_light_service], Timeout=[3000ms]
+[rpc_client_node-4] [INFO] [1794695109.195522494] [handeye_rpc_client_bridge]: Starting RPC Client Bridge: DDS[HandEyeCalibApiTopic] -> ROS2 Service[booster_handeye_calib_service]
+[rpc_service_node-5] [INFO] [1794695109.263948146] [x5_camera_rpc_service_bridge]: Initializing Bridge: TopicPrefix=[X5CameraControl], Service=[booster_x5_camera_service], Timeout=[3000ms]
+[rpc_service_node-2] [INFO] [1794695109.284389468] [rpc_main]: Executor Started. Waiting for discovery...
+[rpc_client_node-4] [INFO] [1794695109.342879949] [rpc_client_main]: RPC Client Node Running...
+[rpc_service_node-5] [INFO] [1794695109.383546295] [rpc_main]: Executor Started. Waiting for discovery...
+[rpc_service_node-3] [INFO] [1794695109.567767046] [lui_rpc_service_bridge]: Initializing Bridge: TopicPrefix=[LuiApiTopic], Service=[booster_lui_service], Timeout=[3000ms]
+[rpc_service_node-3] [INFO] [1794695109.587071828] [rpc_main]: Executor Started. Waiting for discovery...
+[rpc_service_node-2] [INFO] [1794695109.761645994] [light_rpc_service_bridge]: Link Established! Creating Service: booster_light_service
+[rpc_service_node-5] [INFO] [1794695109.883666701] [x5_camera_rpc_service_bridge]: Link Established! Creating Service: booster_x5_camera_service
+[rpc_service_node-3] [INFO] [1794695110.086720419] [lui_rpc_service_bridge]: Link Established! Creating Service: booster_lui_service
+[rpc_service_node-1] [INFO] [1794695110.122175721] [rtc_rpc_service_bridge]: Initializing Bridge: TopicPrefix=[AiApiTopic], Service=[booster_rtc_service], Timeout=[10000ms]
+[rpc_service_node-1] [INFO] [1794695110.142257571] [rpc_main]: Executor Started. Waiting for discovery...
+[rpc_client_node-4] [INFO] [1794695110.343071333] [handeye_rpc_client_bridge]: Target ROS2 Service [booster_handeye_calib_service] is connected and ready!
+[rpc_service_node-1] [INFO] [1794695110.642516203] [rtc_rpc_service_bridge]: Link Established! Creating Service: booster_rtc_service

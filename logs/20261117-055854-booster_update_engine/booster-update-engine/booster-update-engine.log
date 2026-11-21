@@ -1,0 +1,16 @@
+[11-17 05:58:54.860246] [info] [T-1512] [logger.cpp:68] CleanLog: folder name is not in timestamp format, skipping: /var/log/booster/20261115_001058
+[11-17 05:58:54.860318] [info] [T-1512] [logger.cpp:68] CleanLog: folder name is not in timestamp format, skipping: /var/log/booster/20261115_034342
+[11-17 05:58:54.860353] [info] [T-1512] [logger.cpp:68] CleanLog: folder name is not in timestamp format, skipping: /var/log/booster/20261115_062451
+[11-17 05:58:54.860363] [info] [T-1512] [logger.cpp:68] CleanLog: folder name is not in timestamp format, skipping: /var/log/booster/rerun_log
+[11-17 05:58:54.860803] [info] [T-1512] [logger.cpp:68] CleanLog: folder name is not in timestamp format, skipping: /var/log/booster/20261108_094006
+[11-17 05:58:54.860836] [info] [T-1512] [logger.cpp:68] CleanLog: folder name is not in timestamp format, skipping: /var/log/booster/frame_work
+[11-17 05:58:54.860859] [info] [T-1512] [logger.cpp:74] CleanLog: remove /var/log/booster/20261108-094003-booster_update_engine
+[11-17 05:58:54.862522] [info] [T-1512] [logger.cpp:74] CleanLog: remove /var/log/booster/20261108-094004-btmon
+[11-17 05:58:54.862866] [info] [T-1512] [logger.cpp:68] CleanLog: folder name is not in timestamp format, skipping: /var/log/booster/20261110_055954
+[11-17 05:58:54.863329] [info] [T-1512] [logger.cpp:68] CleanLog: folder name is not in timestamp format, skipping: /var/log/booster/20261110_061600
+[11-17 05:58:54.863388] [info] [T-1512] [logger.cpp:68] CleanLog: folder name is not in timestamp format, skipping: /var/log/booster/auto_handeye_calib_runs
+[11-17 05:58:54.863413] [info] [T-1512] [logger.cpp:68] CleanLog: folder name is not in timestamp format, skipping: /var/log/booster/booster_shell
+[11-17 05:58:54.863423] [info] [T-1512] [logger.cpp:68] CleanLog: folder name is not in timestamp format, skipping: /var/log/booster/20261114_051757
+[11-17 05:58:54.863455] [info] [T-1512] [logger.cpp:68] CleanLog: folder name is not in timestamp format, skipping: /var/log/booster/20261114_072554
+[11-17 05:58:54.865948] [info] [T-1512] [robot_info_manager.cpp:143] Detected robot info manager machine type: 2
+[11-17 05:58:54.869585] [info] [T-1551] [:] Server listening on 0.0.0.0:50052

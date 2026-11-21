@@ -1,0 +1,7 @@
+[11-15 06:24:53.264369] [info] [T-4512] [main_container.cpp:22] ChannelFactory InitWithConfigPath: /opt/booster/config/dds_configs/single-board_configs/fastdds_profile.xml
+[11-15 06:24:53.264483] [info] [T-4512] [main_container.cpp:28] Booster camera container bootstrap
+[11-15 06:24:53.786266] [info] [T-4512] [camera_devices_catalog.cpp:340] camera_device_catalog: extrinsics from /opt/booster/vision.yaml xyz=(-0.0036802,0.0502182,-0.00849908) rpy=(-1.54008,0.00381208,-1.51467)
+[11-15 06:24:54.074882] [info] [T-4512] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-15 06:24:54.075969] [info] [T-4512] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 64
+[11-15 06:24:54.076756] [info] [T-4512] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 64
+[11-15 06:24:54.077480] [info] [T-4512] [camera_api_rpc_server.cpp:103] camera_api_rpc: camera=head rgb_info_ch=rt/boostercamera/head/rgb/camera_info depth_info_ch=rt/boostercamera/head/depth/camera_info published_topics_count=4 color_format_catalog=5 extrinsics_loaded=true

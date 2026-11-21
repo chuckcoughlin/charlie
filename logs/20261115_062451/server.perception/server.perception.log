@@ -1,0 +1,23 @@
+[11-15 06:24:53.555640] [info] [T-4510] [main_container.cpp:116] Server perception container bootstrap
+[11-15 06:24:57.757255] [info] [T-4510] [main_container.cpp:121] Server perception container dependent online: audio
+[11-15 06:24:57.757272] [info] [T-4510] [main_container.cpp:74] Server perception container starting service
+[11-15 06:24:57.815157] [info] [T-4510] [perception_server.cpp:31] Perception server started.
+[11-15 06:24:57.818063] [info] [T-4510] [rpc_server.cpp:377] RpcServer init
+[11-15 06:24:57.818403] [info] [T-4510] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-15 06:24:59.020576] [info] [T-4510] [yaml_parser.h:63] Missing key: EnableCameraBridge. Using default.
+[11-15 06:25:00.131353] [info] [T-5790] [rpc_server.cpp:675] Received system activated request
+[11-15 06:25:00.131384] [info] [T-5790] [rpc_server.cpp:392] Play system activated sound through audio service, path=/opt/booster/ServerPerception/resource/system_activated.wav
+[11-15 06:25:00.132257] [info] [T-5790] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-15 06:25:00.217264] [info] [T-5790] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-15 06:25:00.218591] [info] [T-5790] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-15 06:25:00.219859] [info] [T-5790] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-15 06:25:00.223077] [info] [T-5790] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-15 06:25:00.224709] [info] [T-5790] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-15 06:25:00.226068] [info] [T-5790] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-15 06:25:00.227340] [info] [T-5790] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-15 06:25:00.228544] [info] [T-5790] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-15 06:25:00.235062] [info] [T-5790] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-15 06:25:00.245451] [info] [T-5790] [:] ChannelSubscriber::InitChannel: setting reliability: 0, queue_capacity: 64
+[11-15 06:25:00.246475] [info] [T-5790] [:] ChannelSubscriber::InitChannel: setting reliability: 0, queue_capacity: 64
+[11-15 06:25:01.995748] [info] [T-5790] [rpc_server.cpp:418] Play system activated sound completed
+[11-15 06:25:02.015986] [info] [T-5790] [rpc_server.cpp:677] Play system activated sound result: 0

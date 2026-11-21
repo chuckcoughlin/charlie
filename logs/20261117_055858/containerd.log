@@ -1,0 +1,645 @@
+2026-11-17T05:58:58.920951086+08:00  INFO booster_containerd::instance: acquired host-wide containerd instance lock path=/run/booster-containerd/containerd.lock
+2026-11-17T05:58:58.921379307+08:00  INFO booster_containerd::coredump: configuring mandatory coredump policy previous_core_pattern=/var/crash/core_%e_%p_%t_%h previous_core_uses_pid=1 previous_core_pipe_limit=0 handler=/opt/booster/bin/containerd_coredump socket=/run/booster-containerd/coredump.sock
+2026-11-17T05:58:58.921526023+08:00  INFO booster_containerd::coredump: coredump coordinator started socket=/run/booster-containerd/coredump.sock core_pattern=|/opt/booster/bin/containerd_coredump 3920 %P %p %s %u %g %d %c %t %h %e %E %I %i
+2026-11-17T05:58:58.921547846+08:00  INFO booster_containerd::daemon: Starting log_service, bin: /opt/booster/bin/log_service, socket: /run/booster/log_service.sock, log_path: /var/log/booster/20261117_055858/log_service.log
+2026-11-17T05:58:58.921554148+08:00  INFO booster_containerd::daemon: Using containerd process group for log_service pid=3920 pgid=3282
+2026-11-17T05:58:59.129069342+08:00  INFO booster_containerd::daemon: Starting config_service, bin: /opt/booster/bin/config_service, template_config: /opt/booster/config/containerd/config.yaml, runtime_config: /etc/booster/config/containerd/config.yaml, socket: /run/booster/config_service.sock, log_path: /var/log/booster/20261117_055858/config_service.log
+2026-11-17T05:58:59.338808504+08:00  INFO booster_containerd::daemon: Starting login_daemon, bin: /opt/booster/bin/login_daemon, log_path: /var/log/booster/20261117_055858/login_daemon.log
+2026-11-17T05:58:59.548297774+08:00  INFO booster_containerd::daemon: Starting rpc server
+2026-11-17T05:58:59.548369804+08:00  INFO booster_containerd::daemon: Starting containerd_gateway, bin: /opt/booster/bin/containerd_gateway, listen: 0.0.0.0:20011, containerd: 127.0.0.1:20001, log_path: /var/log/booster/20261117_055858/containerd_gateway.log
+2026-11-17T05:58:59.549803943+08:00  INFO booster_containerd::rpc::server: Serving RPC server on 127.0.0.1:20001
+2026-11-17T05:58:59.758625362+08:00  INFO booster_containerd::daemon: Starting signal handler
+2026-11-17T05:58:59.762089982+08:00  INFO booster_containerd::daemon: Starting lifecycle manager
+2026-11-17T05:58:59.762171439+08:00  INFO booster_containerd::daemon: Auto booting all services
+2026-11-17T05:58:59.762305395+08:00  INFO booster_containerd::container: Booting service: server.motion
+2026-11-17T05:58:59.762577160+08:00  INFO booster_containerd::container: Starting up proxy
+2026-11-17T05:58:59.762674033+08:00  INFO booster_containerd::container: Booting service: ros.booster.auto_handeye_calib
+2026-11-17T05:58:59.762929549+08:00  INFO booster_containerd::container: Booting service: motion
+2026-11-17T05:58:59.763076994+08:00  INFO booster_containerd::container: Booting service: ros.booster.video_stream
+2026-11-17T05:58:59.763193086+08:00  INFO booster_containerd::container: Booting service: ros.booster.rpc_bridge.motion
+2026-11-17T05:58:59.763429175+08:00  INFO booster_containerd::proxy::master: Starting transport
+2026-11-17T05:58:59.763678493+08:00  INFO booster_containerd::container: Booting service: ros.robot_state_publisher
+2026-11-17T05:58:59.763958071+08:00  INFO booster_containerd::container: Booting service: booster.shell
+2026-11-17T05:58:59.764047913+08:00  INFO booster_containerd::container: Booting service: remote_controller
+2026-11-17T05:58:59.764863262+08:00  INFO booster_containerd::container: Booting service: device_gateway
+2026-11-17T05:58:59.766056728+08:00  INFO booster_containerd::container: Booting service: rs_message
+2026-11-17T05:58:59.765037321+08:00  INFO booster_containerd::container: Booting service: server.perception
+2026-11-17T05:58:59.767871485+08:00  INFO booster_containerd::container: Booting service: ros.agent_manager
+2026-11-17T05:58:59.768632303+08:00  INFO booster_containerd::container: Booting service: battery_daemon
+2026-11-17T05:58:59.770338885+08:00  INFO booster_containerd::container: Booting service: booster_camera
+2026-11-17T05:58:59.773608665+08:00  INFO booster_containerd::container: Booting service: audio
+2026-11-17T05:58:59.773778870+08:00  INFO booster_containerd::container: Booting service: rtc_client
+2026-11-17T05:58:59.770524350+08:00  INFO booster_containerd::container: Booting service: rerun_logger
+2026-11-17T05:58:59.779952657+08:00  INFO booster_containerd::container: Booting service: ros.booster.rpc_bridge.perception
+2026-11-17T05:58:59.780494782+08:00  INFO booster_containerd::container: BOOTSTRAP, service: ros.booster.auto_handeye_calib
+2026-11-17T05:58:59.781725904+08:00  INFO booster_containerd::container: Booting service: robot_core
+2026-11-17T05:58:59.781924754+08:00  INFO booster_containerd::container: Booting service: lui
+2026-11-17T05:58:59.788071926+08:00  INFO booster_containerd::container: BOOTSTRAP, service: ros.robot_state_publisher
+2026-11-17T05:58:59.794821952+08:00  INFO booster_containerd::container: PREPARE, service: ros.booster.auto_handeye_calib
+2026-11-17T05:58:59.794855389+08:00  INFO booster_containerd::container: ONLINE, service: ros.booster.auto_handeye_calib
+2026-11-17T05:58:59.795017156+08:00  INFO booster_containerd::container: BOOTSTRAP, service: ros.booster.video_stream
+2026-11-17T05:58:59.795137102+08:00  INFO booster_containerd::container: BOOTSTRAP, service: booster.shell
+2026-11-17T05:58:59.796043126+08:00  INFO booster_containerd::container: BOOTSTRAP, service: ros.agent_manager
+2026-11-17T05:58:59.796199321+08:00  INFO booster_containerd::container: PREPARE, service: ros.agent_manager
+2026-11-17T05:58:59.807660817+08:00  INFO booster_containerd::container: BOOTSTRAP, service: ros.booster.rpc_bridge.perception
+2026-11-17T05:58:59.808026018+08:00  INFO booster_containerd::container: PREPARE, service: ros.booster.rpc_bridge.perception
+2026-11-17T05:58:59.808719859+08:00  INFO booster_containerd::container: BOOTSTRAP, service: ros.booster.rpc_bridge.motion
+2026-11-17T05:58:59.809066780+08:00  INFO booster_containerd::container: PREPARE, service: ros.booster.rpc_bridge.motion
+2026-11-17T05:58:59.812640356+08:00  INFO booster_containerd::container: PREPARE, service: ros.booster.video_stream
+2026-11-17T05:58:59.812657179+08:00  INFO booster_containerd::container: ONLINE, service: ros.booster.video_stream
+2026-11-17T05:58:59.825569220+08:00  INFO booster_containerd::container: PREPARE, service: ros.robot_state_publisher
+2026-11-17T05:58:59.825582866+08:00  INFO booster_containerd::container: ONLINE, service: ros.robot_state_publisher
+2026-11-17T05:58:59.832359088+08:00  INFO booster_containerd::container: PREPARE, service: booster.shell
+2026-11-17T05:58:59.832372578+08:00  INFO booster_containerd::container: ONLINE, service: booster.shell
+/workspace/booster_foundation/booster_container/src/booster_container.cpp:112 BoosterContainer: Init spdlog: log_dir = /var/log/booster/20261117_055858, container_name = robot_core, pid: 4534, ppid: 3920
+Setup spdlog success. parent_log_dir = /var/log/booster/20261117_055858, log_dir = /var/log/booster/20261117_055858/robot_core, proc_name = robot_core, pid = 4534, ppid = 3920
+Spd log file name = /var/log/booster/20261117_055858/robot_core/robot_core.log
+2026-11-17T05:58:59.842708210+08:00  INFO booster_containerd::container: BOOTSTRAP, service: robot_core
+2026-11-17T05:58:59.857732034+08:00  INFO booster_containerd::container: PREPARE, service: robot_core
+/workspace/booster_foundation/booster_container/src/booster_container.cpp:112 BoosterContainer: Init spdlog: log_dir = /var/log/booster/20261117_055858, container_name = rs_message, pid: 4514, ppid: 3920
+Setup spdlog success. parent_log_dir = /var/log/booster/20261117_055858, log_dir = /var/log/booster/20261117_055858/rs_message, proc_name = rs_message, pid = 4514, ppid = 3920
+Spd log file name = /var/log/booster/20261117_055858/rs_message/rs_message.log
+2026-11-17T05:58:59.868367400+08:00  INFO booster_containerd::container: BOOTSTRAP, service: rs_message
+/workspace/booster_foundation/booster_container/src/booster_container.cpp:112 BoosterContainer: Init spdlog: log_dir = /var/log/booster/20261117_055858, container_name = device_gateway, pid: 4510, ppid: 3920
+Setup spdlog success. parent_log_dir = /var/log/booster/20261117_055858, log_dir = /var/log/booster/20261117_055858/device_gateway, proc_name = device_gateway, pid = 4510, ppid = 3920
+Spd log file name = /var/log/booster/20261117_055858/device_gateway/device_gateway.log
+2026-11-17T05:58:59.941402286+08:00  INFO booster_containerd::container: BOOTSTRAP, service: device_gateway
+2026-11-17T05:58:59.941535252+08:00  INFO booster_containerd::container: PREPARE, service: device_gateway
+[2026-11-17 05:58:59.977] [info] [yaml_parser.h:63] Missing key: enable_rt_timeout_injection. Using default.
+[2026-11-17 05:58:59.978] [warning] [system_settings_parser.cpp:69] Failed to load low battery protection settings, use default settings
+[2026-11-17 05:58:59.978] [warning] [system_settings_parser.cpp:74] Failed to load joint filter settings, use default settings
+[2026-11-17 05:58:59.978] [info] [RtTimeoutInjectionServer.cpp:227] RT timeout injection disabled by system_settings_config.yaml
+/workspace/booster_foundation/booster_container/src/booster_container.cpp:112 BoosterContainer: Init spdlog: log_dir = /var/log/booster/20261117_055858, container_name = motion, pid: 4494, ppid: 3920
+Setup spdlog success. parent_log_dir = /var/log/booster/20261117_055858, log_dir = /var/log/booster/20261117_055858/motion, proc_name = motion, pid = 4494, ppid = 3920
+Spd log file name = /var/log/booster/20261117_055858/motion/motion.log
+2026-11-17T05:58:59.982092747+08:00  INFO booster_containerd::container: BOOTSTRAP, service: motion
+/workspace/booster_foundation/booster_container/src/booster_container.cpp:112 BoosterContainer: Init spdlog: log_dir = /var/log/booster/20261117_055858, container_name = remote_controller, pid: 4500, ppid: 3920
+Setup spdlog success. parent_log_dir = /var/log/booster/20261117_055858, log_dir = /var/log/booster/20261117_055858/remote_controller, proc_name = remote_controller, pid = 4500, ppid = 3920
+Spd log file name = /var/log/booster/20261117_055858/remote_controller/remote_controller.log
+2026-11-17T05:58:59.994474382+08:00  INFO booster_containerd::container: BOOTSTRAP, service: remote_controller
+/workspace/booster_foundation/booster_container/src/booster_container.cpp:112 BoosterContainer: Init spdlog: log_dir = /var/log/booster/20261117_055858, container_name = rerun_logger, pid: 4521, ppid: 3920
+Setup spdlog success. parent_log_dir = /var/log/booster/20261117_055858, log_dir = /var/log/booster/20261117_055858/rerun_logger, proc_name = rerun_logger, pid = 4521, ppid = 3920
+Spd log file name = /var/log/booster/20261117_055858/rerun_logger/rerun_logger.log
+/workspace/booster_foundation/booster_container/src/booster_container.cpp:112 BoosterContainer: Init spdlog: log_dir = /var/log/booster/20261117_055858, container_name = battery_daemon, pid: 4522, ppid: 3920
+Setup spdlog success. parent_log_dir = /var/log/booster/20261117_055858, log_dir = /var/log/booster/20261117_055858/battery_daemon, proc_name = battery_daemon, pid = 4522, ppid = 3920
+Spd log file name = /var/log/booster/20261117_055858/battery_daemon/battery_daemon.log
+2026-11-17T05:59:00.056835464+08:00  INFO booster_containerd::container: BOOTSTRAP, service: battery_daemon
+2026-11-17T05:59:00.057415036+08:00  INFO booster_containerd::container: PREPARE, service: battery_daemon
+/workspace/booster_foundation/booster_container/src/booster_container.cpp:112 BoosterContainer: Init spdlog: log_dir = /var/log/booster/20261117_055858, container_name = booster_camera, pid: 4524, ppid: 3920
+Setup spdlog success. parent_log_dir = /var/log/booster/20261117_055858, log_dir = /var/log/booster/20261117_055858/booster_camera, proc_name = booster_camera, pid = 4524, ppid = 3920
+Spd log file name = /var/log/booster/20261117_055858/booster_camera/booster_camera.log
+2026-11-17T05:59:00.102685096+08:00  INFO booster_containerd::container: BOOTSTRAP, service: rerun_logger
+2026-11-17T05:59:00.118210315+08:00  INFO booster_containerd::container: BOOTSTRAP, service: booster_camera
+/workspace/booster_foundation/booster_container/src/booster_container.cpp:112 BoosterContainer: Init spdlog: log_dir = /var/log/booster/20261117_055858, container_name = lui, pid: 4531, ppid: 3920
+Setup spdlog success. parent_log_dir = /var/log/booster/20261117_055858, log_dir = /var/log/booster/20261117_055858/lui, proc_name = lui, pid = 4531, ppid = 3920
+Spd log file name = /var/log/booster/20261117_055858/lui/lui.log
+2026-11-17T05:59:00.160598452+08:00  INFO booster_containerd::container: PREPARE, service: rerun_logger
+2026-11-17T05:59:00.160623608+08:00  INFO booster_containerd::container: ONLINE, service: rerun_logger
+2026-11-17T05:59:00.166491202+08:00  INFO booster_containerd::container: PREPARE, service: rs_message
+2026-11-17T05:59:00.166505004+08:00  INFO booster_containerd::container: ONLINE, service: rs_message
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I1117 05:59:00.168092  4648 RsCMDServer.cpp:84] reg cltCmd is childkilled, reg cltname is rsmaster
+I1117 05:59:00.168135  4648 RsCMDServer.cpp:84] reg cltCmd is childrestart, reg cltname is rsmaster
+I1117 05:59:00.168146  4648 RsCMDServer.cpp:84] reg cltCmd is reportstate, reg cltname is rsmaster
+I1117 05:59:00.168161  4648 RsCMDServer.cpp:84] reg cltCmd is updatestatus, reg cltname is rsmaster
+I1117 05:59:00.168170  4648 RsCMDServer.cpp:84] reg cltCmd is reportbattery, reg cltname is rsmaster
+I1117 05:59:00.168179  4648 RsCMDServer.cpp:84] reg cltCmd is reportcountdown, reg cltname is rsmaster
+I1117 05:59:00.168187  4648 RsCMDServer.cpp:84] reg cltCmd is requestAutoRunFlag, reg cltname is rsmaster
+2026-11-17T05:59:00.168738763+08:00  INFO booster_containerd::container: PREPARE, service: remote_controller
+2026-11-17T05:59:00.168749335+08:00  INFO booster_containerd::container: ONLINE, service: remote_controller
+2026-11-17T05:59:00.175250772+08:00  INFO booster_containerd::container: PREPARE, service: motion
+2026-11-17T05:59:00.190488653+08:00  INFO booster_containerd::container: BOOTSTRAP, service: lui
+2026-11-17T05:59:00.192199297+08:00  INFO booster_containerd::container: PREPARE, service: lui
+espresso version: 2.12.82.0412
+/workspace/booster_foundation/booster_container/src/booster_container.cpp:112 BoosterContainer: Init spdlog: log_dir = /var/log/booster/20261117_055858, container_name = rtc_client, pid: 4529, ppid: 3920
+Setup spdlog success. parent_log_dir = /var/log/booster/20261117_055858, log_dir = /var/log/booster/20261117_055858/rtc_client, proc_name = rtc_client, pid = 4529, ppid = 3920
+Spd log file name = /var/log/booster/20261117_055858/rtc_client/rtc_client.log
+/workspace/booster_foundation/booster_container/src/booster_container.cpp:112 BoosterContainer: Init spdlog: log_dir = /var/log/booster/20261117_055858, container_name = server.perception, pid: 4508, ppid: 3920
+Setup spdlog success. parent_log_dir = /var/log/booster/20261117_055858, log_dir = /var/log/booster/20261117_055858/server.perception, proc_name = server.perception, pid = 4508, ppid = 3920
+Spd log file name = /var/log/booster/20261117_055858/server.perception/server.perception.log
+2026-11-17T05:59:00.358991115+08:00  INFO booster_containerd::container: BOOTSTRAP, service: server.perception
+2026-11-17T05:59:00.366314671+08:00  INFO booster_containerd::container: BOOTSTRAP, service: rtc_client
+2026-11-17T05:59:00.380884440+08:00  INFO booster_containerd::container: PREPARE, service: rtc_client
+2026-11-17T05:59:00.393173993+08:00  INFO booster_containerd::container: PREPARE, service: server.perception
+I1117 05:59:00.458601  4648 RsCMDServer.cpp:84] reg cltCmd is RsSTATECMD, reg cltname is robot_app
+I1117 05:59:00.458642  4648 RsCMDServer.cpp:84] reg cltCmd is RsAPPREGCMD, reg cltname is robot_app
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+W1117 05:59:00.462236  4534 RsConfigParser.cpp:20] Failed to open file, path: robot.ini
+W1117 05:59:00.462284  4534 RsConfigParser.cpp:20] Failed to open file, path: ../cfg/robot.ini
+W1117 05:59:00.462296  4534 RsConfigParser.cpp:20] Failed to open file, path: ../cfg/booster-core-robot.ini
+I1117 05:59:00.462980  4534 RsConfigParser.cpp:165] Zeroing Mode = 0
+I1117 05:59:00.463001  4534 RsConfigParser.cpp:186] Joint 0:
+Zeroing Order = -1
+Zeroing pos_p = 0.000000
+Zeroing pos_i = 0.000000
+Zeroing pos_d = 0.000000
+I1117 05:59:00.463032  4534 ZeroingCtrl.cpp:49] Zeroing order 0: 21, 20, 19, 18, 17, 16, 15, 14, 13, 12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1, 
+2026-11-17T05:59:00.463915382+08:00  INFO booster_containerd::container: ONLINE, service: robot_core
+I1117 05:59:00.463996  4648 RsCMDServer.cpp:84] reg cltCmd is LogFlag, reg cltname is robot_app
+I1117 05:59:00.464021  4648 RsCMDServer.cpp:84] reg cltCmd is DanceFlag, reg cltname is robot_app
+I1117 05:59:00.464031  4648 RsCMDServer.cpp:84] reg cltCmd is QuadParam, reg cltname is robot_app
+/workspace/booster_foundation/booster_container/src/booster_container.cpp:112 BoosterContainer: Init spdlog: log_dir = /var/log/booster/20261117_055858, container_name = server.motion, pid: 4490, ppid: 3920
+Setup spdlog success. parent_log_dir = /var/log/booster/20261117_055858, log_dir = /var/log/booster/20261117_055858/server.motion, proc_name = server.motion, pid = 4490, ppid = 3920
+Spd log file name = /var/log/booster/20261117_055858/server.motion/server.motion.log
+2026-11-17T05:59:00.493643972+08:00  INFO booster_containerd::container: BOOTSTRAP, service: server.motion
+2026-11-17T05:59:00.542163604+08:00  INFO booster_containerd::container: ONLINE, service: device_gateway
+I1117 05:59:00.555245  4648 RsCMDServer.cpp:84] reg cltCmd is RsSTATECMD, reg cltname is ethercat
+I1117 05:59:00.555379  4648 RsCMDServer.cpp:84] reg cltCmd is RsAPPREGCMD, reg cltname is ethercat
+/workspace/booster_foundation/booster_container/src/booster_container.cpp:112 BoosterContainer: Init spdlog: log_dir = /var/log/booster/20261117_055858, container_name = audio, pid: 4523, ppid: 3920
+Setup spdlog success. parent_log_dir = /var/log/booster/20261117_055858, log_dir = /var/log/booster/20261117_055858/audio, proc_name = audio, pid = 4523, ppid = 3920
+Spd log file name = /var/log/booster/20261117_055858/audio/audio.log
+2026-11-17T05:59:00.633133090+08:00  INFO booster_containerd::container: BOOTSTRAP, service: audio
+ALSA lib pcm_dsnoop.c:601:(snd_pcm_dsnoop_open) unable to open slave
+2026-11-17T05:59:00.990287830+08:00  INFO booster_containerd::container: PREPARE, service: booster_camera
+2026-11-17T05:59:00.990323767+08:00  INFO booster_containerd::container: ONLINE, service: booster_camera
+ALSA lib pcm_dsnoop.c:601:(snd_pcm_dsnoop_open) unable to open slave
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I1117 05:59:01.642187  5096 rviz_publisher.cpp:64] rviz publisher is disabled
+I1117 05:59:01.645076  4494 robot_dynamics_v2.cpp:372] [ros, imu, jointstate],  urdf file: /opt/booster/Gait/configs/booster_assets/robots/K1/K1_22dof.urdf is loaded.
+I1117 05:59:01.646987  4494 robot_dynamics_v2.cpp:288] urdfparser: 24 joints, 25 links from /opt/booster/Gait/configs/booster_assets/robots/K1/K1_22dof.urdf
+I1117 05:59:01.648586  4494 robot_dynamics_v2.cpp:387] RobotDynamics: q_size=29, is_floating_base=1
+I1117 05:59:01.648658  4494 robot_dynamics_v2.cpp:431] [RobotDynamics::LogModelStructure] urdf base_link='trunk' is_floating_base=1 q_size=29 qdot_size=28 num_joints=22
+I1117 05:59:01.648830  4494 robot_dynamics_v2.cpp:436] [RobotDynamics::LogModelStructure] jpos_idx  q_index  body_name
+I1117 05:59:01.648846  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [0]  q[6]  aahead_yaw_link
+I1117 05:59:01.648859  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [1]  q[7]  aahead_pitch_link
+I1117 05:59:01.648866  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [2]  q[8]  aaleft_shoulder_pitch_link
+I1117 05:59:01.648872  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [3]  q[9]  left_shoulder_roll_link
+I1117 05:59:01.648878  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [4]  q[10]  left_elbow_pitch_link
+I1117 05:59:01.648885  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [5]  q[11]  left_elbow_yaw_link
+I1117 05:59:01.648890  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [6]  q[12]  aaright_shoulder_pitch_link
+I1117 05:59:01.648908  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [7]  q[13]  right_shoulder_roll_link
+I1117 05:59:01.648914  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [8]  q[14]  right_elbow_pitch_link
+I1117 05:59:01.648919  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [9]  q[15]  right_elbow_yaw_link
+I1117 05:59:01.648926  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [10]  q[16]  left_hip_pitch_link
+I1117 05:59:01.648931  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [11]  q[17]  left_hip_roll_link
+I1117 05:59:01.648936  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [12]  q[18]  left_hip_yaw_link
+I1117 05:59:01.648941  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [13]  q[19]  left_knee_pitch_link
+I1117 05:59:01.648947  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [14]  q[20]  left_ankle_pitch_link
+I1117 05:59:01.648953  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [15]  q[21]  left_ankle_roll_link
+I1117 05:59:01.648958  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [16]  q[22]  right_hip_pitch_link
+I1117 05:59:01.648964  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [17]  q[23]  right_hip_roll_link
+I1117 05:59:01.648969  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [18]  q[24]  right_hip_yaw_link
+I1117 05:59:01.648975  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [19]  q[25]  right_knee_pitch_link
+I1117 05:59:01.648980  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [20]  q[26]  right_ankle_pitch_link
+I1117 05:59:01.648986  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [21]  q[27]  right_ankle_roll_link
+I1117 05:59:01.651074  4494 robot_dynamics_v2.cpp:372] [ros, imu, jointstate],  urdf file: /opt/booster/Gait/configs/booster_assets/robots/K1/K1_22dof.urdf is loaded.
+I1117 05:59:01.652550  4494 robot_dynamics_v2.cpp:288] urdfparser: 24 joints, 25 links from /opt/booster/Gait/configs/booster_assets/robots/K1/K1_22dof.urdf
+I1117 05:59:01.654335  4494 robot_dynamics_v2.cpp:387] RobotDynamics: q_size=29, is_floating_base=1
+I1117 05:59:01.654367  4494 robot_dynamics_v2.cpp:431] [RobotDynamics::LogModelStructure] urdf base_link='trunk' is_floating_base=1 q_size=29 qdot_size=28 num_joints=22
+I1117 05:59:01.654376  4494 robot_dynamics_v2.cpp:436] [RobotDynamics::LogModelStructure] jpos_idx  q_index  body_name
+I1117 05:59:01.654381  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [0]  q[6]  aahead_yaw_link
+I1117 05:59:01.654387  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [1]  q[7]  aahead_pitch_link
+I1117 05:59:01.654393  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [2]  q[8]  aaleft_shoulder_pitch_link
+I1117 05:59:01.654399  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [3]  q[9]  left_shoulder_roll_link
+I1117 05:59:01.654404  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [4]  q[10]  left_elbow_pitch_link
+I1117 05:59:01.654410  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [5]  q[11]  left_elbow_yaw_link
+I1117 05:59:01.654417  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [6]  q[12]  aaright_shoulder_pitch_link
+I1117 05:59:01.654421  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [7]  q[13]  right_shoulder_roll_link
+I1117 05:59:01.654428  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [8]  q[14]  right_elbow_pitch_link
+I1117 05:59:01.654433  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [9]  q[15]  right_elbow_yaw_link
+I1117 05:59:01.654438  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [10]  q[16]  left_hip_pitch_link
+I1117 05:59:01.654444  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [11]  q[17]  left_hip_roll_link
+I1117 05:59:01.654462  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [12]  q[18]  left_hip_yaw_link
+I1117 05:59:01.654469  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [13]  q[19]  left_knee_pitch_link
+I1117 05:59:01.654474  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [14]  q[20]  left_ankle_pitch_link
+I1117 05:59:01.654479  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [15]  q[21]  left_ankle_roll_link
+I1117 05:59:01.654484  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [16]  q[22]  right_hip_pitch_link
+I1117 05:59:01.654490  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [17]  q[23]  right_hip_roll_link
+I1117 05:59:01.654495  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [18]  q[24]  right_hip_yaw_link
+I1117 05:59:01.654501  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [19]  q[25]  right_knee_pitch_link
+I1117 05:59:01.654506  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [20]  q[26]  right_ankle_pitch_link
+I1117 05:59:01.654512  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [21]  q[27]  right_ankle_roll_link
+2026-11-17T05:59:01.844096272+08:00  INFO booster_containerd::container: PREPARE, service: server.motion
+I1117 05:59:02.319105  4494 robot_dynamics_v2.cpp:372] [ros, imu, jointstate],  urdf file: /opt/booster/Gait/configs/booster_assets/robots/K1/K1_22dof.urdf is loaded.
+I1117 05:59:02.320765  4494 robot_dynamics_v2.cpp:288] urdfparser: 24 joints, 25 links from /opt/booster/Gait/configs/booster_assets/robots/K1/K1_22dof.urdf
+I1117 05:59:02.322392  4494 robot_dynamics_v2.cpp:387] RobotDynamics: q_size=29, is_floating_base=1
+I1117 05:59:02.322468  4494 robot_dynamics_v2.cpp:431] [RobotDynamics::LogModelStructure] urdf base_link='trunk' is_floating_base=1 q_size=29 qdot_size=28 num_joints=22
+I1117 05:59:02.322479  4494 robot_dynamics_v2.cpp:436] [RobotDynamics::LogModelStructure] jpos_idx  q_index  body_name
+I1117 05:59:02.322485  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [0]  q[6]  aahead_yaw_link
+I1117 05:59:02.322491  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [1]  q[7]  aahead_pitch_link
+I1117 05:59:02.322497  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [2]  q[8]  aaleft_shoulder_pitch_link
+I1117 05:59:02.322503  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [3]  q[9]  left_shoulder_roll_link
+I1117 05:59:02.322510  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [4]  q[10]  left_elbow_pitch_link
+I1117 05:59:02.322549  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [5]  q[11]  left_elbow_yaw_link
+I1117 05:59:02.322598  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [6]  q[12]  aaright_shoulder_pitch_link
+I1117 05:59:02.322606  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [7]  q[13]  right_shoulder_roll_link
+I1117 05:59:02.322613  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [8]  q[14]  right_elbow_pitch_link
+I1117 05:59:02.322618  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [9]  q[15]  right_elbow_yaw_link
+I1117 05:59:02.322624  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [10]  q[16]  left_hip_pitch_link
+I1117 05:59:02.322630  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [11]  q[17]  left_hip_roll_link
+I1117 05:59:02.322672  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [12]  q[18]  left_hip_yaw_link
+I1117 05:59:02.322683  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [13]  q[19]  left_knee_pitch_link
+I1117 05:59:02.322691  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [14]  q[20]  left_ankle_pitch_link
+I1117 05:59:02.322697  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [15]  q[21]  left_ankle_roll_link
+I1117 05:59:02.322723  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [16]  q[22]  right_hip_pitch_link
+I1117 05:59:02.322729  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [17]  q[23]  right_hip_roll_link
+I1117 05:59:02.322736  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [18]  q[24]  right_hip_yaw_link
+I1117 05:59:02.322741  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [19]  q[25]  right_knee_pitch_link
+I1117 05:59:02.322746  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [20]  q[26]  right_ankle_pitch_link
+I1117 05:59:02.322751  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [21]  q[27]  right_ankle_roll_link
+I1117 05:59:02.431627  4494 robot_dynamics_v2.cpp:372] [ros, imu, jointstate],  urdf file: /opt/booster/Gait/configs/booster_assets/robots/K1/K1_22dof.urdf is loaded.
+I1117 05:59:02.432956  4494 robot_dynamics_v2.cpp:288] urdfparser: 24 joints, 25 links from /opt/booster/Gait/configs/booster_assets/robots/K1/K1_22dof.urdf
+I1117 05:59:02.434747  4494 robot_dynamics_v2.cpp:387] RobotDynamics: q_size=29, is_floating_base=1
+I1117 05:59:02.434793  4494 robot_dynamics_v2.cpp:431] [RobotDynamics::LogModelStructure] urdf base_link='trunk' is_floating_base=1 q_size=29 qdot_size=28 num_joints=22
+I1117 05:59:02.434803  4494 robot_dynamics_v2.cpp:436] [RobotDynamics::LogModelStructure] jpos_idx  q_index  body_name
+I1117 05:59:02.434808  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [0]  q[6]  aahead_yaw_link
+I1117 05:59:02.434814  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [1]  q[7]  aahead_pitch_link
+I1117 05:59:02.434820  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [2]  q[8]  aaleft_shoulder_pitch_link
+I1117 05:59:02.434826  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [3]  q[9]  left_shoulder_roll_link
+I1117 05:59:02.434834  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [4]  q[10]  left_elbow_pitch_link
+I1117 05:59:02.434839  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [5]  q[11]  left_elbow_yaw_link
+I1117 05:59:02.434844  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [6]  q[12]  aaright_shoulder_pitch_link
+I1117 05:59:02.434849  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [7]  q[13]  right_shoulder_roll_link
+I1117 05:59:02.434856  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [8]  q[14]  right_elbow_pitch_link
+I1117 05:59:02.434861  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [9]  q[15]  right_elbow_yaw_link
+I1117 05:59:02.434867  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [10]  q[16]  left_hip_pitch_link
+I1117 05:59:02.434872  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [11]  q[17]  left_hip_roll_link
+I1117 05:59:02.434878  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [12]  q[18]  left_hip_yaw_link
+I1117 05:59:02.434885  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [13]  q[19]  left_knee_pitch_link
+I1117 05:59:02.434890  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [14]  q[20]  left_ankle_pitch_link
+I1117 05:59:02.434895  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [15]  q[21]  left_ankle_roll_link
+I1117 05:59:02.434900  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [16]  q[22]  right_hip_pitch_link
+I1117 05:59:02.434906  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [17]  q[23]  right_hip_roll_link
+I1117 05:59:02.434912  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [18]  q[24]  right_hip_yaw_link
+I1117 05:59:02.434917  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [19]  q[25]  right_knee_pitch_link
+I1117 05:59:02.434923  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [20]  q[26]  right_ankle_pitch_link
+I1117 05:59:02.434947  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [21]  q[27]  right_ankle_roll_link
+I1117 05:59:02.511056  4494 robot_dynamics_v2.cpp:372] [ros, imu, jointstate],  urdf file: ../configs/booster_assets/robots/K1/K1_22dof.urdf is loaded.
+I1117 05:59:02.512514  4494 robot_dynamics_v2.cpp:288] urdfparser: 24 joints, 25 links from ../configs/booster_assets/robots/K1/K1_22dof.urdf
+I1117 05:59:02.514050  4494 robot_dynamics_v2.cpp:387] RobotDynamics: q_size=29, is_floating_base=1
+I1117 05:59:02.514092  4494 robot_dynamics_v2.cpp:431] [RobotDynamics::LogModelStructure] urdf base_link='trunk' is_floating_base=1 q_size=29 qdot_size=28 num_joints=22
+I1117 05:59:02.514101  4494 robot_dynamics_v2.cpp:436] [RobotDynamics::LogModelStructure] jpos_idx  q_index  body_name
+I1117 05:59:02.514107  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [0]  q[6]  aahead_yaw_link
+I1117 05:59:02.514113  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [1]  q[7]  aahead_pitch_link
+I1117 05:59:02.514119  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [2]  q[8]  aaleft_shoulder_pitch_link
+I1117 05:59:02.514295  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [3]  q[9]  left_shoulder_roll_link
+I1117 05:59:02.514312  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [4]  q[10]  left_elbow_pitch_link
+I1117 05:59:02.514320  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [5]  q[11]  left_elbow_yaw_link
+I1117 05:59:02.514328  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [6]  q[12]  aaright_shoulder_pitch_link
+I1117 05:59:02.514334  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [7]  q[13]  right_shoulder_roll_link
+I1117 05:59:02.514340  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [8]  q[14]  right_elbow_pitch_link
+I1117 05:59:02.514346  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [9]  q[15]  right_elbow_yaw_link
+I1117 05:59:02.514353  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [10]  q[16]  left_hip_pitch_link
+I1117 05:59:02.514357  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [11]  q[17]  left_hip_roll_link
+I1117 05:59:02.514364  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [12]  q[18]  left_hip_yaw_link
+I1117 05:59:02.514369  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [13]  q[19]  left_knee_pitch_link
+I1117 05:59:02.514374  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [14]  q[20]  left_ankle_pitch_link
+I1117 05:59:02.514380  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [15]  q[21]  left_ankle_roll_link
+I1117 05:59:02.514386  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [16]  q[22]  right_hip_pitch_link
+I1117 05:59:02.514391  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [17]  q[23]  right_hip_roll_link
+I1117 05:59:02.514397  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [18]  q[24]  right_hip_yaw_link
+I1117 05:59:02.514402  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [19]  q[25]  right_knee_pitch_link
+I1117 05:59:02.514408  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [20]  q[26]  right_ankle_pitch_link
+I1117 05:59:02.514415  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [21]  q[27]  right_ankle_roll_link
+I1117 05:59:02.514915  4494 planner_wbc_convert.cpp:26] ---------------------------PlannerWbcConvert::UpdateParam-------------------
+I1117 05:59:02.516613  4494 robot_dynamics_v2.cpp:372] [ros, imu, jointstate],  urdf file: /opt/booster/Gait/configs/booster_assets/robots/K1/K1_22dof.urdf is loaded.
+I1117 05:59:02.517951  4494 robot_dynamics_v2.cpp:288] urdfparser: 24 joints, 25 links from /opt/booster/Gait/configs/booster_assets/robots/K1/K1_22dof.urdf
+I1117 05:59:02.519752  4494 robot_dynamics_v2.cpp:387] RobotDynamics: q_size=29, is_floating_base=1
+I1117 05:59:02.519791  4494 robot_dynamics_v2.cpp:431] [RobotDynamics::LogModelStructure] urdf base_link='trunk' is_floating_base=1 q_size=29 qdot_size=28 num_joints=22
+I1117 05:59:02.519800  4494 robot_dynamics_v2.cpp:436] [RobotDynamics::LogModelStructure] jpos_idx  q_index  body_name
+I1117 05:59:02.519806  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [0]  q[6]  aahead_yaw_link
+I1117 05:59:02.519812  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [1]  q[7]  aahead_pitch_link
+I1117 05:59:02.519819  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [2]  q[8]  aaleft_shoulder_pitch_link
+I1117 05:59:02.519824  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [3]  q[9]  left_shoulder_roll_link
+I1117 05:59:02.519831  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [4]  q[10]  left_elbow_pitch_link
+I1117 05:59:02.519836  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [5]  q[11]  left_elbow_yaw_link
+I1117 05:59:02.519842  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [6]  q[12]  aaright_shoulder_pitch_link
+I1117 05:59:02.519848  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [7]  q[13]  right_shoulder_roll_link
+I1117 05:59:02.519855  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [8]  q[14]  right_elbow_pitch_link
+I1117 05:59:02.519860  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [9]  q[15]  right_elbow_yaw_link
+I1117 05:59:02.519865  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [10]  q[16]  left_hip_pitch_link
+I1117 05:59:02.519870  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [11]  q[17]  left_hip_roll_link
+I1117 05:59:02.519876  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [12]  q[18]  left_hip_yaw_link
+I1117 05:59:02.519881  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [13]  q[19]  left_knee_pitch_link
+I1117 05:59:02.519887  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [14]  q[20]  left_ankle_pitch_link
+I1117 05:59:02.519892  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [15]  q[21]  left_ankle_roll_link
+I1117 05:59:02.519898  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [16]  q[22]  right_hip_pitch_link
+I1117 05:59:02.519903  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [17]  q[23]  right_hip_roll_link
+I1117 05:59:02.519909  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [18]  q[24]  right_hip_yaw_link
+I1117 05:59:02.519915  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [19]  q[25]  right_knee_pitch_link
+I1117 05:59:02.519920  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [20]  q[26]  right_ankle_pitch_link
+I1117 05:59:02.519927  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [21]  q[27]  right_ankle_roll_link
+I1117 05:59:02.520071  4494 common_wbc.cpp:37] COMMON WBC UpdateParam
+I1117 05:59:02.523144  4494 robot_dynamics_v2.cpp:372] [ros, imu, jointstate],  urdf file: ../configs/booster_assets/robots/K1/K1_22dof.urdf is loaded.
+I1117 05:59:02.524595  4494 robot_dynamics_v2.cpp:288] urdfparser: 24 joints, 25 links from ../configs/booster_assets/robots/K1/K1_22dof.urdf
+I1117 05:59:02.526149  4494 robot_dynamics_v2.cpp:387] RobotDynamics: q_size=29, is_floating_base=1
+I1117 05:59:02.526187  4494 robot_dynamics_v2.cpp:431] [RobotDynamics::LogModelStructure] urdf base_link='trunk' is_floating_base=1 q_size=29 qdot_size=28 num_joints=22
+I1117 05:59:02.526196  4494 robot_dynamics_v2.cpp:436] [RobotDynamics::LogModelStructure] jpos_idx  q_index  body_name
+I1117 05:59:02.526203  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [0]  q[6]  aahead_yaw_link
+I1117 05:59:02.526211  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [1]  q[7]  aahead_pitch_link
+I1117 05:59:02.526230  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [2]  q[8]  aaleft_shoulder_pitch_link
+I1117 05:59:02.526237  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [3]  q[9]  left_shoulder_roll_link
+I1117 05:59:02.526243  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [4]  q[10]  left_elbow_pitch_link
+I1117 05:59:02.526249  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [5]  q[11]  left_elbow_yaw_link
+I1117 05:59:02.526254  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [6]  q[12]  aaright_shoulder_pitch_link
+I1117 05:59:02.526260  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [7]  q[13]  right_shoulder_roll_link
+I1117 05:59:02.526266  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [8]  q[14]  right_elbow_pitch_link
+I1117 05:59:02.526273  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [9]  q[15]  right_elbow_yaw_link
+I1117 05:59:02.526458  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [10]  q[16]  left_hip_pitch_link
+I1117 05:59:02.526468  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [11]  q[17]  left_hip_roll_link
+I1117 05:59:02.526476  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [12]  q[18]  left_hip_yaw_link
+I1117 05:59:02.526482  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [13]  q[19]  left_knee_pitch_link
+I1117 05:59:02.526489  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [14]  q[20]  left_ankle_pitch_link
+I1117 05:59:02.526494  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [15]  q[21]  left_ankle_roll_link
+I1117 05:59:02.526500  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [16]  q[22]  right_hip_pitch_link
+I1117 05:59:02.526505  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [17]  q[23]  right_hip_roll_link
+I1117 05:59:02.526511  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [18]  q[24]  right_hip_yaw_link
+I1117 05:59:02.526517  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [19]  q[25]  right_knee_pitch_link
+I1117 05:59:02.526522  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [20]  q[26]  right_ankle_pitch_link
+I1117 05:59:02.526528  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [21]  q[27]  right_ankle_roll_link
+I1117 05:59:02.526553  4494 wbc_element_builder.cpp:235] Generate Joint Trajectory tracking Motion Task
+I1117 05:59:02.526602  4494 wbc_element_builder.cpp:232] Generate Rigid Body Motion Task
+I1117 05:59:02.526613  4494 wbc_element_builder.cpp:232] Generate Rigid Body Motion Task
+I1117 05:59:02.526620  4494 wbc_element_builder.cpp:232] Generate Rigid Body Motion Task
+I1117 05:59:02.526628  4494 wbc_element_builder.cpp:232] Generate Rigid Body Motion Task
+I1117 05:59:02.526633  4494 wbc_element_builder.cpp:226] Generate Centroidal Motion Task
+I1117 05:59:02.526643  4494 wbc_element_builder.cpp:229] Generate Floating Base Motion Task
+I1117 05:59:02.526651  4494 wbc_element_builder.cpp:223] Generate Contact Wrench Task
+I1117 05:59:02.526665  4494 wbc_element_builder.cpp:223] Generate Contact Wrench Task
+I1117 05:59:02.526675  4494 wbc_element_builder.cpp:250] Generate Joint Torque Constraint
+I1117 05:59:02.526687  4494 wbc_element_builder.cpp:247] Generate End Effector Wrench Constraint
+I1117 05:59:02.526698  4494 wbc_element_builder.cpp:247] Generate End Effector Wrench Constraint
+I1117 05:59:02.526706  4494 wbc_element_builder.cpp:244] Generate Floating Base Dynamics Constraint
+I1117 05:59:02.528677  4494 robot_dynamics_v2.cpp:372] [ros, imu, jointstate],  urdf file: /opt/booster/Gait/configs/booster_assets/robots/K1/K1_22dof.urdf is loaded.
+I1117 05:59:02.529965  4494 robot_dynamics_v2.cpp:288] urdfparser: 24 joints, 25 links from /opt/booster/Gait/configs/booster_assets/robots/K1/K1_22dof.urdf
+I1117 05:59:02.531771  4494 robot_dynamics_v2.cpp:387] RobotDynamics: q_size=29, is_floating_base=1
+I1117 05:59:02.531810  4494 robot_dynamics_v2.cpp:431] [RobotDynamics::LogModelStructure] urdf base_link='trunk' is_floating_base=1 q_size=29 qdot_size=28 num_joints=22
+I1117 05:59:02.531819  4494 robot_dynamics_v2.cpp:436] [RobotDynamics::LogModelStructure] jpos_idx  q_index  body_name
+I1117 05:59:02.531826  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [0]  q[6]  aahead_yaw_link
+I1117 05:59:02.531864  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [1]  q[7]  aahead_pitch_link
+I1117 05:59:02.531874  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [2]  q[8]  aaleft_shoulder_pitch_link
+I1117 05:59:02.531883  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [3]  q[9]  left_shoulder_roll_link
+I1117 05:59:02.531889  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [4]  q[10]  left_elbow_pitch_link
+I1117 05:59:02.531894  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [5]  q[11]  left_elbow_yaw_link
+I1117 05:59:02.531900  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [6]  q[12]  aaright_shoulder_pitch_link
+I1117 05:59:02.531906  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [7]  q[13]  right_shoulder_roll_link
+I1117 05:59:02.531912  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [8]  q[14]  right_elbow_pitch_link
+I1117 05:59:02.531919  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [9]  q[15]  right_elbow_yaw_link
+I1117 05:59:02.531924  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [10]  q[16]  left_hip_pitch_link
+I1117 05:59:02.531929  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [11]  q[17]  left_hip_roll_link
+I1117 05:59:02.531935  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [12]  q[18]  left_hip_yaw_link
+I1117 05:59:02.531940  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [13]  q[19]  left_knee_pitch_link
+I1117 05:59:02.531946  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [14]  q[20]  left_ankle_pitch_link
+I1117 05:59:02.531951  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [15]  q[21]  left_ankle_roll_link
+I1117 05:59:02.531957  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [16]  q[22]  right_hip_pitch_link
+I1117 05:59:02.531962  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [17]  q[23]  right_hip_roll_link
+I1117 05:59:02.531968  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [18]  q[24]  right_hip_yaw_link
+I1117 05:59:02.531975  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [19]  q[25]  right_knee_pitch_link
+I1117 05:59:02.531980  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [20]  q[26]  right_ankle_pitch_link
+I1117 05:59:02.531985  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [21]  q[27]  right_ankle_roll_link
+I1117 05:59:02.532192  4494 biped_hand_planner.cpp:108] wy_1
+I1117 05:59:02.532209  4494 biped_hand_planner.cpp:108] wy_2
+I1117 05:59:02.532232  4494 biped_hand_planner.cpp:108] ready_L_x
+I1117 05:59:02.532238  4494 biped_hand_planner.cpp:108] ready_L_y
+I1117 05:59:02.532244  4494 biped_hand_planner.cpp:108] ready_L_z
+I1117 05:59:02.532284  4494 biped_hand_planner.cpp:108] catch_L_x
+I1117 05:59:02.532290  4494 biped_hand_planner.cpp:108] catch_L_y
+I1117 05:59:02.532296  4494 biped_hand_planner.cpp:108] catch_L_z
+I1117 05:59:02.532320  4494 biped_hand_planner.cpp:108] ready_R_x
+I1117 05:59:02.532326  4494 biped_hand_planner.cpp:108] ready_R_y
+I1117 05:59:02.532331  4494 biped_hand_planner.cpp:108] ready_R_z
+I1117 05:59:02.532339  4494 biped_hand_planner.cpp:108] catch_R_x
+I1117 05:59:02.532344  4494 biped_hand_planner.cpp:108] catch_R_y
+I1117 05:59:02.532516  4494 biped_hand_planner.cpp:108] catch_R_z
+I1117 05:59:02.533492  4494 legged_estimate_convert.cpp:22] ---------------------------LeggedEstimateConvert::UpdateParam-------------------
+I1117 05:59:02.550932  4494 robot_dynamics_v2.cpp:372] [ros, imu, jointstate],  urdf file: /opt/booster/Gait/configs/booster_assets/robots/K1/K1_22dof.urdf is loaded.
+I1117 05:59:02.552346  4494 robot_dynamics_v2.cpp:288] urdfparser: 24 joints, 25 links from /opt/booster/Gait/configs/booster_assets/robots/K1/K1_22dof.urdf
+I1117 05:59:02.554155  4494 robot_dynamics_v2.cpp:387] RobotDynamics: q_size=29, is_floating_base=1
+I1117 05:59:02.554193  4494 robot_dynamics_v2.cpp:431] [RobotDynamics::LogModelStructure] urdf base_link='trunk' is_floating_base=1 q_size=29 qdot_size=28 num_joints=22
+I1117 05:59:02.554203  4494 robot_dynamics_v2.cpp:436] [RobotDynamics::LogModelStructure] jpos_idx  q_index  body_name
+I1117 05:59:02.554208  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [0]  q[6]  aahead_yaw_link
+I1117 05:59:02.554214  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [1]  q[7]  aahead_pitch_link
+I1117 05:59:02.554220  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [2]  q[8]  aaleft_shoulder_pitch_link
+I1117 05:59:02.554226  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [3]  q[9]  left_shoulder_roll_link
+I1117 05:59:02.554232  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [4]  q[10]  left_elbow_pitch_link
+I1117 05:59:02.554237  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [5]  q[11]  left_elbow_yaw_link
+I1117 05:59:02.554243  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [6]  q[12]  aaright_shoulder_pitch_link
+I1117 05:59:02.554248  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [7]  q[13]  right_shoulder_roll_link
+I1117 05:59:02.554255  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [8]  q[14]  right_elbow_pitch_link
+I1117 05:59:02.554260  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [9]  q[15]  right_elbow_yaw_link
+I1117 05:59:02.554266  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [10]  q[16]  left_hip_pitch_link
+I1117 05:59:02.554271  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [11]  q[17]  left_hip_roll_link
+I1117 05:59:02.554277  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [12]  q[18]  left_hip_yaw_link
+I1117 05:59:02.554282  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [13]  q[19]  left_knee_pitch_link
+I1117 05:59:02.554288  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [14]  q[20]  left_ankle_pitch_link
+I1117 05:59:02.554293  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [15]  q[21]  left_ankle_roll_link
+I1117 05:59:02.554299  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [16]  q[22]  right_hip_pitch_link
+I1117 05:59:02.554304  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [17]  q[23]  right_hip_roll_link
+I1117 05:59:02.554311  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [18]  q[24]  right_hip_yaw_link
+I1117 05:59:02.554316  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [19]  q[25]  right_knee_pitch_link
+I1117 05:59:02.554322  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [20]  q[26]  right_ankle_pitch_link
+I1117 05:59:02.554327  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [21]  q[27]  right_ankle_roll_link
+I1117 05:59:02.630970  4494 robot_dynamics_v2.cpp:372] [ros, imu, jointstate],  urdf file: /opt/booster/Gait/configs/booster_assets/robots/K1/K1_22dof.urdf is loaded.
+I1117 05:59:02.632748  4494 robot_dynamics_v2.cpp:288] urdfparser: 24 joints, 25 links from /opt/booster/Gait/configs/booster_assets/robots/K1/K1_22dof.urdf
+I1117 05:59:02.634490  4494 robot_dynamics_v2.cpp:387] RobotDynamics: q_size=29, is_floating_base=1
+I1117 05:59:02.634533  4494 robot_dynamics_v2.cpp:431] [RobotDynamics::LogModelStructure] urdf base_link='trunk' is_floating_base=1 q_size=29 qdot_size=28 num_joints=22
+I1117 05:59:02.634631  4494 robot_dynamics_v2.cpp:436] [RobotDynamics::LogModelStructure] jpos_idx  q_index  body_name
+I1117 05:59:02.634641  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [0]  q[6]  aahead_yaw_link
+I1117 05:59:02.634649  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [1]  q[7]  aahead_pitch_link
+I1117 05:59:02.634655  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [2]  q[8]  aaleft_shoulder_pitch_link
+I1117 05:59:02.634661  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [3]  q[9]  left_shoulder_roll_link
+I1117 05:59:02.634667  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [4]  q[10]  left_elbow_pitch_link
+I1117 05:59:02.634672  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [5]  q[11]  left_elbow_yaw_link
+I1117 05:59:02.634678  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [6]  q[12]  aaright_shoulder_pitch_link
+I1117 05:59:02.634684  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [7]  q[13]  right_shoulder_roll_link
+I1117 05:59:02.634689  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [8]  q[14]  right_elbow_pitch_link
+I1117 05:59:02.634732  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [9]  q[15]  right_elbow_yaw_link
+I1117 05:59:02.634745  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [10]  q[16]  left_hip_pitch_link
+I1117 05:59:02.634753  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [11]  q[17]  left_hip_roll_link
+I1117 05:59:02.634759  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [12]  q[18]  left_hip_yaw_link
+I1117 05:59:02.634764  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [13]  q[19]  left_knee_pitch_link
+I1117 05:59:02.634770  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [14]  q[20]  left_ankle_pitch_link
+I1117 05:59:02.634776  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [15]  q[21]  left_ankle_roll_link
+I1117 05:59:02.634783  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [16]  q[22]  right_hip_pitch_link
+I1117 05:59:02.634788  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [17]  q[23]  right_hip_roll_link
+I1117 05:59:02.634793  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [18]  q[24]  right_hip_yaw_link
+I1117 05:59:02.634799  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [19]  q[25]  right_knee_pitch_link
+I1117 05:59:02.634804  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [20]  q[26]  right_ankle_pitch_link
+I1117 05:59:02.634810  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [21]  q[27]  right_ankle_roll_link
+I1117 05:59:02.757688  4494 robot_dynamics_v2.cpp:372] [ros, imu, jointstate],  urdf file: /opt/booster/Gait/configs/booster_assets/robots/K1/K1_22dof.urdf is loaded.
+I1117 05:59:02.759030  4494 robot_dynamics_v2.cpp:288] urdfparser: 24 joints, 25 links from /opt/booster/Gait/configs/booster_assets/robots/K1/K1_22dof.urdf
+I1117 05:59:02.760787  4494 robot_dynamics_v2.cpp:387] RobotDynamics: q_size=29, is_floating_base=1
+I1117 05:59:02.760869  4494 robot_dynamics_v2.cpp:431] [RobotDynamics::LogModelStructure] urdf base_link='trunk' is_floating_base=1 q_size=29 qdot_size=28 num_joints=22
+I1117 05:59:02.760882  4494 robot_dynamics_v2.cpp:436] [RobotDynamics::LogModelStructure] jpos_idx  q_index  body_name
+I1117 05:59:02.760891  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [0]  q[6]  aahead_yaw_link
+I1117 05:59:02.760898  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [1]  q[7]  aahead_pitch_link
+I1117 05:59:02.760905  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [2]  q[8]  aaleft_shoulder_pitch_link
+I1117 05:59:02.760910  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [3]  q[9]  left_shoulder_roll_link
+I1117 05:59:02.760943  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [4]  q[10]  left_elbow_pitch_link
+I1117 05:59:02.760949  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [5]  q[11]  left_elbow_yaw_link
+I1117 05:59:02.760955  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [6]  q[12]  aaright_shoulder_pitch_link
+I1117 05:59:02.760962  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [7]  q[13]  right_shoulder_roll_link
+I1117 05:59:02.760967  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [8]  q[14]  right_elbow_pitch_link
+I1117 05:59:02.760972  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [9]  q[15]  right_elbow_yaw_link
+I1117 05:59:02.760978  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [10]  q[16]  left_hip_pitch_link
+I1117 05:59:02.760983  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [11]  q[17]  left_hip_roll_link
+I1117 05:59:02.760989  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [12]  q[18]  left_hip_yaw_link
+I1117 05:59:02.760995  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [13]  q[19]  left_knee_pitch_link
+I1117 05:59:02.761000  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [14]  q[20]  left_ankle_pitch_link
+I1117 05:59:02.761006  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [15]  q[21]  left_ankle_roll_link
+I1117 05:59:02.761013  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [16]  q[22]  right_hip_pitch_link
+I1117 05:59:02.761018  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [17]  q[23]  right_hip_roll_link
+I1117 05:59:02.761023  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [18]  q[24]  right_hip_yaw_link
+I1117 05:59:02.761063  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [19]  q[25]  right_knee_pitch_link
+I1117 05:59:02.761072  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [20]  q[26]  right_ankle_pitch_link
+I1117 05:59:02.761080  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [21]  q[27]  right_ankle_roll_link
+I1117 05:59:02.867339  4494 robot_dynamics_v2.cpp:372] [ros, imu, jointstate],  urdf file: /opt/booster/Gait/configs/booster_assets/robots/K1/K1_22dof.urdf is loaded.
+I1117 05:59:02.868688  4494 robot_dynamics_v2.cpp:288] urdfparser: 24 joints, 25 links from /opt/booster/Gait/configs/booster_assets/robots/K1/K1_22dof.urdf
+I1117 05:59:02.870474  4494 robot_dynamics_v2.cpp:387] RobotDynamics: q_size=22, is_floating_base=0
+I1117 05:59:02.870512  4494 robot_dynamics_v2.cpp:431] [RobotDynamics::LogModelStructure] urdf base_link='trunk' is_floating_base=0 q_size=22 qdot_size=22 num_joints=22
+I1117 05:59:02.870522  4494 robot_dynamics_v2.cpp:436] [RobotDynamics::LogModelStructure] jpos_idx  q_index  body_name
+I1117 05:59:02.870528  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [0]  q[0]  aahead_yaw_link
+I1117 05:59:02.870534  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [1]  q[1]  aahead_pitch_link
+I1117 05:59:02.870540  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [2]  q[2]  aaleft_shoulder_pitch_link
+I1117 05:59:02.870545  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [3]  q[3]  left_shoulder_roll_link
+I1117 05:59:02.870551  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [4]  q[4]  left_elbow_pitch_link
+I1117 05:59:02.870558  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [5]  q[5]  left_elbow_yaw_link
+I1117 05:59:02.870563  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [6]  q[6]  aaright_shoulder_pitch_link
+I1117 05:59:02.870568  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [7]  q[7]  right_shoulder_roll_link
+I1117 05:59:02.870594  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [8]  q[8]  right_elbow_pitch_link
+I1117 05:59:02.870600  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [9]  q[9]  right_elbow_yaw_link
+I1117 05:59:02.870606  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [10]  q[10]  left_hip_pitch_link
+I1117 05:59:02.870611  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [11]  q[11]  left_hip_roll_link
+I1117 05:59:02.870617  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [12]  q[12]  left_hip_yaw_link
+I1117 05:59:02.870623  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [13]  q[13]  left_knee_pitch_link
+I1117 05:59:02.870628  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [14]  q[14]  left_ankle_pitch_link
+I1117 05:59:02.870635  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [15]  q[15]  left_ankle_roll_link
+I1117 05:59:02.870639  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [16]  q[16]  right_hip_pitch_link
+I1117 05:59:02.870645  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [17]  q[17]  right_hip_roll_link
+I1117 05:59:02.870651  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [18]  q[18]  right_hip_yaw_link
+I1117 05:59:02.870656  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [19]  q[19]  right_knee_pitch_link
+I1117 05:59:02.870661  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [20]  q[20]  right_ankle_pitch_link
+I1117 05:59:02.870667  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [21]  q[21]  right_ankle_roll_link
+connect: Network is unreachable
+
+No route to 24.10.64.55
+
+LCM requires a valid multicast route.  If this is a Linux computer and is
+simply not connected to a network, the following commands are usually
+sufficient as a temporary solution:
+
+   sudo ifconfig lo multicast
+   sudo route add -net 224.0.0.0 netmask 240.0.0.0 dev lo
+
+For more information, visit:
+   http://lcm-proj.github.io/lcm/multicast_setup.html
+
+I1117 05:59:02.940999  4494 planner_wbc_convert.cpp:26] ---------------------------PlannerWbcConvert::UpdateParam-------------------
+I1117 05:59:02.943333  4494 robot_dynamics_v2.cpp:372] [ros, imu, jointstate],  urdf file: /opt/booster/Gait/configs/booster_assets/robots/K1/K1_22dof.urdf is loaded.
+I1117 05:59:02.945343  4494 robot_dynamics_v2.cpp:288] urdfparser: 24 joints, 25 links from /opt/booster/Gait/configs/booster_assets/robots/K1/K1_22dof.urdf
+I1117 05:59:02.947432  4494 robot_dynamics_v2.cpp:387] RobotDynamics: q_size=29, is_floating_base=1
+I1117 05:59:02.947484  4494 robot_dynamics_v2.cpp:431] [RobotDynamics::LogModelStructure] urdf base_link='trunk' is_floating_base=1 q_size=29 qdot_size=28 num_joints=22
+I1117 05:59:02.947494  4494 robot_dynamics_v2.cpp:436] [RobotDynamics::LogModelStructure] jpos_idx  q_index  body_name
+I1117 05:59:02.947500  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [0]  q[6]  aahead_yaw_link
+I1117 05:59:02.947506  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [1]  q[7]  aahead_pitch_link
+I1117 05:59:02.947512  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [2]  q[8]  aaleft_shoulder_pitch_link
+I1117 05:59:02.947518  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [3]  q[9]  left_shoulder_roll_link
+I1117 05:59:02.947525  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [4]  q[10]  left_elbow_pitch_link
+I1117 05:59:02.947530  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [5]  q[11]  left_elbow_yaw_link
+I1117 05:59:02.947588  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [6]  q[12]  aaright_shoulder_pitch_link
+I1117 05:59:02.947594  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [7]  q[13]  right_shoulder_roll_link
+I1117 05:59:02.947600  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [8]  q[14]  right_elbow_pitch_link
+I1117 05:59:02.947634  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [9]  q[15]  right_elbow_yaw_link
+I1117 05:59:02.947640  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [10]  q[16]  left_hip_pitch_link
+I1117 05:59:02.947646  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [11]  q[17]  left_hip_roll_link
+I1117 05:59:02.947651  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [12]  q[18]  left_hip_yaw_link
+I1117 05:59:02.947657  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [13]  q[19]  left_knee_pitch_link
+I1117 05:59:02.947662  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [14]  q[20]  left_ankle_pitch_link
+I1117 05:59:02.947669  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [15]  q[21]  left_ankle_roll_link
+I1117 05:59:02.947674  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [16]  q[22]  right_hip_pitch_link
+I1117 05:59:02.947679  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [17]  q[23]  right_hip_roll_link
+I1117 05:59:02.947685  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [18]  q[24]  right_hip_yaw_link
+I1117 05:59:02.947690  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [19]  q[25]  right_knee_pitch_link
+I1117 05:59:02.947695  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [20]  q[26]  right_ankle_pitch_link
+I1117 05:59:02.947701  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [21]  q[27]  right_ankle_roll_link
+I1117 05:59:02.947993  4494 common_wbc.cpp:37] COMMON WBC UpdateParam
+I1117 05:59:02.952669  4494 robot_dynamics_v2.cpp:372] [ros, imu, jointstate],  urdf file: ../configs/booster_assets/robots/K1/K1_22dof.urdf is loaded.
+I1117 05:59:02.954317  4494 robot_dynamics_v2.cpp:288] urdfparser: 24 joints, 25 links from ../configs/booster_assets/robots/K1/K1_22dof.urdf
+I1117 05:59:02.956334  4494 robot_dynamics_v2.cpp:387] RobotDynamics: q_size=29, is_floating_base=1
+I1117 05:59:02.956386  4494 robot_dynamics_v2.cpp:431] [RobotDynamics::LogModelStructure] urdf base_link='trunk' is_floating_base=1 q_size=29 qdot_size=28 num_joints=22
+I1117 05:59:02.956395  4494 robot_dynamics_v2.cpp:436] [RobotDynamics::LogModelStructure] jpos_idx  q_index  body_name
+I1117 05:59:02.956401  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [0]  q[6]  aahead_yaw_link
+I1117 05:59:02.956408  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [1]  q[7]  aahead_pitch_link
+I1117 05:59:02.956413  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [2]  q[8]  aaleft_shoulder_pitch_link
+I1117 05:59:02.956419  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [3]  q[9]  left_shoulder_roll_link
+I1117 05:59:02.956425  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [4]  q[10]  left_elbow_pitch_link
+I1117 05:59:02.956431  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [5]  q[11]  left_elbow_yaw_link
+I1117 05:59:02.956436  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [6]  q[12]  aaright_shoulder_pitch_link
+I1117 05:59:02.956442  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [7]  q[13]  right_shoulder_roll_link
+I1117 05:59:02.956449  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [8]  q[14]  right_elbow_pitch_link
+I1117 05:59:02.956453  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [9]  q[15]  right_elbow_yaw_link
+I1117 05:59:02.956459  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [10]  q[16]  left_hip_pitch_link
+I1117 05:59:02.956465  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [11]  q[17]  left_hip_roll_link
+I1117 05:59:02.956470  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [12]  q[18]  left_hip_yaw_link
+I1117 05:59:02.956476  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [13]  q[19]  left_knee_pitch_link
+I1117 05:59:02.956576  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [14]  q[20]  left_ankle_pitch_link
+I1117 05:59:02.956588  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [15]  q[21]  left_ankle_roll_link
+I1117 05:59:02.956597  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [16]  q[22]  right_hip_pitch_link
+I1117 05:59:02.956604  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [17]  q[23]  right_hip_roll_link
+I1117 05:59:02.956610  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [18]  q[24]  right_hip_yaw_link
+I1117 05:59:02.956616  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [19]  q[25]  right_knee_pitch_link
+I1117 05:59:02.956658  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [20]  q[26]  right_ankle_pitch_link
+I1117 05:59:02.956738  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [21]  q[27]  right_ankle_roll_link
+I1117 05:59:02.956828  4494 wbc_element_builder.cpp:235] Generate Joint Trajectory tracking Motion Task
+I1117 05:59:02.956848  4494 wbc_element_builder.cpp:232] Generate Rigid Body Motion Task
+I1117 05:59:02.956857  4494 wbc_element_builder.cpp:232] Generate Rigid Body Motion Task
+I1117 05:59:02.956900  4494 wbc_element_builder.cpp:232] Generate Rigid Body Motion Task
+I1117 05:59:02.956911  4494 wbc_element_builder.cpp:232] Generate Rigid Body Motion Task
+I1117 05:59:02.956921  4494 wbc_element_builder.cpp:226] Generate Centroidal Motion Task
+I1117 05:59:02.956928  4494 wbc_element_builder.cpp:229] Generate Floating Base Motion Task
+I1117 05:59:02.956936  4494 wbc_element_builder.cpp:223] Generate Contact Wrench Task
+I1117 05:59:02.956946  4494 wbc_element_builder.cpp:223] Generate Contact Wrench Task
+I1117 05:59:02.956954  4494 wbc_element_builder.cpp:250] Generate Joint Torque Constraint
+I1117 05:59:02.956962  4494 wbc_element_builder.cpp:247] Generate End Effector Wrench Constraint
+I1117 05:59:02.956971  4494 wbc_element_builder.cpp:247] Generate End Effector Wrench Constraint
+I1117 05:59:02.956979  4494 wbc_element_builder.cpp:244] Generate Floating Base Dynamics Constraint
+I1117 05:59:03.550546  4494 robot_dynamics_v2.cpp:372] [ros, imu, jointstate],  urdf file: /opt/booster/Gait/configs/booster_assets/robots/K1/K1_22dof.urdf is loaded.
+I1117 05:59:03.552462  4494 robot_dynamics_v2.cpp:288] urdfparser: 24 joints, 25 links from /opt/booster/Gait/configs/booster_assets/robots/K1/K1_22dof.urdf
+I1117 05:59:03.553987  4494 robot_dynamics_v2.cpp:387] RobotDynamics: q_size=29, is_floating_base=1
+I1117 05:59:03.554024  4494 robot_dynamics_v2.cpp:431] [RobotDynamics::LogModelStructure] urdf base_link='trunk' is_floating_base=1 q_size=29 qdot_size=28 num_joints=22
+I1117 05:59:03.554033  4494 robot_dynamics_v2.cpp:436] [RobotDynamics::LogModelStructure] jpos_idx  q_index  body_name
+I1117 05:59:03.554039  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [0]  q[6]  aahead_yaw_link
+I1117 05:59:03.554045  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [1]  q[7]  aahead_pitch_link
+I1117 05:59:03.554051  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [2]  q[8]  aaleft_shoulder_pitch_link
+I1117 05:59:03.554057  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [3]  q[9]  left_shoulder_roll_link
+I1117 05:59:03.554064  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [4]  q[10]  left_elbow_pitch_link
+I1117 05:59:03.554069  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [5]  q[11]  left_elbow_yaw_link
+I1117 05:59:03.554075  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [6]  q[12]  aaright_shoulder_pitch_link
+I1117 05:59:03.554080  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [7]  q[13]  right_shoulder_roll_link
+I1117 05:59:03.554086  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [8]  q[14]  right_elbow_pitch_link
+I1117 05:59:03.554113  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [9]  q[15]  right_elbow_yaw_link
+I1117 05:59:03.554119  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [10]  q[16]  left_hip_pitch_link
+I1117 05:59:03.554126  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [11]  q[17]  left_hip_roll_link
+I1117 05:59:03.554131  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [12]  q[18]  left_hip_yaw_link
+I1117 05:59:03.554136  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [13]  q[19]  left_knee_pitch_link
+I1117 05:59:03.554141  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [14]  q[20]  left_ankle_pitch_link
+I1117 05:59:03.554147  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [15]  q[21]  left_ankle_roll_link
+I1117 05:59:03.554152  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [16]  q[22]  right_hip_pitch_link
+I1117 05:59:03.554158  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [17]  q[23]  right_hip_roll_link
+I1117 05:59:03.554164  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [18]  q[24]  right_hip_yaw_link
+I1117 05:59:03.554169  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [19]  q[25]  right_knee_pitch_link
+I1117 05:59:03.554175  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [20]  q[26]  right_ankle_pitch_link
+I1117 05:59:03.554181  4494 robot_dynamics_v2.cpp:441] [RobotDynamics::LogModelStructure]   [21]  q[27]  right_ankle_roll_link
+I1117 05:59:03.681469  4648 RsCMDServer.cpp:84] reg cltCmd is LogFlag, reg cltname is rs-gait-app
+I1117 05:59:03.681547  4648 RsCMDServer.cpp:84] reg cltCmd is GaitParaUpdate, reg cltname is rs-gait-app
+2026-11-17T05:59:03.682514525+08:00  INFO booster_containerd::container: ONLINE, service: motion
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I1117 05:59:03.682788  5040 RsCmdClient.cpp:101] sdk cltcmd is RsAPPREGCMD
+I1117 05:59:03.683069  4712 RsCmdClient.cpp:101] sdk cltcmd is RsAPPREGCMD
+2026-11-17T05:59:03.711917132+08:00  INFO booster_containerd::container: ONLINE, service: ros.booster.rpc_bridge.motion
+2026-11-17T05:59:03.999220050+08:00  INFO booster_containerd::container: ONLINE, service: ros.agent_manager
+2026-11-17T05:59:04.510352793+08:00  INFO booster_containerd::container: PREPARE, service: audio
+2026-11-17T05:59:04.510414511+08:00  INFO booster_containerd::container: ONLINE, service: audio
+2026-11-17T05:59:04.559760585+08:00  INFO booster_containerd::container: ONLINE, service: battery_daemon
+2026-11-17T05:59:05.759184772+08:00  INFO booster_containerd::container: ONLINE, service: server.perception
+2026-11-17T05:59:06.064929832+08:00  INFO booster_containerd::container: ONLINE, service: server.motion
+2026-11-17T05:59:09.753860791+08:00  INFO booster_containerd::container: ONLINE, service: rtc_client
+2026-11-17T05:59:09.874643084+08:00  INFO booster_containerd::container: ONLINE, service: lui
+2026-11-17T05:59:10.017191153+08:00  INFO booster_containerd::container: ONLINE, service: ros.booster.rpc_bridge.perception
+2026-11-17T05:50:41.925428823+08:00  INFO booster_containerd::ipc: child exited with status: Exited(Pid(4506), 0)
+2026-11-17T05:50:42.428022895+08:00  INFO booster_containerd::container: TERMINATING, service: ros.booster.video_stream
+2026-11-17T05:50:42.428073074+08:00  INFO booster_containerd::container: OFFLINE, service: ros.booster.video_stream
+2026-11-17T05:50:42.428195686+08:00  INFO booster_containerd::container: Restarting service after unexpected child exit: ros.booster.video_stream, exit_code: Some(0), term_signal: None, retry: 1, max_boot_retry: Some(3)
+2026-11-17T05:50:42.948182281+08:00  INFO booster_containerd::container: BOOTSTRAP, service: ros.booster.video_stream
+2026-11-17T05:50:42.950070504+08:00  INFO booster_containerd::container: PREPARE, service: ros.booster.video_stream
+2026-11-17T05:50:42.950091876+08:00  INFO booster_containerd::container: ONLINE, service: ros.booster.video_stream

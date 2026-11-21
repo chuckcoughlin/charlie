@@ -1,0 +1,77 @@
+[11-17 05:59:00.494645] [info] [T-4490] [main_container.cpp:50] Server motion container bootstrap
+[11-17 05:59:00.494681] [info] [T-4490] [main_container.cpp:32] Server motion container starting service
+[11-17 05:59:00.532533] [info] [T-4490] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-17 05:59:00.533087] [info] [T-4490] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-17 05:59:00.533495] [info] [T-4490] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-17 05:59:00.533955] [info] [T-4490] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-17 05:59:00.548282] [info] [T-4490] [wifi_service.cpp:236] Found Candidate Interface: wfd0 (Type: 2)
+[11-17 05:59:00.548373] [info] [T-4490] [wifi_service.cpp:236] Found Candidate Interface: uap0 (Type: 2)
+[11-17 05:59:00.548405] [info] [T-4490] [wifi_service.cpp:236] Found Candidate Interface: wlan0 (Type: 2)
+[11-17 05:59:00.548672] [info] [T-4490] [wifi_service.cpp:362] wifi interface: wlan0, driver: wlan_sdio, ap backend: network-manager
+[11-17 05:59:00.549374] [info] [T-4490] [bluetooth_service.cpp:91] BluetoothInit: robot BLE name=Charlie, skip btmgmt power/discov/name/connectable/pairable/io-cap init
+[11-17 05:59:01.765157] [info] [T-4490] [websocket_robot_status_server.cpp:64] WebSocketRobotStatusServer started async.
+[11-17 05:59:01.765639] [info] [T-4490] [websocket_handeye_calib_feedback_server.cpp:64] WebSocketHandEyeCalibFeedbackServer started on port 51113
+[11-17 05:59:01.765673] [info] [T-4490] [:] ChannelSubscriber::InitChannel: setting reliability: 0, queue_capacity: 64
+[11-17 05:59:01.768033] [info] [T-4490] [:] ChannelSubscriber::InitChannel: setting reliability: 0, queue_capacity: 64
+[11-17 05:59:01.770067] [info] [T-4490] [:] ChannelSubscriber::InitChannel: setting reliability: 0, queue_capacity: 64
+[11-17 05:59:01.772401] [info] [T-4490] [:] ChannelSubscriber::InitChannel: setting reliability: 0, queue_capacity: 64
+[11-17 05:59:01.773716] [info] [T-4490] [:] ChannelSubscriber::InitChannel: setting reliability: 0, queue_capacity: 64
+[11-17 05:59:01.800824] [info] [T-5105] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-17 05:59:01.820167] [info] [T-5106] [bluetooth_ble_service.cpp:1148] success to connect to the system D-Bus
+[11-17 05:59:01.824172] [info] [T-5106] [bluetooth_ble_service.cpp:1400] Subscribed ObjectManager InterfacesAdded/InterfacesRemoved/DevicePropertiesChanged
+[11-17 05:59:01.834157] [info] [T-4490] [:] ChannelSubscriber::InitChannel: setting reliability: 0, queue_capacity: 64
+[11-17 05:59:01.837106] [info] [T-5106] [bluetooth_ble_service.cpp:1428] Subscribed NameOwnerChanged(org.bluez)
+[11-17 05:59:01.837266] [info] [T-4490] [:] ChannelSubscriber::InitChannel: setting reliability: 0, queue_capacity: 64
+[11-17 05:59:01.838322] [info] [T-5106] [bluetooth_ble_service.cpp:1522] Searching for Bluetooth Adapter...
+[11-17 05:59:01.839324] [info] [T-5106] [bluetooth_ble_service.cpp:1554] Found Bluetooth Adapter at path: /org/bluez/hci0
+[11-17 05:59:01.839404] [info] [T-5106] [bluetooth_ble_service.cpp:1711] Adapter appeared: /org/bluez/hci0
+[11-17 05:59:01.839586] [info] [T-5106] [bluetooth_ble_service.cpp:1465] Subscribed PropertiesChanged(Adapter1) on /org/bluez/hci0
+[11-17 05:59:01.840512] [info] [T-5106] [bluetooth_ble_service.cpp:1675] ReadAdapterPowered: false
+[11-17 05:59:01.840548] [info] [T-5106] [bluetooth_ble_service.cpp:1066] try to (Set Powered=true)
+[11-17 05:59:01.842381] [info] [T-4490] [dds_subscriber.cpp:30] Run dds subscriber
+[11-17 05:59:01.859116] [error] [T-5119] [robot_info_reader.cpp:85] Send command failed: status code = 500, retrying...
+
+[11-17 05:59:01.859160] [error] [T-5119] [robot_info_reader.cpp:94] GetIP addr failed
+[11-17 05:59:01.872294] [info] [T-5105] [grpc_service.cpp:603] vel_x_max = 0.3, vel_y_max = 0.3, rotvel_max = 0.8
+[11-17 05:59:02.086041] [info] [T-5106] [bluetooth_ble_service.cpp:1088] Force power on success
+[11-17 05:59:02.086084] [info] [T-5106] [bluetooth_ble_service.cpp:1166] BluetoothService::ThreadFunc main loop running...
+[11-17 05:59:02.086105] [info] [T-5106] [bluetooth_ble_service.cpp:1288] OnPropertiesChanged: /org/bluez/hci0 org.freedesktop.DBus.Properties PropertiesChanged
+[11-17 05:59:02.086125] [info] [T-5106] [bluetooth_ble_service.cpp:1298] Properties changed on interface: org.bluez.Adapter1
+[11-17 05:59:02.086161] [info] [T-5106] [bluetooth_ble_service.cpp:1752] Adapter Powered=true -> start services
+[11-17 05:59:02.086164] [info] [T-5106] [bluetooth_ble_service.cpp:1098] Register GATT Characteristic
+[11-17 05:59:02.086166] [info] [T-5106] [bluetooth_ble_service.cpp:928] Registering obj manager method...
+[11-17 05:59:02.086237] [info] [T-5106] [bluetooth_ble_service.cpp:958] Exporting manager object...
+[11-17 05:59:02.086277] [info] [T-5106] [bluetooth_ble_service.cpp:980] register_characteristic ok
+[11-17 05:59:02.086281] [info] [T-5106] [bluetooth_ble_service.cpp:862] Registering GATT characteristic method...
+[11-17 05:59:02.086429] [info] [T-5106] [bluetooth_ble_service.cpp:899] Exporting characteristic object...
+[11-17 05:59:02.086468] [info] [T-5106] [bluetooth_ble_service.cpp:921] register_characteristic ok
+[11-17 05:59:02.086505] [info] [T-5106] [bluetooth_ble_service.cpp:988] register_gatt_application called
+[11-17 05:59:02.086657] [info] [T-5106] [bluetooth_ble_service.cpp:193] MgmtAdvertiser Start: hci=0, base_instance=1
+[11-17 05:59:02.086748] [info] [T-5106] [bluetooth_ble_service.cpp:330] MgmtAdvertiser RemoveAdvertising: instance=0
+[11-17 05:59:02.086798] [warning] [T-5106] [bluetooth_ble_service.cpp:583] RemoveAdvertising command status Invalid Parameters; treat as already removed
+[11-17 05:59:02.112544] [info] [T-5106] [bluetooth_ble_service.cpp:410] HCI Change Local Name ok: Charlie
+[11-17 05:59:02.132713] [info] [T-5106] [bluetooth_ble_service.cpp:360] MgmtAdvertiser AddExtAdvParams: instance=1, flags=0x1000b, connectable=1
+[11-17 05:59:02.132798] [info] [T-5106] [bluetooth_ble_service.cpp:432] MgmtAdvertiser AddExtAdvData: instance=1, adv_len=18, scan_rsp_len=9
+[11-17 05:59:02.180419] [info] [T-5106] [bluetooth_ble_service.cpp:466] MgmtAdvertiser AddAdvertising ok: instance=1
+[11-17 05:59:02.180581] [info] [T-5106] [bluetooth_ble_service.cpp:746] GetManagedObjects called
+[11-17 05:59:02.180609] [info] [T-5106] [bluetooth_ble_service.cpp:691] get_service_properties called
+[11-17 05:59:02.180613] [info] [T-5106] [bluetooth_ble_service.cpp:694] get_service_properties called00 0x7f0400ae00
+[11-17 05:59:02.180615] [info] [T-5106] [bluetooth_ble_service.cpp:665] get_pure_service_properties called
+[11-17 05:59:02.180687] [info] [T-5106] [bluetooth_ble_service.cpp:678] get_pure_service_properties called1
+[11-17 05:59:02.180727] [info] [T-5106] [bluetooth_ble_service.cpp:685] get_pure_service_properties called2。。
+[11-17 05:59:02.180747] [info] [T-5106] [bluetooth_ble_service.cpp:727] get_characteristic_properties called
+[11-17 05:59:02.180753] [info] [T-5106] [bluetooth_ble_service.cpp:704] get_pure_characteristic_properties called
+[11-17 05:59:02.180947] [info] [T-5106] [bluetooth_ble_service.cpp:760] GetManagedObjects called, returning service and characteristic properties
+[11-17 05:59:02.180969] [info] [T-5106] [bluetooth_ble_service.cpp:765] GetManagedObjects called
+[11-17 05:59:02.180988] [info] [T-5106] [bluetooth_ble_service.cpp:1288] OnPropertiesChanged: /org/bluez/hci0 org.freedesktop.DBus.Properties PropertiesChanged
+[11-17 05:59:02.181011] [info] [T-5106] [bluetooth_ble_service.cpp:1298] Properties changed on interface: org.bluez.Adapter1
+[11-17 05:59:02.183050] [info] [T-5106] [bluetooth_ble_service.cpp:1288] OnPropertiesChanged: /org/bluez/hci0 org.freedesktop.DBus.Properties PropertiesChanged
+[11-17 05:59:02.183095] [info] [T-5106] [bluetooth_ble_service.cpp:1298] Properties changed on interface: org.bluez.Adapter1
+[11-17 05:59:02.207518] [info] [T-5106] [bluetooth_ble_service.cpp:1288] OnPropertiesChanged: /org/bluez/hci0 org.freedesktop.DBus.Properties PropertiesChanged
+[11-17 05:59:02.207610] [info] [T-5106] [bluetooth_ble_service.cpp:1298] Properties changed on interface: org.bluez.Adapter1
+[11-17 05:59:06.056850] [info] [T-4490] [main_container.cpp:56] Server motion container dependent online: server.perception
+[11-17 05:59:06.063773] [info] [T-4490] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-17 05:59:06.064751] [info] [T-4490] [perception_client.cpp:38] PerceptionClient resumed perception RPC
+[11-17 05:59:07.065404] [info] [T-5122] [booster_server.cpp:228] Send command to perception server to play system activated sound
+[11-17 05:59:08.902152] [info] [T-5122] [booster_server.cpp:238] Send system activated command success
+[11-17 05:51:20.426361] [info] [T-5111] [record_uploader.cpp:171] Upload records: size = 9

@@ -1,0 +1,21 @@
+[11-17 05:59:00.192022] [info] [T-4531] [main_container.cpp:43] BoosterLuiContainer bootstrap
+[11-17 05:59:04.694025] [info] [T-4531] [main_container.cpp:48] BoosterLuiContainer dependent online: audio
+[11-17 05:59:09.764003] [info] [T-4531] [shared_audio_manager.cc:16] InitSharedAudioManager begin, already_initialized=false
+[11-17 05:59:09.773874] [info] [T-4531] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-17 05:59:09.781731] [info] [T-4531] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-17 05:59:09.786077] [info] [T-4531] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-17 05:59:09.794708] [info] [T-4531] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-17 05:59:09.801501] [info] [T-4531] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-17 05:59:09.810242] [info] [T-4531] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-17 05:59:09.816729] [info] [T-4531] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-17 05:59:09.824228] [info] [T-4531] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-17 05:59:09.830561] [info] [T-4531] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-17 05:59:09.836978] [info] [T-4531] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-17 05:59:09.841083] [info] [T-4531] [shared_audio_manager.cc:22] InitSharedAudioManager end, ret=0, already_initialized=false, now_initialized=true, elapsed_ms=77
+[11-17 05:59:09.843959] [info] [T-4531] [asr_client.cc:90] AsrClient Inited
+[11-17 05:59:09.844105] [info] [T-4531] [tts_client.cc:98] TtsClient Inited
+[11-17 05:59:09.844210] [info] [T-4531] [:] ChannelSubscriber::InitChannel: setting reliability: 0, queue_capacity: 64
+[11-17 05:59:09.849982] [info] [T-4531] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-17 05:59:09.856451] [info] [T-4531] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-17 05:59:09.860881] [info] [T-4531] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-17 05:59:09.868267] [info] [T-4531] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024

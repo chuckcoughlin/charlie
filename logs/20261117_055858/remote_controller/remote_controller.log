@@ -1,0 +1,1956 @@
+[11-17 05:59:00.168600] [info] [T-4500] [main_container.cpp:26] Remote controller container bootstrap
+[11-17 05:59:00.168702] [info] [T-4500] [remote_controller_service.cpp:297] RemoteControllerService thread started
+[11-17 05:59:02.246463] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:59:02.246495] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:59:04.281649] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:59:04.281727] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:59:06.324881] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:59:06.324938] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:59:08.351018] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:59:08.351080] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:59:10.421350] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:59:10.421409] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:59:12.745069] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:59:12.746928] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:59:14.782500] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:59:14.782560] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:59:16.809975] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:59:16.810042] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:59:18.840093] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:59:18.840155] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:50:41.528311] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:50:41.528354] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:50:43.558182] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:50:43.558248] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:50:45.626723] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:50:45.626771] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:50:47.662619] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:50:47.662643] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:50:49.685311] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:50:49.685333] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:50:51.710091] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:50:51.710123] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:50:53.732484] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:50:53.732509] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:50:55.755833] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:50:55.755854] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:50:57.778555] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:50:57.778579] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:50:59.801219] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:50:59.801241] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:51:01.823622] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:51:01.823652] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:51:03.846646] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:51:03.846667] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:51:05.869509] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:51:05.869540] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:51:07.893587] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:51:07.893609] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:51:09.919969] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:51:09.919990] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:51:11.942615] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:51:11.942645] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:51:13.968831] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:51:13.968852] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:51:15.991787] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:51:15.991812] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:51:18.014718] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:51:18.014741] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:51:20.037611] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:51:20.037644] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:51:22.060846] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:51:22.060898] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:51:24.084250] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:51:24.084273] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:51:26.109155] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:51:26.109175] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:51:28.132813] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:51:28.132837] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:51:30.155726] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:51:30.155761] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:51:32.178963] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:51:32.178988] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:51:34.202257] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:51:34.202283] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:51:36.225207] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:51:36.225239] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:51:38.248452] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:51:38.248474] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:51:40.274893] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:51:40.274920] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:51:42.308091] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:51:42.308111] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:51:44.331757] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:51:44.331781] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:51:46.355356] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:51:46.355387] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:51:48.378738] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:51:48.378759] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:51:50.404164] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:51:50.404197] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:51:52.429000] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:51:52.429020] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:51:54.454750] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:51:54.454775] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:51:56.477626] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:51:56.477654] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:51:58.500754] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:51:58.500776] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:52:00.524472] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:52:00.524493] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:52:02.547091] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:52:02.547128] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:52:04.570413] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:52:04.570439] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:52:06.593716] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:52:06.593738] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:52:08.617306] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:52:08.617330] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:52:10.640670] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:52:10.640690] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:52:12.663830] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:52:12.663854] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:52:14.687456] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:52:14.687479] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:52:16.710906] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:52:16.710931] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:52:18.734066] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:52:18.734088] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:52:20.757365] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:52:20.757385] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:52:22.782394] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:52:22.782419] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:52:24.805700] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:52:24.805732] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:52:26.828777] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:52:26.828802] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:52:28.851913] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:52:28.851953] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:52:30.875451] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:52:30.875487] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:52:32.898681] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:52:32.898705] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:52:34.922082] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:52:34.922104] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:52:36.945421] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:52:36.945445] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:52:38.968744] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:52:38.968770] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:52:40.991812] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:52:40.991838] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:52:43.015227] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:52:43.015253] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:52:45.038288] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:52:45.038308] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:52:47.062000] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:52:47.062029] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:52:49.085451] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:52:49.085473] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:52:51.108999] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:52:51.109026] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:52:53.132934] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:52:53.132958] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:52:55.156180] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:52:55.156202] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:52:57.180193] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:52:57.180215] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:52:59.203864] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:52:59.203897] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:53:01.227255] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:53:01.227277] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:53:03.250611] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:53:03.250651] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:53:05.274641] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:53:05.274731] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:53:07.299873] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:53:07.299901] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:53:09.327004] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:53:09.327026] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:53:11.351924] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:53:11.352006] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:53:13.375280] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:53:13.375301] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:53:15.398854] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:53:15.398876] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:53:17.423248] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:53:17.423273] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:53:19.446381] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:53:19.446409] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:53:21.470388] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:53:21.470413] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:53:23.493874] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:53:23.493900] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:53:25.517341] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:53:25.517365] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:53:27.540641] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:53:27.540665] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:53:29.563741] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:53:29.563765] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:53:31.587271] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:53:31.587303] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:53:33.611102] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:53:33.611129] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:53:35.634668] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:53:35.634694] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:53:37.658369] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:53:37.658389] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:53:39.681678] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:53:39.681698] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:53:41.705308] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:53:41.705346] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:53:43.729404] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:53:43.729425] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:53:45.752802] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:53:45.752824] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:53:47.775704] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:53:47.775726] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:53:49.799033] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:53:49.799058] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:53:51.823568] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:53:51.823599] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:53:53.846952] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:53:53.846978] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:53:55.870847] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:53:55.870878] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:53:57.894186] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:53:57.894210] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:53:59.917458] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:53:59.917480] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:54:01.941251] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:54:01.941277] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:54:03.964471] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:54:03.964497] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:54:05.987672] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:54:05.987696] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:54:08.011307] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:54:08.011331] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:54:10.034465] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:54:10.034489] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:54:12.058144] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:54:12.058167] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:54:14.081587] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:54:14.081613] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:54:16.104982] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:54:16.105007] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:54:18.128419] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:54:18.128443] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:54:20.151440] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:54:20.151461] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:54:22.174653] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:54:22.174681] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:54:24.197837] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:54:24.197861] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:54:26.221151] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:54:26.221176] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:54:28.244414] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:54:28.244447] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:54:30.267837] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:54:30.267856] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:54:32.293978] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:54:32.294000] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:54:34.322858] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:54:34.322885] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:54:36.346487] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:54:36.346511] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:54:38.369404] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:54:38.369429] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:54:40.392706] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:54:40.392732] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:54:42.416948] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:54:42.416973] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:54:44.443496] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:54:44.443526] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:54:46.468116] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:54:46.468147] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:54:48.491317] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:54:48.491342] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:54:50.514442] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:54:50.514466] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:54:52.550763] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:54:52.550791] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:54:54.574071] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:54:54.574093] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:54:56.597428] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:54:56.597452] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:54:58.620602] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:54:58.620625] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:55:00.644730] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:55:00.644801] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:55:02.667989] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:55:02.668004] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:55:04.691102] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:55:04.691128] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:55:06.714161] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:55:06.714183] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:55:08.737243] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:55:08.737268] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:55:10.760619] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:55:10.760651] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:55:12.783923] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:55:12.783973] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:55:14.816962] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:55:14.816995] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:55:16.840812] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:55:16.840849] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:55:18.864099] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:55:18.864122] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:55:20.887448] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:55:20.887472] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:55:22.910648] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:55:22.910682] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:55:24.933607] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:55:24.933631] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:55:26.957621] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:55:26.957644] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:55:28.980600] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:55:28.980624] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:55:31.003813] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:55:31.003846] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:55:33.027003] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:55:33.027026] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:55:35.050512] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:55:35.050540] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:55:37.073600] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:55:37.073621] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:55:39.096604] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:55:39.096638] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:55:41.120001] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:55:41.120027] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:55:43.143229] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:55:43.143267] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:55:45.166833] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:55:45.166867] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:55:47.190142] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:55:47.190167] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:55:49.213582] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:55:49.213605] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:55:51.237374] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:55:51.237398] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:55:53.260799] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:55:53.260825] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:55:55.284199] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:55:55.284231] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:55:57.308616] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:55:57.308655] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:55:59.341932] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:55:59.341960] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:56:01.373135] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:56:01.373162] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:56:03.398851] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:56:03.398878] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:56:05.422096] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:56:05.422128] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:56:07.445346] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:56:07.445380] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:56:09.472449] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:56:09.472473] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:56:11.497909] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:56:11.497932] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:56:13.521241] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:56:13.521263] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:56:15.550829] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:56:15.550855] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:56:17.574145] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:56:17.574170] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:56:19.597438] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:56:19.597458] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:56:21.620741] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:56:21.620765] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:56:23.643822] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:56:23.643846] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:56:25.667655] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:56:25.667688] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:56:27.691469] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:56:27.691492] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:56:29.714700] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:56:29.714731] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:56:31.738681] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:56:31.738706] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:56:33.761985] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:56:33.762016] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:56:35.785129] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:56:35.785149] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:56:37.808368] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:56:37.808392] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:56:39.831580] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:56:39.831608] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:56:41.854686] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:56:41.854712] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:56:43.877937] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:56:43.877962] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:56:45.901563] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:56:45.901584] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:56:47.925068] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:56:47.925091] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:56:49.948542] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:56:49.948581] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:56:51.971916] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:56:51.971959] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:56:53.995188] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:56:53.995214] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:56:56.018616] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:56:56.018655] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:56:58.042002] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:56:58.042026] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:57:00.065264] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:57:00.065288] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:57:02.088336] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:57:02.088359] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:57:04.111604] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:57:04.111626] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:57:06.135134] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:57:06.135160] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:57:08.158930] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:57:08.158957] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:57:10.182210] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:57:10.182247] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:57:12.205510] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:57:12.205536] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:57:14.229007] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:57:14.229033] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:57:16.252589] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:57:16.252617] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:57:18.276607] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:57:18.276633] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:57:20.299920] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:57:20.299967] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:57:22.323211] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:57:22.323235] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:57:24.365019] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:57:24.365108] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:57:26.400382] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:57:26.400402] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:57:28.423357] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:57:28.423383] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:57:30.462553] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:57:30.462579] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:57:32.486203] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:57:32.486227] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:57:34.509572] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:57:34.509596] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:57:36.534182] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:57:36.534206] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:57:38.558774] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:57:38.558797] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:57:40.583551] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:57:40.583579] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:57:42.608411] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:57:42.608433] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:57:44.631659] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:57:44.631681] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:57:46.654736] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:57:46.654762] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:57:48.677972] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:57:48.677994] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:57:50.701391] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:57:50.701411] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:57:52.724370] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:57:52.724396] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:57:54.752786] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:57:54.752824] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:57:56.776226] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:57:56.776245] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:57:58.799556] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:57:58.799582] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:58:00.822868] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:58:00.822891] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:58:02.846240] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:58:02.846263] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:58:04.869562] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:58:04.869586] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:58:06.892536] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:58:06.892558] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:58:08.915834] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:58:08.915862] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:58:10.939333] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:58:10.939358] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:58:12.962819] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:58:12.962843] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:58:14.985987] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:58:14.986007] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:58:17.025253] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:58:17.025275] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:58:19.048796] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:58:19.048819] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:58:21.072066] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:58:21.072086] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:58:23.096132] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:58:23.096152] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:58:25.120824] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:58:25.120846] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:58:27.144236] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:58:27.144259] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:58:29.167564] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:58:29.167587] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:58:31.191109] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:58:31.191144] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:58:33.214455] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:58:33.214479] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:58:35.237910] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:58:35.237937] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:58:37.260762] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:58:37.260786] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:58:39.283204] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:58:39.283228] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:58:41.306592] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:58:41.306617] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:58:43.329194] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:58:43.329225] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:58:45.354452] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:58:45.354588] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:58:47.379044] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:58:47.379068] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:58:49.402720] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:58:49.402747] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:58:51.425963] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:58:51.425988] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:58:53.449258] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:58:53.449280] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:58:55.473719] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:58:55.473745] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:58:57.497194] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:58:57.497217] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:58:59.520715] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:58:59.520737] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:59:01.544178] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:59:01.544211] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:59:03.567540] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:59:03.567564] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:59:05.590718] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:59:05.590744] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:59:07.613829] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:59:07.613852] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:59:09.637206] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:59:09.637229] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:59:11.660572] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:59:11.660594] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:59:13.683824] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:59:13.683850] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:59:15.707172] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:59:15.707196] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:59:17.730068] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:59:17.730090] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:59:19.754301] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:59:19.754323] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:59:21.777597] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:59:21.777631] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:59:23.800939] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:59:23.800961] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:59:25.824732] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:59:25.824769] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:59:27.848200] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:59:27.848222] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:59:29.871618] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:59:29.871653] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:59:31.895408] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:59:31.895433] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:59:33.918665] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:59:33.918688] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:59:35.942078] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:59:35.942110] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:59:37.965536] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:59:37.965557] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:59:39.990142] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:59:39.990166] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:59:42.013405] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:59:42.013426] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:59:44.036168] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:59:44.036197] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:59:46.059591] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:59:46.059613] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:59:48.084373] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:59:48.084411] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:59:50.108202] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:59:50.108240] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:59:52.132082] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:59:52.132105] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:59:54.155329] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:59:54.155353] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:59:56.178522] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:59:56.178545] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 05:59:58.201737] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 05:59:58.201768] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:00:00.224894] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:00:00.224918] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:00:02.248540] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:00:02.248560] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:00:04.272015] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:00:04.272033] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:00:06.295134] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:00:06.295159] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:00:08.318668] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:00:08.318692] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:00:10.342369] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:00:10.342402] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:00:12.367611] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:00:12.367634] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:00:14.392284] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:00:14.392318] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:00:16.415996] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:00:16.416027] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:00:18.439089] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:00:18.439124] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:00:20.461966] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:00:20.461985] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:00:22.485755] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:00:22.485784] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:00:24.509544] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:00:24.509566] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:00:26.532509] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:00:26.532537] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:00:28.555769] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:00:28.555792] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:00:30.579236] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:00:30.579261] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:00:32.602526] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:00:32.602551] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:00:34.625788] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:00:34.625811] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:00:36.649020] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:00:36.649045] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:00:38.672357] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:00:38.672386] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:00:40.695689] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:00:40.695718] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:00:42.719184] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:00:42.719209] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:00:44.742534] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:00:44.742557] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:00:46.766394] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:00:46.766416] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:00:48.789175] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:00:48.789211] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:00:50.813921] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:00:50.813950] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:00:52.838706] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:00:52.838737] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:00:54.863273] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:00:54.863295] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:00:56.887230] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:00:56.887258] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:00:58.910605] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:00:58.910630] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:01:00.935037] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:01:00.935063] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:01:02.958369] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:01:02.958395] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:01:04.982616] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:01:04.982640] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:01:07.010792] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:01:07.010813] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:01:09.035645] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:01:09.035668] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:01:11.059903] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:01:11.059947] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:01:13.084770] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:01:13.084805] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:01:15.107915] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:01:15.107964] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:01:17.136028] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:01:17.136054] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:01:19.159388] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:01:19.159412] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:01:21.185138] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:01:21.185160] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:01:23.211847] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:01:23.211867] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:01:25.235379] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:01:25.235403] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:01:27.258888] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:01:27.258918] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:01:29.281925] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:01:29.281945] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:01:31.305371] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:01:31.305397] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:01:33.328808] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:01:33.328842] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:01:35.352197] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:01:35.352218] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:01:37.396462] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:01:37.396485] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:01:39.421779] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:01:39.421806] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:01:41.445208] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:01:41.445253] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:01:43.468625] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:01:43.468651] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:01:45.491836] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:01:45.491863] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:01:47.518144] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:01:47.518168] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:01:49.541344] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:01:49.541369] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:01:51.564882] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:01:51.564906] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:01:53.587783] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:01:53.587810] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:01:55.611703] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:01:55.611732] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:01:57.635019] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:01:57.635047] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:01:59.658371] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:01:59.658393] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:02:01.681514] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:02:01.681540] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:02:03.704875] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:02:03.704899] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:02:05.728036] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:02:05.728059] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:02:07.751220] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:02:07.751240] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:02:09.774530] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:02:09.774550] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:02:11.799262] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:02:11.799291] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:02:13.822479] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:02:13.822516] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:02:15.845895] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:02:15.845921] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:02:17.869085] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:02:17.869108] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:02:19.892062] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:02:19.892083] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:02:21.915309] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:02:21.915335] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:02:23.938513] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:02:23.938538] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:02:25.961840] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:02:25.961878] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:02:27.985016] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:02:27.985039] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:02:30.008265] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:02:30.008291] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:02:32.033761] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:02:32.033784] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:02:34.057026] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:02:34.057064] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:02:36.080817] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:02:36.080843] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:02:38.103828] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:02:38.103854] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:02:40.128196] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:02:40.128217] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:02:42.151275] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:02:42.151302] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:02:44.174676] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:02:44.174702] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:02:46.197961] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:02:46.197985] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:02:48.221250] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:02:48.221275] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:02:50.244530] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:02:50.244556] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:02:52.267888] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:02:52.267913] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:02:54.291231] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:02:54.291258] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:02:56.314583] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:02:56.314608] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:02:58.338375] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:02:58.338399] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:03:00.361560] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:03:00.361591] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:03:02.395969] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:03:02.396183] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:03:04.422098] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:03:04.422216] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:03:06.446664] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:03:06.446690] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:03:08.470805] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:03:08.470830] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:03:10.494201] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:03:10.494238] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:03:12.518765] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:03:12.518792] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:03:14.548159] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:03:14.548184] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:03:16.571110] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:03:16.571141] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:03:18.594794] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:03:18.594818] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:03:20.619627] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:03:20.619651] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:03:22.642923] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:03:22.642949] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:03:24.666347] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:03:24.666368] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:03:26.689497] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:03:26.689520] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:03:28.712658] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:03:28.712678] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:03:30.736491] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:03:30.736511] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:03:32.759464] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:03:32.759492] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:03:34.782612] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:03:34.782637] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:03:36.805818] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:03:36.805842] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:03:38.829254] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:03:38.829278] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:03:40.853164] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:03:40.853187] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:03:42.877593] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:03:42.877627] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:03:44.901206] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:03:44.901233] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:03:46.924801] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:03:46.924823] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:03:48.948255] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:03:48.948277] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:03:50.971662] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:03:50.971692] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:03:53.011097] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:03:53.011126] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:03:55.034766] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:03:55.034798] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:03:57.058081] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:03:57.058106] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:03:59.082336] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:03:59.082370] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:04:01.106749] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:04:01.106768] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:04:03.130076] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:04:03.130098] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:04:05.152917] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:04:05.152938] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:04:07.176186] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:04:07.176205] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:04:09.199656] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:04:09.199682] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:04:11.224391] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:04:11.224412] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:04:13.247610] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:04:13.247634] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:04:15.281423] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:04:15.281444] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:04:17.305177] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:04:17.305199] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:04:19.328368] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:04:19.328393] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:04:21.351505] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:04:21.351531] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:04:23.380441] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:04:23.380473] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:04:25.404615] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:04:25.404644] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:04:27.437336] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:04:27.437365] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:04:29.460806] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:04:29.460831] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:04:31.484303] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:04:31.484327] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:04:33.507547] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:04:33.507573] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:04:35.530819] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:04:35.530840] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:04:37.554119] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:04:37.554144] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:04:39.584559] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:04:39.584590] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:04:41.608152] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:04:41.608185] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:04:43.631232] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:04:43.631267] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:04:45.656937] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:04:45.656968] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:04:47.681819] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:04:47.681844] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:04:49.706726] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:04:49.706751] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:04:51.731536] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:04:51.731561] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:04:53.756356] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:04:53.756378] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:04:55.781051] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:04:55.781068] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:04:57.804452] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:04:57.804474] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:04:59.827715] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:04:59.827739] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:05:01.851690] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:05:01.851715] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:05:03.876615] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:05:03.876641] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:05:05.899630] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:05:05.899655] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:05:07.922819] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:05:07.922842] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:05:09.946091] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:05:09.946116] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:05:11.969768] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:05:11.969794] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:05:13.993204] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:05:13.993237] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:05:16.016534] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:05:16.016565] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:05:18.039579] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:05:18.039603] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:05:20.065248] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:05:20.065279] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:05:22.088637] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:05:22.088662] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:05:24.111921] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:05:24.111964] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:05:26.135262] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:05:26.135293] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:05:28.159658] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:05:28.159678] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:05:30.183088] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:05:30.183112] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:05:32.206505] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:05:32.206530] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:05:34.229944] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:05:34.229966] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:05:36.253149] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:05:36.253172] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:05:38.276397] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:05:38.276420] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:05:40.299719] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:05:40.299751] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:05:42.322856] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:05:42.322889] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:05:44.346994] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:05:44.347015] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:05:46.370263] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:05:46.370286] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:05:48.393526] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:05:48.393551] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:05:50.419840] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:05:50.419881] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:05:52.446134] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:05:52.446158] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:05:54.470908] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:05:54.470941] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:05:56.494632] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:05:56.494665] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:05:58.517480] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:05:58.517500] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:06:00.540734] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:06:00.540755] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:06:02.564064] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:06:02.564081] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:06:04.588031] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:06:04.588062] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:06:06.611395] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:06:06.611424] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:06:08.648343] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:06:08.648373] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:06:10.672534] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:06:10.672586] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:06:12.695851] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:06:12.695873] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:06:14.719255] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:06:14.719291] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:06:16.749403] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:06:16.749446] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:06:18.772740] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:06:18.772766] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:06:20.795918] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:06:20.795967] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:06:22.819262] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:06:22.819283] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:06:24.842494] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:06:24.842528] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:06:26.865767] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:06:26.865799] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:06:28.930901] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:06:28.930954] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:06:30.954662] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:06:30.954688] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:06:32.977973] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:06:32.978007] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:06:35.001256] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:06:35.001281] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:06:37.024490] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:06:37.024512] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:06:39.047751] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:06:39.047774] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:06:41.071970] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:06:41.071993] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:06:43.095091] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:06:43.095116] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:06:45.120623] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:06:45.120657] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:06:47.144252] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:06:47.144275] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:06:49.168143] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:06:49.168167] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:06:51.191466] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:06:51.191497] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:06:53.214615] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:06:53.214642] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:06:55.237832] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:06:55.237863] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:06:57.260990] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:06:57.261010] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:06:59.290103] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:06:59.290125] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:07:01.313758] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:07:01.313790] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:07:03.337100] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:07:03.337128] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:07:05.360364] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:07:05.360390] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:07:07.383672] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:07:07.383696] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:07:09.407016] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:07:09.407041] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:07:11.431122] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:07:11.431148] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:07:13.456219] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:07:13.456246] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:07:15.485295] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:07:15.485322] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:07:17.508698] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:07:17.508720] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:07:19.531958] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:07:19.531975] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:07:21.555064] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:07:21.555090] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:07:23.579316] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:07:23.579340] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:07:25.602738] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:07:25.602760] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:07:27.626050] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:07:27.626071] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:07:29.650259] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:07:29.650285] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:07:31.673381] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:07:31.673402] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:07:33.697022] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:07:33.697047] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:07:35.720363] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:07:35.720386] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:07:37.743660] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:07:37.743684] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:07:39.767416] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:07:39.767451] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:07:41.791021] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:07:41.791045] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:07:43.814982] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:07:43.815007] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:07:45.838024] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:07:45.838041] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:07:47.861303] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:07:47.861323] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:07:49.884375] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:07:49.884398] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:07:51.908602] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:07:51.908621] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:07:53.932656] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:07:53.932682] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:07:55.957896] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:07:55.957919] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:07:58.019794] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:07:58.019819] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:08:00.044153] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:08:00.044196] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:08:02.067446] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:08:02.067488] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:08:04.090753] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:08:04.090779] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:08:06.113990] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:08:06.114009] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:08:08.137450] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:08:08.137480] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:08:10.162676] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:08:10.162700] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:08:12.187445] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:08:12.187482] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:08:14.215501] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:08:14.215533] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:08:16.238677] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:08:16.238710] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:08:18.261546] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:08:18.261579] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:08:20.284992] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:08:20.285012] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:08:22.308275] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:08:22.308295] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:08:24.331526] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:08:24.331546] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:08:26.355116] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:08:26.355142] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:08:28.380038] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:08:28.380060] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:08:30.403241] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:08:30.403270] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:08:32.427508] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:08:32.427534] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:08:34.451249] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:08:34.451278] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:08:36.482152] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:08:36.482185] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:08:38.505676] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:08:38.505700] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:08:40.529217] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:08:40.529247] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:08:42.553858] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:08:42.553882] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:08:44.579615] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:08:44.579650] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:08:46.605187] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:08:46.605258] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:08:48.629209] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:08:48.629230] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:08:50.652676] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:08:50.652707] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:08:52.675983] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:08:52.676003] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:08:54.699387] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:08:54.699411] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:08:56.722731] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:08:56.722754] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:08:58.746067] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:08:58.746092] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:09:00.769217] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:09:00.769250] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:09:02.792697] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:09:02.792722] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:09:04.816750] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:09:04.816771] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:09:06.840026] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:09:06.840051] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:09:08.863392] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:09:08.863414] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:09:10.886864] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:09:10.886887] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:09:12.911785] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:09:12.911811] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:09:14.935241] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:09:14.935262] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:09:16.958292] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:09:16.958317] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:09:18.981719] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:09:18.981793] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:09:21.004870] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:09:21.004893] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:09:23.028283] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:09:23.028308] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:09:25.051652] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:09:25.051676] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:09:27.075071] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:09:27.075095] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:09:29.099798] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:09:29.099826] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:09:31.138045] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:09:31.138077] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:09:33.161576] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:09:33.161606] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:09:35.184571] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:09:35.184602] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:09:37.207886] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:09:37.207909] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:09:39.231035] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:09:39.231059] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:09:41.254345] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:09:41.254372] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:09:43.277579] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:09:43.277600] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:09:45.300950] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:09:45.300972] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:09:47.324328] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:09:47.324348] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:09:49.347564] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:09:49.347589] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:09:51.370648] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:09:51.370668] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:09:53.410153] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:09:53.410180] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:09:55.437377] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:09:55.437402] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:09:57.460799] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:09:57.460821] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:09:59.490177] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:09:59.490203] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:10:01.514128] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:10:01.514154] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:10:03.537421] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:10:03.537445] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:10:05.560952] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:10:05.560976] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:10:07.584205] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:10:07.584236] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:10:09.609100] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:10:09.609118] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:10:11.632076] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:10:11.632099] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:10:13.655434] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:10:13.655457] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:10:15.681355] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:10:15.681377] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:10:17.704754] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:10:17.704815] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:10:19.728122] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:10:19.728145] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:10:21.751062] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:10:21.751081] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:10:23.774401] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:10:23.774437] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:10:25.797777] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:10:25.797800] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:10:27.820793] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:10:27.820814] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:10:29.844096] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:10:29.844117] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:10:31.867352] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:10:31.867462] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:10:33.891128] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:10:33.891161] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:10:35.914487] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:10:35.914517] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:10:37.937931] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:10:37.937957] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:10:39.971689] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:10:39.971713] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:10:41.995202] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:10:41.995237] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:10:44.017930] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:10:44.017953] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:10:46.041017] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:10:46.041048] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:10:48.064378] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:10:48.064413] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:10:50.087797] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:10:50.087823] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:10:52.111301] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:10:52.111323] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:10:54.134900] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:10:54.134921] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:10:56.159035] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:10:56.159060] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:10:58.182429] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:10:58.182452] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:11:00.205675] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:11:00.205699] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:11:02.240715] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:11:02.240748] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:11:04.263817] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:11:04.263840] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:11:06.286827] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:11:06.286876] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:11:08.310480] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:11:08.310505] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:11:10.333898] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:11:10.333928] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:11:12.357345] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:11:12.357368] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:11:14.380796] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:11:14.380820] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:11:16.404311] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:11:16.404342] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:11:18.427740] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:11:18.427761] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:11:20.452593] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:11:20.452616] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:11:22.476924] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:11:22.476949] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:11:24.505158] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:11:24.505183] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:11:26.529367] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:11:26.529390] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:11:28.552636] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:11:28.552660] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:11:30.576195] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:11:30.576216] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:11:32.600750] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:11:32.600783] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:11:34.623677] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:11:34.623700] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:11:36.647561] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:11:36.647587] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:11:38.671186] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:11:38.671220] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:11:40.694739] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:11:40.694771] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:11:42.718377] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:11:42.718403] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:11:44.741817] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:11:44.741839] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:11:46.765653] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:11:46.765681] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:11:48.789074] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:11:48.789097] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:11:50.812498] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:11:50.812525] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:11:52.836310] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:11:52.836333] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:11:54.859595] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:11:54.859620] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:11:56.883398] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:11:56.883433] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:11:58.906669] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:11:58.906692] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:12:00.930651] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:12:00.930674] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:12:02.954476] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:12:02.954500] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:12:04.978866] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:12:04.978888] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:12:07.001793] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:12:07.001822] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:12:09.025216] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:12:09.025236] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:12:11.048962] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:12:11.048983] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:12:13.072547] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:12:13.072573] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:12:15.096025] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:12:15.096045] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:12:17.122586] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:12:17.122608] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:12:19.146170] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:12:19.146192] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:12:21.170176] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:12:21.170202] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:12:23.194671] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:12:23.194698] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:12:25.217904] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:12:25.217930] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:12:27.241118] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:12:27.241149] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:12:29.264645] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:12:29.264668] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:12:31.288009] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:12:31.288029] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:12:33.311190] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:12:33.311226] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:12:35.334602] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:12:35.334626] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:12:37.359405] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:12:37.359429] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:12:39.383017] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:12:39.383037] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:12:41.406283] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:12:41.406308] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:12:43.429627] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:12:43.429658] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:12:45.452893] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:12:45.452917] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:12:47.476928] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:12:47.476958] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:12:49.503605] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:12:49.503632] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:12:51.533630] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:12:51.533652] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:12:53.557377] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:12:53.557399] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:12:55.580900] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:12:55.580923] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:12:57.604204] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:12:57.604230] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:12:59.629393] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:12:59.629415] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:13:01.655191] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:13:01.655223] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:13:03.678144] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:13:03.678170] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:13:05.701549] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:13:05.701573] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:13:07.725941] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:13:07.725967] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:13:09.749460] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:13:09.749485] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:13:11.784532] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:13:11.784552] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:13:13.807723] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:13:13.807748] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:13:15.831390] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:13:15.831411] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:13:17.854620] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:13:17.854652] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:13:19.878067] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:13:19.878088] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:13:21.901334] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:13:21.901375] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:13:23.924756] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:13:23.924786] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:13:25.948314] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:13:25.948341] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:13:27.971317] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:13:27.971339] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:13:29.994697] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:13:29.994721] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:13:32.018521] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:13:32.018543] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:13:34.041650] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:13:34.041678] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:13:36.065078] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:13:36.065100] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:13:38.088621] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:13:38.088643] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:13:40.112067] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:13:40.112095] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:13:42.135751] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:13:42.135785] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:13:44.159113] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:13:44.159137] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:13:46.182308] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:13:46.182341] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:13:48.205286] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:13:48.205309] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:13:50.228733] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:13:50.228764] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:13:52.252430] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:13:52.252456] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:13:54.275709] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:13:54.275731] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:13:56.299473] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:13:56.299512] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:13:58.322713] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:13:58.322747] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:14:00.345982] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:14:00.346007] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:14:02.370112] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:14:02.370144] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:14:04.393320] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:14:04.393353] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:14:06.416590] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:14:06.416616] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:14:08.439419] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:14:08.439446] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:14:10.462955] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:14:10.462981] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:14:12.487343] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:14:12.487368] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:14:14.514360] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:14:14.514390] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:14:16.540440] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:14:16.540489] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:14:18.567385] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:14:18.567417] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:14:20.591272] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:14:20.591298] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:14:22.622434] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:14:22.622461] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:14:24.660498] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:14:24.660523] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:14:26.683685] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:14:26.683706] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:14:28.706919] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:14:28.706949] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:14:30.730144] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:14:30.730181] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:14:32.753865] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:14:32.753888] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:14:34.777077] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:14:34.777112] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:14:36.800245] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:14:36.800268] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:14:38.823483] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:14:38.823506] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:14:40.847339] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:14:40.847374] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:14:42.871139] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:14:42.871238] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:14:44.894650] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:14:44.894671] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:14:46.917763] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:14:46.917784] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:14:48.940819] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:14:48.940839] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:14:50.963423] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:14:50.963445] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:14:52.986705] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:14:52.986749] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:14:55.010145] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:14:55.010173] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:14:57.033439] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:14:57.033460] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:14:59.056989] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:14:59.057018] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:15:01.082776] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:15:01.082802] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:15:03.113076] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:15:03.113216] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:15:05.136233] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:15:05.136267] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:15:07.159963] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:15:07.160008] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:15:09.183222] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:15:09.183260] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:15:11.206563] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:15:11.206590] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:15:13.229812] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:15:13.229836] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:15:15.253129] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:15:15.253162] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:15:17.276640] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:15:17.276667] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:15:19.300036] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:15:19.300054] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:15:21.323329] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:15:21.323353] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:15:23.347796] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:15:23.347828] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:15:25.370908] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:15:25.370933] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:15:27.394379] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:15:27.394402] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:15:29.417819] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:15:29.417853] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:15:31.442084] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:15:31.442118] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:15:33.467965] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:15:33.467984] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:15:35.491059] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:15:35.491085] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:15:37.515049] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:15:37.515076] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:15:39.541295] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:15:39.541325] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:15:41.565708] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:15:41.565733] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:15:43.589026] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:15:43.589059] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:15:45.612338] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:15:45.612363] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:15:47.635718] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:15:47.635741] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:15:49.659235] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:15:49.659261] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:15:51.682884] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:15:51.682912] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:15:53.707215] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:15:53.707238] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:15:55.730628] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:15:55.730655] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:15:57.753866] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:15:57.753889] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:15:59.777118] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:15:59.777141] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:16:01.800273] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:16:01.800298] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:16:03.823910] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:16:03.824021] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:16:05.847835] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:16:05.847859] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:16:07.871536] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:16:07.871567] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:16:09.895393] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:16:09.895421] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:16:11.918736] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:16:11.918760] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:16:13.942578] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:16:13.942598] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:16:15.983851] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:16:15.983883] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:16:18.011079] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:16:18.011104] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:16:20.034632] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:16:20.034659] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:16:22.057931] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:16:22.057957] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:16:24.082841] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:16:24.082875] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:16:26.108864] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:16:26.108888] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:16:28.132272] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:16:28.132291] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:16:30.155622] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:16:30.155654] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:16:32.179084] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:16:32.179107] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:16:34.202828] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:16:34.202854] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:16:36.226751] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:16:36.226778] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:16:38.252152] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:16:38.252184] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:16:40.277788] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:16:40.277822] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:16:42.302997] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:16:42.303024] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:16:44.328884] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:16:44.328997] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:16:46.352335] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:16:46.352356] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:16:48.375527] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:16:48.375554] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:16:50.398900] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:16:50.398925] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:16:52.422218] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:16:52.422243] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:16:54.445950] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:16:54.445983] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:16:56.469313] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:16:56.469335] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:16:58.493462] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:16:58.493486] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:17:00.518847] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:17:00.518886] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:17:02.547262] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:17:02.547465] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:17:04.580593] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:17:04.580619] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:17:06.605922] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:17:06.605949] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:17:08.629466] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:17:08.629491] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:17:10.652848] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:17:10.652874] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:17:12.677599] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:17:12.677631] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:17:14.701605] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:17:14.701641] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:17:16.724999] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:17:16.725028] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:17:18.748044] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:17:18.748068] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:17:20.772294] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:17:20.772316] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:17:22.795731] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:17:22.795760] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:17:24.819994] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:17:24.820024] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:17:26.845415] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:17:26.845463] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:17:28.868246] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:17:28.868269] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:17:30.891470] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:17:30.891495] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:17:32.914603] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:17:32.914629] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:17:34.938614] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:17:34.938647] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:17:36.962024] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:17:36.962054] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:17:38.987753] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:17:38.987774] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:17:41.011404] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:17:41.011437] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:17:43.034654] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:17:43.034679] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:17:45.058595] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:17:45.058622] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:17:47.098338] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:17:47.098359] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:17:49.122110] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:17:49.122143] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:17:51.145332] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:17:51.145364] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:17:53.168603] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:17:53.168624] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:17:55.196866] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:17:55.196892] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:17:57.220087] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:17:57.220106] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:17:59.243826] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:17:59.243851] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:18:01.266802] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:18:01.266824] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:18:03.290060] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:18:03.290082] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:18:05.313785] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:18:05.313813] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:18:07.337136] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:18:07.337160] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:18:09.360505] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:18:09.360527] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:18:11.389138] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:18:11.389171] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:18:13.412499] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:18:13.412526] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:18:15.435761] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:18:15.435794] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:18:17.459088] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:18:17.459114] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:18:19.482463] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:18:19.482487] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:18:21.505866] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:18:21.505891] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:18:23.530864] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:18:23.530891] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:18:25.555609] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:18:25.555634] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:18:27.584247] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:18:27.584274] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:18:29.608243] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:18:29.608263] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:18:31.631506] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:18:31.631530] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:18:33.655064] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:18:33.655086] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:18:35.679308] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:18:35.679347] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:18:37.702413] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:18:37.702437] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:18:39.725723] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:18:39.725750] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:18:41.749023] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:18:41.749049] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:18:43.772517] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:18:43.772540] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:18:45.795882] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:18:45.795904] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:18:47.819007] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:18:47.819034] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:18:49.842319] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:18:49.842352] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:18:51.865589] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:18:51.865613] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:18:53.889092] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:18:53.889125] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:18:55.912581] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:18:55.912617] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:18:57.935909] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:18:57.935994] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:18:59.959219] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:18:59.959242] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:19:01.982614] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:19:01.982637] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:19:04.005877] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:19:04.005898] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:19:06.029416] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:19:06.029448] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:19:08.052840] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:19:08.052861] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:19:10.076207] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:19:10.076230] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:19:12.099543] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:19:12.099578] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:19:14.123360] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:19:14.123384] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:19:16.147403] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:19:16.147514] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:19:18.170352] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:19:18.170379] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:19:20.194598] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:19:20.194622] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:19:22.217973] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:19:22.217996] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:19:24.242552] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:19:24.242582] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:19:26.276264] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:19:26.276285] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:19:28.299600] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:19:28.299627] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:19:30.329230] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:19:30.329266] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:19:32.357223] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:19:32.357255] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:19:34.381076] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:19:34.381105] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:19:36.412721] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:19:36.412745] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:19:38.435649] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:19:38.435676] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:19:40.458809] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:19:40.458832] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:19:42.482244] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:19:42.482277] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:19:44.505495] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:19:44.505521] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:19:46.529703] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:19:46.529736] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:19:48.552462] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:19:48.552485] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:19:50.577012] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:19:50.577053] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:19:52.600284] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:19:52.600314] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:19:54.623855] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:19:54.623881] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:19:56.648039] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:19:56.648078] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:19:58.671199] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:19:58.671231] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:20:00.694703] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:20:00.694724] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:20:02.717880] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:20:02.717904] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:20:04.749810] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:20:04.749835] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:20:06.777584] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:20:06.777608] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:20:08.800836] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:20:08.800857] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:20:10.824180] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:20:10.824202] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:20:12.847716] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:20:12.847743] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:20:14.871253] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:20:14.871278] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:20:16.900977] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:20:16.901015] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:20:18.924273] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:20:18.924295] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:20:20.947645] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:20:20.947671] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:20:22.970932] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:20:22.970956] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:20:24.994421] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:20:24.994441] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:20:27.017875] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:20:27.017901] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:20:29.041391] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:20:29.041414] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:20:31.066174] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:20:31.066206] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:20:33.089182] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:20:33.089204] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:20:35.112378] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:20:35.112403] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:20:37.136161] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:20:37.136192] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:20:39.159726] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:20:39.159750] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:20:41.184423] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:20:41.184447] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:20:43.207690] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:20:43.207713] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:20:45.231498] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:20:45.231523] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:20:47.258092] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:20:47.258127] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:20:49.281174] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:20:49.281208] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:20:51.305719] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:20:51.305747] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:20:53.328673] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:20:53.328707] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:20:55.351855] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:20:55.351881] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:20:57.375889] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:20:57.375912] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:20:59.398951] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:20:59.398976] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:21:01.422475] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:21:01.422499] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:21:03.445778] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:21:03.445812] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:21:05.468780] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:21:05.468802] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:21:07.501889] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:21:07.501912] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:21:09.525120] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:21:09.525145] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:21:11.548789] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:21:11.548819] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:21:13.572231] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:21:13.572253] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:21:15.599079] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:21:15.599102] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:21:17.625841] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:21:17.625868] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:21:19.651686] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:21:19.651710] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:21:21.675561] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:21:21.675587] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:21:23.698957] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:21:23.698979] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:21:25.725720] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:21:25.725745] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:21:27.755621] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:21:27.755657] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:21:29.779606] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:21:29.779630] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:21:31.803197] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:21:31.803221] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:21:33.835899] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:21:33.835923] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:21:35.859789] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:21:35.859813] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:21:37.887247] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:21:37.887285] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:21:39.910866] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:21:39.910890] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:21:41.934570] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:21:41.934603] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:21:43.958272] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:21:43.958306] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:21:45.981826] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:21:45.981849] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:21:48.005306] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:21:48.005335] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:21:50.029009] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:21:50.029028] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:21:52.052396] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:21:52.052419] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:21:54.075887] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:21:54.075912] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:21:56.098986] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:21:56.099010] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:21:58.130619] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:21:58.130650] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:22:00.154293] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:22:00.154316] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:22:02.178262] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:22:02.178296] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:22:04.201540] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:22:04.201561] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:22:06.225272] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:22:06.225304] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:22:08.251047] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:22:08.251073] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:22:10.276218] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:22:10.276243] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:22:12.300616] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:22:12.300648] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:22:14.324979] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:22:14.325017] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:22:16.349239] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:22:16.349267] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:22:18.373786] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:22:18.373808] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:22:20.398938] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:22:20.398967] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:22:22.423455] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:22:22.423491] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:22:24.446430] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:22:24.446456] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:22:26.469743] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:22:26.469769] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:22:28.493451] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:22:28.493482] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:22:30.517798] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:22:30.517831] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:22:32.541191] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:22:32.541216] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:22:34.564494] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:22:34.564518] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:22:36.587672] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:22:36.587700] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:22:38.621478] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:22:38.621512] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:22:40.646515] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:22:40.646541] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:22:42.671344] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:22:42.671367] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:22:44.694608] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:22:44.694631] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:22:46.718816] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:22:46.718838] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:22:48.768338] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:22:48.768371] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:22:50.791703] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:22:50.791731] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:22:52.814955] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:22:52.814993] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:22:54.838253] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:22:54.838279] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:22:56.861236] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:22:56.861261] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:22:58.887052] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:22:58.887077] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:23:00.910750] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:23:00.910776] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:23:02.934106] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:23:02.934131] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:23:04.957350] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:23:04.957376] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:23:06.980725] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:23:06.980747] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:23:09.003650] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:23:09.003686] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:23:11.027223] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:23:11.027248] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:23:13.050239] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:23:13.050263] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:23:15.073662] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:23:15.073686] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:23:17.097360] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:23:17.097390] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found
+[11-17 06:23:19.121437] [info] [T-4652] [remote_controller_service.cpp:127] Number of joysticks : 0
+[11-17 06:23:19.121460] [info] [T-4652] [remote_controller_service.cpp:129] No joystick found

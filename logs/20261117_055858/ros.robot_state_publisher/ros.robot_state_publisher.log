@@ -1,0 +1,30 @@
+[INFO] [launch]: All log files can be found below /root/.ros/log/2026-11-17-05-59-01-369773-robot-4526
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [robot_state_publisher-1]: process started with pid [5125]
+[robot_state_publisher-1] [WARN] [1794866341.988292434] [kdl_parser]: The root link trunk has an inertia specified in the URDF, but KDL does not support a root link with an inertia.  As a workaround, you can add an extra dummy link to your URDF.
+[robot_state_publisher-1] [INFO] [1794866341.988464149] [robot_state_publisher]: got segment aahead_pitch_link
+[robot_state_publisher-1] [INFO] [1794866341.988595136] [robot_state_publisher]: got segment aahead_yaw_link
+[robot_state_publisher-1] [INFO] [1794866341.988606646] [robot_state_publisher]: got segment aaleft_shoulder_pitch_link
+[robot_state_publisher-1] [INFO] [1794866341.988613938] [robot_state_publisher]: got segment aaright_shoulder_pitch_link
+[robot_state_publisher-1] [INFO] [1794866341.988620813] [robot_state_publisher]: got segment head_booster_stereo_rgb_link
+[robot_state_publisher-1] [INFO] [1794866341.988627688] [robot_state_publisher]: got segment head_realsense_rgb_link
+[robot_state_publisher-1] [INFO] [1794866341.988634198] [robot_state_publisher]: got segment left_ankle_pitch_link
+[robot_state_publisher-1] [INFO] [1794866341.988640344] [robot_state_publisher]: got segment left_ankle_roll_link
+[robot_state_publisher-1] [INFO] [1794866341.988646750] [robot_state_publisher]: got segment left_elbow_pitch_link
+[robot_state_publisher-1] [INFO] [1794866341.988653156] [robot_state_publisher]: got segment left_elbow_yaw_link
+[robot_state_publisher-1] [INFO] [1794866341.988659510] [robot_state_publisher]: got segment left_hip_pitch_link
+[robot_state_publisher-1] [INFO] [1794866341.988665812] [robot_state_publisher]: got segment left_hip_roll_link
+[robot_state_publisher-1] [INFO] [1794866341.988672322] [robot_state_publisher]: got segment left_hip_yaw_link
+[robot_state_publisher-1] [INFO] [1794866341.988678520] [robot_state_publisher]: got segment left_knee_pitch_link
+[robot_state_publisher-1] [INFO] [1794866341.988684926] [robot_state_publisher]: got segment left_shoulder_roll_link
+[robot_state_publisher-1] [INFO] [1794866341.988691280] [robot_state_publisher]: got segment right_ankle_pitch_link
+[robot_state_publisher-1] [INFO] [1794866341.988697634] [robot_state_publisher]: got segment right_ankle_roll_link
+[robot_state_publisher-1] [INFO] [1794866341.988703936] [robot_state_publisher]: got segment right_elbow_pitch_link
+[robot_state_publisher-1] [INFO] [1794866341.988710238] [robot_state_publisher]: got segment right_elbow_yaw_link
+[robot_state_publisher-1] [INFO] [1794866341.988716644] [robot_state_publisher]: got segment right_hip_pitch_link
+[robot_state_publisher-1] [INFO] [1794866341.988723102] [robot_state_publisher]: got segment right_hip_roll_link
+[robot_state_publisher-1] [INFO] [1794866341.988729404] [robot_state_publisher]: got segment right_hip_yaw_link
+[robot_state_publisher-1] [INFO] [1794866341.988735550] [robot_state_publisher]: got segment right_knee_pitch_link
+[robot_state_publisher-1] [INFO] [1794866341.988741748] [robot_state_publisher]: got segment right_shoulder_roll_link
+[robot_state_publisher-1] [INFO] [1794866341.988747998] [robot_state_publisher]: got segment trunk
+[robot_state_publisher-1] [WARN] [1794865840.635140148] [robot_state_publisher]: Moved backwards in time, re-publishing joint transforms!

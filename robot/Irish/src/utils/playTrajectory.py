@@ -12,7 +12,7 @@ Easy Teach JSON format:
 
 Output: List of TrajectoryData objects suitable for robot.execute_trajectory()
 """
-
+import math
 import time
 from boosteros.robots.booster import BoosterRobot
 from boosteros.types import JointCommand,TrajectoryData
@@ -20,8 +20,10 @@ from boosteros.types import time as nanoTime
 
 # Conversion factor: Easy Teach stores joint positions in degrees x 10
 # Booster SDK expects positions in radians
-def to_radian( degree: float):
-    rad = degree *0.1 * 3.141592653589793 / 180.0
+def to_radian( degree: float|None) :
+    rad = 0.0
+    if degree is not None:
+        rad = degree * math.pi / 1800.0
     return rad
 
 # JSON is the result of an EasyTeach session
@@ -61,9 +63,9 @@ def playTrajectory(robot:BoosterRobot,trajectory:TrajectoryData,logger):
             for i, name in enumerate(point.joint_names):
                 joint = point.get_joint(name)
                 if joint is not None and joint.position is not None:
-                    pos = to_radian(joint.position)
+                    pos = joint.position
                     commandList[name] = JointCommand(
-                        name=name, position=pos)
+                        name=name, position=to_radian(pos))
 
             commands = list(commandList.values())
             count = len(commands)

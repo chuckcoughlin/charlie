@@ -1,0 +1,27 @@
+2026-11-14T22:24:52.937079Z  INFO waiting for dependencies dependencies=motion
+2026-11-14T22:24:56.838797Z  INFO dependency online dependency="motion"
+[INFO] [launch]: All log files can be found below /root/.ros/log/2026-11-15-06-24-57-191936-robot-5299
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [rpc_service_node-1]: process started with pid [5346]
+[rpc_service_node-1] [INFO] [1794695097.324166782] [loco_rpc_bridge]: Initializing Bridge: TopicPrefix=[LocoApiTopic], Service=[booster_rpc_service], Timeout=[3000ms]
+[rpc_service_node-1] [INFO] [1794695097.331995016] [rpc_main]: Executor Started. Waiting for discovery...
+[rpc_service_node-1] [INFO] [1794695097.832246252] [loco_rpc_bridge]: Link Established! Creating Service: booster_rpc_service
+[rpc_service_node-1] [INFO] [1794695098.957183029] [loco_rpc_bridge]: REQ [cd72afcc-fbbd-4e0e-9d90-d76d2ca808bd] API_ID: 2032
+[rpc_service_node-1] [INFO] [1794695098.995100263] [loco_rpc_bridge]: REQ [fbf22a7a-3d04-43b7-b6cf-6e6381af20c8] API_ID: 2032
+[rpc_service_node-1] [INFO] [1794695099.040284959] [loco_rpc_bridge]: REQ [e9bfe2b6-89a8-4ff4-a397-7c040d400474] API_ID: 2032
+[rpc_service_node-1] [INFO] [1794695099.079000615] [loco_rpc_bridge]: REQ [1731186b-81ab-4ff6-a7c4-322436fb4d45] API_ID: 2032
+[rpc_service_node-1] [INFO] [1794695104.717019533] [loco_rpc_bridge]: REQ [1ec3376a-2668-4e4c-9f3c-d8044fcb29db] API_ID: 100204
+[rpc_service_node-1] [INFO] [1794695116.711632860] [loco_rpc_bridge]: REQ [03ce230b-3082-4465-bedf-961ddd64d4cc] API_ID: 100204
+[rpc_service_node-1] [INFO] [1794695116.730769625] [loco_rpc_bridge]: REQ [46d9b74f-8601-44bb-889b-1a66106dd374] API_ID: 100204
+[rpc_service_node-1] [INFO] [1794695116.836408149] [loco_rpc_bridge]: REQ [f7188d77-7e50-4a9e-b412-56cb0ee03f52] API_ID: 100204
+[rpc_service_node-1] [INFO] [1794695116.943980750] [loco_rpc_bridge]: REQ [4c7515a7-0b97-48c4-afc4-d1da03ee2bc0] API_ID: 100204
+[rpc_service_node-1] [INFO] [1794695284.570921087] [loco_rpc_bridge]: REQ [37417926-3122-4191-941f-285850efd5f9] API_ID: 100204
+[rpc_service_node-1] [INFO] [1794695403.805686495] [loco_rpc_bridge]: REQ [6c990923-a1be-47d9-9712-3185ff61a81e] API_ID: 100204
+[rpc_service_node-1] [INFO] [1794695597.998589530] [loco_rpc_bridge]: REQ [8a2ad42a-af55-42f8-88c0-487a71cb6a2a] API_ID: 2026
+[rpc_service_node-1] [INFO] [1794695613.972172415] [loco_rpc_bridge]: REQ [d993ca1a-a623-44f7-a530-59a97f07923c] API_ID: 2026
+[rpc_service_node-1] [INFO] [1794695734.330464966] [loco_rpc_bridge]: REQ [1b160d50-c0a1-46b5-b9ed-d3632a4f593c] API_ID: 2026
+[rpc_service_node-1] [INFO] [1794695754.199240686] [loco_rpc_bridge]: REQ [4ba1d42a-91fa-4aed-bbcd-9693d188a450] API_ID: 2026
+[rpc_service_node-1] [INFO] [1794695923.447844258] [loco_rpc_bridge]: REQ [cc48615b-1db6-466e-a15e-50667ce93432] API_ID: 2026
+[rpc_service_node-1] [INFO] [1794695941.786196776] [loco_rpc_bridge]: REQ [cceebc8c-ba78-4868-a29b-489140677ec9] API_ID: 2026
+[rpc_service_node-1] [INFO] [1794696024.305605371] [loco_rpc_bridge]: REQ [bf6fa93b-3d7f-4b61-945e-c8be466d7e56] API_ID: 2026
+[rpc_service_node-1] [INFO] [1794696037.667590991] [loco_rpc_bridge]: REQ [8e15e437-4723-4bd8-888c-2d7511d23951] API_ID: 2026

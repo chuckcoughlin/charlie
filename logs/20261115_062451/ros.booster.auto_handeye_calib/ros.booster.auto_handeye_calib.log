@@ -1,0 +1,3 @@
+[auto_handeye_calib] using venv: /opt/booster/BoosterAutoHandeyeCalib/install/auto_handeye_calib/share/auto_handeye_calib/handeye_calib
+[auto_handeye_calib] numeric threads: OPENBLAS=2 OMP=2 MKL=2
+[INFO] [1794695095.791562546] [auto_handeye_calib_service]: Auto hand-eye calibration RPC service ready: booster_handeye_calib_service; urdf_name=K1_22dof.urdf, default_urdf=K1_22dof.urdf; API start/stop/status/result/apply = 3100/3101/3102/3103/3104

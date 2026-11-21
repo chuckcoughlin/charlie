@@ -1,0 +1,27 @@
+[11-15 06:24:53.287390] [info] [T-4508] [main_container.cpp:43] BoosterLuiContainer bootstrap
+[11-15 06:24:57.789214] [info] [T-4508] [main_container.cpp:48] BoosterLuiContainer dependent online: audio
+[11-15 06:25:02.802437] [info] [T-4508] [shared_audio_manager.cc:16] InitSharedAudioManager begin, already_initialized=false
+[11-15 06:25:02.804637] [info] [T-4508] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-15 06:25:07.805737] [error] [T-4508] [:] RPC request timed out. api_id = 
+[11-15 06:25:07.805773] [error] [T-4508] [:] 0
+[11-15 06:25:07.805775] [error] [T-4508] [:] , uuid = 
+[11-15 06:25:07.805776] [error] [T-4508] [:] d848e92d-870f-4e02-81c5-efad1292d6a5
+[11-15 06:25:07.805777] [error] [T-4508] [:] , timeout_ms = 
+[11-15 06:25:07.805778] [error] [T-4508] [:] 5000
+[11-15 06:25:08.108513] [info] [T-4508] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-15 06:25:08.109807] [info] [T-4508] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-15 06:25:08.110866] [info] [T-4508] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-15 06:25:08.111988] [info] [T-4508] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-15 06:25:08.116375] [info] [T-4508] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-15 06:25:08.123099] [info] [T-4508] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-15 06:25:08.126595] [info] [T-4508] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-15 06:25:08.128443] [info] [T-4508] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-15 06:25:08.130405] [info] [T-4508] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-15 06:25:08.131442] [info] [T-4508] [shared_audio_manager.cc:22] InitSharedAudioManager end, ret=0, already_initialized=false, now_initialized=true, elapsed_ms=5329
+[11-15 06:25:08.134918] [info] [T-4508] [asr_client.cc:90] AsrClient Inited
+[11-15 06:25:08.134952] [info] [T-4508] [tts_client.cc:98] TtsClient Inited
+[11-15 06:25:08.134962] [info] [T-4508] [:] ChannelSubscriber::InitChannel: setting reliability: 0, queue_capacity: 64
+[11-15 06:25:08.142300] [info] [T-4508] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-15 06:25:08.147636] [info] [T-4508] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-15 06:25:08.150527] [info] [T-4508] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-15 06:25:08.155043] [info] [T-4508] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024

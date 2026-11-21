@@ -1,0 +1,12 @@
+2026-11-16T21:58:59.808909Z  INFO waiting for dependencies dependencies=motion
+2026-11-16T21:59:03.710370Z  INFO dependency online dependency="motion"
+[INFO] [launch]: All log files can be found below /root/.ros/log/2026-11-17-05-59-04-070911-robot-5308
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [rpc_service_node-1]: process started with pid [5361]
+[rpc_service_node-1] [INFO] [1794866344.263447217] [loco_rpc_bridge]: Initializing Bridge: TopicPrefix=[LocoApiTopic], Service=[booster_rpc_service], Timeout=[3000ms]
+[rpc_service_node-1] [INFO] [1794866344.275207145] [rpc_main]: Executor Started. Waiting for discovery...
+[rpc_service_node-1] [INFO] [1794866344.775320050] [loco_rpc_bridge]: Link Established! Creating Service: booster_rpc_service
+[rpc_service_node-1] [INFO] [1794866345.800447566] [loco_rpc_bridge]: REQ [76c30430-68bb-4db0-a55d-2c126b1be101] API_ID: 2032
+[rpc_service_node-1] [INFO] [1794866345.840798762] [loco_rpc_bridge]: REQ [ddfaa2de-9075-4525-9b0a-6f0c38c3391c] API_ID: 2032
+[rpc_service_node-1] [INFO] [1794866345.881901611] [loco_rpc_bridge]: REQ [863b9acb-c63e-4fa8-a8bb-9d90051a23d0] API_ID: 2032
+[rpc_service_node-1] [INFO] [1794866345.921564331] [loco_rpc_bridge]: REQ [2ea3137f-8d0f-439d-835c-dfcc79541a11] API_ID: 2032

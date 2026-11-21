@@ -33,17 +33,17 @@ actions: `Countin`,`Jig` and `Bow`. The robot mode must be `WALKING`, otherwise 
 The 22 joints are listed below in the order returned by an *Easy Teach* session. The first 10 joints belong to the upper body and
 can be moved without disturbing the balance mechanism. When setting upper joint
 positions all positions must be set at once. Note: Joint names in simulation mode are slightly different that the  names in the
-actual robot. Position units are radians. Torque is not returned when in simulation mode.
+actual robot. Position units are radians. *Easy Teach* returns positions in degrees x 10. Torque is not returned when in simulation mode.
 
 |   Joint | Min ~ rad | Max ~ rad | Min ~ deg | Max ~ deg | Max Velocity ~ rad/sec | Max Torque ~ ?? |
 | :--------: | :----: | :----: | :----: | :----: | :----: | :----: |
-| AAHead_Yaw | -1.03 | 1.03 | -59.0 | 59.0 | 20.0 | 6.0 |
+| Head_Yaw | -1.03 | 1.03 | -59.0 | 59.0 | 20.0 | 6.0 |
 | Head_Pitch | -0.30 | 0.75 | -17.2 | 43.0 | 20.0 | 6.0 |
-| ALeft_Shoulder_Pitch | -2.95 | 1.20 | -169.0 | 68.8 | 20.0 | 14.0 |
+| Left_Shoulder_Pitch | -2.95 | 1.20 | -169.0 | 68.8 | 20.0 | 14.0 |
 | Left_Shoulder_Roll | -1.73 | 1.55 | -41.8 | 88.8 | 20.0 | 14.0 |
 | Left_Elbow_Pitch | -1.90 | 1.90 | -108.9 | 108.9 | 20.0 | 14.0 |
 | Left_Elbow_Yaw | -2.25 | 0.68 | -128.8 | 39.0 | 20.0 | 14.0 |
-| ARight_Shoulder_Pitch | -2.95 | 1.20 | -169.0 | 68.8 | 20.0 | 14.0 |
+| Right_Shoulder_Pitch | -2.95 | 1.20 | -169.0 | 68.8 | 20.0 | 14.0 |
 | Right_Shoulder_Roll | -1.73 | 1.55 | -41.8 | 88.8 | 20.0 | 14.0 |
 | Right_Elbow_Pitch | -1.90 | 1.90 | -108.9 | 108.9 | 20.0 | 14.0 |
 | Right_Elbow_Yaw | -.68 | 2.25 | -39.0 | 128.8 | 20.0 | 14.0 |
@@ -78,24 +78,31 @@ With the robot in `WALKING` mode press `L2 + R2 + DOWN` to enter the `Irish` age
 #### Android App
 The Android application is customizable.
 
-## Bow, Stand, Wave <a id="bow"></a>
+## Bow, Flex, Stand, Wave <a id="bow"></a>
 #### Easy Teach
 
-Each of the `Bow`, `Stand` and `Wave` actions were created using the `Easy Teach`
+Each of the `Bow`, `Flex`, `Stand` and `Wave` actions were created using the `Easy Teach`
 feature of the live robot. This is available on the *Android* app under the
-`Irish` agent, `Custom` tab and the "+" option.
+`Irish` agent `Custom` tab (else the tab with custom actions) and the "+" option.
 
-For each of the three actions the developer positions limbs into an appropriate
+For each of these actions the developer positions limbs into an appropriate
 series of timed poses that are recorded for later playback.
 
 Once recordings were complete, the resulting
-*.json* file was found in a subdirectory of
+*.json* files were found in a subdirectory of
 ```
 /opt/booster/booster_agent_data/data agent_storage
         /chuckcoughlin.charlie/orchestrations
 ```
-and copied back onto the development machine in the agent's `data` directory. The recording
-and custom action were then deleted from the live robot.
+and copied back onto the development machine in the agent's `data` directory.
+```
+  cd ${CHARLIE_HOME}/robot/Irish/data
+  rsync -r ${BOOSTER}:opt/booster/booster_agent_data/data/skill_library/skills/* .
+```
+Look for .json files in that directory structure.
+
+The recordings
+and custom actions have been deleted from the live robot.
 
 After this, the `BoosterStudio` *AI Assistant* was asked to generate Python code to
 use the file in an agent that executed the recorded action.

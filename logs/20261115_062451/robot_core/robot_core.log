@@ -1,0 +1,922 @@
+[11-15 06:24:52.983516] [info] [T-4503] [main_container.cpp:31] Robot core container bootstrap
+[11-15 06:24:53.583913] [info] [T-4503] [main_container.cpp:35] Robot core container dependent online: rs_message
+[11-15 06:24:53.585073] [info] [T-4503] [yaml_parser.h:63] Missing key: Gait_Monitor_Enable. Using default.
+[11-15 06:24:53.585083] [info] [T-4503] [RsRobotCore.cpp:223] cfg init
+
+[11-15 06:24:53.587287] [info] [T-4503] [:] String to imu typehipuc_hi13r4n
+[11-15 06:24:53.587316] [info] [T-4503] [robot_config_parser.cpp:50] hand_config not found
+[11-15 06:24:53.587318] [info] [T-4503] [:] String to adc typeadc_monitor
+[11-15 06:24:53.587343] [info] [T-4503] [robot_config_parser.cpp:38] adc_config push adc can 0  id  0 type 0
+[11-15 06:24:53.587347] [warning] [T-4503] [robot_config_parser.cpp:374] net2can_config not found, set the default num 5
+[11-15 06:24:53.587362] [info] [T-4503] [yaml_parser.h:63] Missing key: fb_current_per_cnt. Using default.
+[11-15 06:24:53.587365] [info] [T-4503] [yaml_parser.h:63] Missing key: fb_vel_per_cnt. Using default.
+[11-15 06:24:53.587366] [info] [T-4503] [yaml_parser.h:63] Missing key: cmd_vel_per_cnt. Using default.
+[11-15 06:24:53.587376] [info] [T-4503] [yaml_parser.h:63] Missing key: pos_p. Using default.
+[11-15 06:24:53.587378] [info] [T-4503] [yaml_parser.h:63] Missing key: pos_i. Using default.
+[11-15 06:24:53.587380] [info] [T-4503] [yaml_parser.h:63] Missing key: pos_d. Using default.
+[11-15 06:24:53.587382] [info] [T-4503] [yaml_parser.h:63] Missing key: motor_uid. Using default.
+[11-15 06:24:53.587386] [info] [T-4503] [yaml_parser.h:63] Missing key: motor_subtype. Using default.
+[11-15 06:24:53.587388] [info] [T-4503] [yaml_parser.h:63] Missing key: canfd. Using default.
+[11-15 06:24:53.587397] [info] [T-4503] [yaml_parser.h:63] Missing key: fb_current_per_cnt. Using default.
+[11-15 06:24:53.587400] [info] [T-4503] [yaml_parser.h:63] Missing key: fb_vel_per_cnt. Using default.
+[11-15 06:24:53.587401] [info] [T-4503] [yaml_parser.h:63] Missing key: cmd_vel_per_cnt. Using default.
+[11-15 06:24:53.587406] [info] [T-4503] [yaml_parser.h:63] Missing key: pos_p. Using default.
+[11-15 06:24:53.587407] [info] [T-4503] [yaml_parser.h:63] Missing key: pos_i. Using default.
+[11-15 06:24:53.587409] [info] [T-4503] [yaml_parser.h:63] Missing key: pos_d. Using default.
+[11-15 06:24:53.587410] [info] [T-4503] [yaml_parser.h:63] Missing key: motor_uid. Using default.
+[11-15 06:24:53.587413] [info] [T-4503] [yaml_parser.h:63] Missing key: motor_subtype. Using default.
+[11-15 06:24:53.587415] [info] [T-4503] [yaml_parser.h:63] Missing key: canfd. Using default.
+[11-15 06:24:53.587423] [info] [T-4503] [yaml_parser.h:63] Missing key: fb_current_per_cnt. Using default.
+[11-15 06:24:53.587425] [info] [T-4503] [yaml_parser.h:63] Missing key: fb_vel_per_cnt. Using default.
+[11-15 06:24:53.587427] [info] [T-4503] [yaml_parser.h:63] Missing key: cmd_vel_per_cnt. Using default.
+[11-15 06:24:53.587431] [info] [T-4503] [yaml_parser.h:63] Missing key: pos_p. Using default.
+[11-15 06:24:53.587433] [info] [T-4503] [yaml_parser.h:63] Missing key: pos_i. Using default.
+[11-15 06:24:53.587434] [info] [T-4503] [yaml_parser.h:63] Missing key: pos_d. Using default.
+[11-15 06:24:53.587436] [info] [T-4503] [yaml_parser.h:63] Missing key: motor_uid. Using default.
+[11-15 06:24:53.587438] [info] [T-4503] [yaml_parser.h:63] Missing key: motor_model. Using default.
+[11-15 06:24:53.587439] [info] [T-4503] [yaml_parser.h:63] Missing key: motor_subtype. Using default.
+[11-15 06:24:53.587441] [info] [T-4503] [yaml_parser.h:63] Missing key: canfd. Using default.
+[11-15 06:24:53.587448] [info] [T-4503] [yaml_parser.h:63] Missing key: fb_current_per_cnt. Using default.
+[11-15 06:24:53.587451] [info] [T-4503] [yaml_parser.h:63] Missing key: fb_vel_per_cnt. Using default.
+[11-15 06:24:53.587452] [info] [T-4503] [yaml_parser.h:63] Missing key: cmd_vel_per_cnt. Using default.
+[11-15 06:24:53.587456] [info] [T-4503] [yaml_parser.h:63] Missing key: pos_p. Using default.
+[11-15 06:24:53.587458] [info] [T-4503] [yaml_parser.h:63] Missing key: pos_i. Using default.
+[11-15 06:24:53.587459] [info] [T-4503] [yaml_parser.h:63] Missing key: pos_d. Using default.
+[11-15 06:24:53.587461] [info] [T-4503] [yaml_parser.h:63] Missing key: motor_uid. Using default.
+[11-15 06:24:53.587463] [info] [T-4503] [yaml_parser.h:63] Missing key: motor_model. Using default.
+[11-15 06:24:53.587465] [info] [T-4503] [yaml_parser.h:63] Missing key: motor_subtype. Using default.
+[11-15 06:24:53.587466] [info] [T-4503] [yaml_parser.h:63] Missing key: canfd. Using default.
+[11-15 06:24:53.587473] [info] [T-4503] [yaml_parser.h:63] Missing key: fb_current_per_cnt. Using default.
+[11-15 06:24:53.587476] [info] [T-4503] [yaml_parser.h:63] Missing key: fb_vel_per_cnt. Using default.
+[11-15 06:24:53.587477] [info] [T-4503] [yaml_parser.h:63] Missing key: cmd_vel_per_cnt. Using default.
+[11-15 06:24:53.587481] [info] [T-4503] [yaml_parser.h:63] Missing key: pos_p. Using default.
+[11-15 06:24:53.587483] [info] [T-4503] [yaml_parser.h:63] Missing key: pos_i. Using default.
+[11-15 06:24:53.587484] [info] [T-4503] [yaml_parser.h:63] Missing key: pos_d. Using default.
+[11-15 06:24:53.587486] [info] [T-4503] [yaml_parser.h:63] Missing key: motor_uid. Using default.
+[11-15 06:24:53.587488] [info] [T-4503] [yaml_parser.h:63] Missing key: motor_model. Using default.
+[11-15 06:24:53.587489] [info] [T-4503] [yaml_parser.h:63] Missing key: motor_subtype. Using default.
+[11-15 06:24:53.587491] [info] [T-4503] [yaml_parser.h:63] Missing key: canfd. Using default.
+[11-15 06:24:53.587498] [info] [T-4503] [yaml_parser.h:63] Missing key: fb_current_per_cnt. Using default.
+[11-15 06:24:53.587501] [info] [T-4503] [yaml_parser.h:63] Missing key: fb_vel_per_cnt. Using default.
+[11-15 06:24:53.587502] [info] [T-4503] [yaml_parser.h:63] Missing key: cmd_vel_per_cnt. Using default.
+[11-15 06:24:53.587506] [info] [T-4503] [yaml_parser.h:63] Missing key: pos_p. Using default.
+[11-15 06:24:53.587508] [info] [T-4503] [yaml_parser.h:63] Missing key: pos_i. Using default.
+[11-15 06:24:53.587509] [info] [T-4503] [yaml_parser.h:63] Missing key: pos_d. Using default.
+[11-15 06:24:53.587511] [info] [T-4503] [yaml_parser.h:63] Missing key: motor_uid. Using default.
+[11-15 06:24:53.587513] [info] [T-4503] [yaml_parser.h:63] Missing key: motor_model. Using default.
+[11-15 06:24:53.587514] [info] [T-4503] [yaml_parser.h:63] Missing key: motor_subtype. Using default.
+[11-15 06:24:53.587516] [info] [T-4503] [yaml_parser.h:63] Missing key: canfd. Using default.
+[11-15 06:24:53.587523] [info] [T-4503] [yaml_parser.h:63] Missing key: fb_current_per_cnt. Using default.
+[11-15 06:24:53.587525] [info] [T-4503] [yaml_parser.h:63] Missing key: fb_vel_per_cnt. Using default.
+[11-15 06:24:53.587526] [info] [T-4503] [yaml_parser.h:63] Missing key: cmd_vel_per_cnt. Using default.
+[11-15 06:24:53.587530] [info] [T-4503] [yaml_parser.h:63] Missing key: pos_p. Using default.
+[11-15 06:24:53.587532] [info] [T-4503] [yaml_parser.h:63] Missing key: pos_i. Using default.
+[11-15 06:24:53.587533] [info] [T-4503] [yaml_parser.h:63] Missing key: pos_d. Using default.
+[11-15 06:24:53.587535] [info] [T-4503] [yaml_parser.h:63] Missing key: motor_uid. Using default.
+[11-15 06:24:53.587537] [info] [T-4503] [yaml_parser.h:63] Missing key: motor_model. Using default.
+[11-15 06:24:53.587538] [info] [T-4503] [yaml_parser.h:63] Missing key: motor_subtype. Using default.
+[11-15 06:24:53.587540] [info] [T-4503] [yaml_parser.h:63] Missing key: canfd. Using default.
+[11-15 06:24:53.587547] [info] [T-4503] [yaml_parser.h:63] Missing key: fb_current_per_cnt. Using default.
+[11-15 06:24:53.587549] [info] [T-4503] [yaml_parser.h:63] Missing key: fb_vel_per_cnt. Using default.
+[11-15 06:24:53.587550] [info] [T-4503] [yaml_parser.h:63] Missing key: cmd_vel_per_cnt. Using default.
+[11-15 06:24:53.587554] [info] [T-4503] [yaml_parser.h:63] Missing key: pos_p. Using default.
+[11-15 06:24:53.587556] [info] [T-4503] [yaml_parser.h:63] Missing key: pos_i. Using default.
+[11-15 06:24:53.587557] [info] [T-4503] [yaml_parser.h:63] Missing key: pos_d. Using default.
+[11-15 06:24:53.587559] [info] [T-4503] [yaml_parser.h:63] Missing key: motor_uid. Using default.
+[11-15 06:24:53.587561] [info] [T-4503] [yaml_parser.h:63] Missing key: motor_model. Using default.
+[11-15 06:24:53.587562] [info] [T-4503] [yaml_parser.h:63] Missing key: motor_subtype. Using default.
+[11-15 06:24:53.587564] [info] [T-4503] [yaml_parser.h:63] Missing key: canfd. Using default.
+[11-15 06:24:53.587571] [info] [T-4503] [yaml_parser.h:63] Missing key: fb_current_per_cnt. Using default.
+[11-15 06:24:53.587573] [info] [T-4503] [yaml_parser.h:63] Missing key: fb_vel_per_cnt. Using default.
+[11-15 06:24:53.587574] [info] [T-4503] [yaml_parser.h:63] Missing key: cmd_vel_per_cnt. Using default.
+[11-15 06:24:53.587578] [info] [T-4503] [yaml_parser.h:63] Missing key: pos_p. Using default.
+[11-15 06:24:53.587580] [info] [T-4503] [yaml_parser.h:63] Missing key: pos_i. Using default.
+[11-15 06:24:53.587581] [info] [T-4503] [yaml_parser.h:63] Missing key: pos_d. Using default.
+[11-15 06:24:53.587583] [info] [T-4503] [yaml_parser.h:63] Missing key: motor_uid. Using default.
+[11-15 06:24:53.587585] [info] [T-4503] [yaml_parser.h:63] Missing key: motor_model. Using default.
+[11-15 06:24:53.587586] [info] [T-4503] [yaml_parser.h:63] Missing key: motor_subtype. Using default.
+[11-15 06:24:53.587588] [info] [T-4503] [yaml_parser.h:63] Missing key: canfd. Using default.
+[11-15 06:24:53.587603] [info] [T-4503] [yaml_parser.h:63] Missing key: fb_current_per_cnt. Using default.
+[11-15 06:24:53.587605] [info] [T-4503] [yaml_parser.h:63] Missing key: fb_vel_per_cnt. Using default.
+[11-15 06:24:53.587607] [info] [T-4503] [yaml_parser.h:63] Missing key: cmd_vel_per_cnt. Using default.
+[11-15 06:24:53.587611] [info] [T-4503] [yaml_parser.h:63] Missing key: pos_p. Using default.
+[11-15 06:24:53.587612] [info] [T-4503] [yaml_parser.h:63] Missing key: pos_i. Using default.
+[11-15 06:24:53.587614] [info] [T-4503] [yaml_parser.h:63] Missing key: pos_d. Using default.
+[11-15 06:24:53.587615] [info] [T-4503] [yaml_parser.h:63] Missing key: motor_uid. Using default.
+[11-15 06:24:53.587617] [info] [T-4503] [yaml_parser.h:63] Missing key: motor_model. Using default.
+[11-15 06:24:53.587619] [info] [T-4503] [yaml_parser.h:63] Missing key: motor_subtype. Using default.
+[11-15 06:24:53.587620] [info] [T-4503] [yaml_parser.h:63] Missing key: canfd. Using default.
+[11-15 06:24:53.587627] [info] [T-4503] [yaml_parser.h:63] Missing key: fb_current_per_cnt. Using default.
+[11-15 06:24:53.587630] [info] [T-4503] [yaml_parser.h:63] Missing key: fb_vel_per_cnt. Using default.
+[11-15 06:24:53.587631] [info] [T-4503] [yaml_parser.h:63] Missing key: cmd_vel_per_cnt. Using default.
+[11-15 06:24:53.587636] [info] [T-4503] [yaml_parser.h:63] Missing key: pos_p. Using default.
+[11-15 06:24:53.587637] [info] [T-4503] [yaml_parser.h:63] Missing key: pos_i. Using default.
+[11-15 06:24:53.587639] [info] [T-4503] [yaml_parser.h:63] Missing key: pos_d. Using default.
+[11-15 06:24:53.587643] [info] [T-4503] [yaml_parser.h:63] Missing key: motor_subtype. Using default.
+[11-15 06:24:53.587645] [info] [T-4503] [yaml_parser.h:63] Missing key: canfd. Using default.
+[11-15 06:24:53.587652] [info] [T-4503] [yaml_parser.h:63] Missing key: fb_current_per_cnt. Using default.
+[11-15 06:24:53.587655] [info] [T-4503] [yaml_parser.h:63] Missing key: fb_vel_per_cnt. Using default.
+[11-15 06:24:53.587656] [info] [T-4503] [yaml_parser.h:63] Missing key: cmd_vel_per_cnt. Using default.
+[11-15 06:24:53.587661] [info] [T-4503] [yaml_parser.h:63] Missing key: pos_p. Using default.
+[11-15 06:24:53.587662] [info] [T-4503] [yaml_parser.h:63] Missing key: pos_i. Using default.
+[11-15 06:24:53.587663] [info] [T-4503] [yaml_parser.h:63] Missing key: pos_d. Using default.
+[11-15 06:24:53.587667] [info] [T-4503] [yaml_parser.h:63] Missing key: motor_subtype. Using default.
+[11-15 06:24:53.587669] [info] [T-4503] [yaml_parser.h:63] Missing key: canfd. Using default.
+[11-15 06:24:53.587676] [info] [T-4503] [yaml_parser.h:63] Missing key: fb_current_per_cnt. Using default.
+[11-15 06:24:53.587679] [info] [T-4503] [yaml_parser.h:63] Missing key: fb_vel_per_cnt. Using default.
+[11-15 06:24:53.587680] [info] [T-4503] [yaml_parser.h:63] Missing key: cmd_vel_per_cnt. Using default.
+[11-15 06:24:53.587685] [info] [T-4503] [yaml_parser.h:63] Missing key: pos_p. Using default.
+[11-15 06:24:53.587686] [info] [T-4503] [yaml_parser.h:63] Missing key: pos_i. Using default.
+[11-15 06:24:53.587687] [info] [T-4503] [yaml_parser.h:63] Missing key: pos_d. Using default.
+[11-15 06:24:53.587691] [info] [T-4503] [yaml_parser.h:63] Missing key: motor_subtype. Using default.
+[11-15 06:24:53.587693] [info] [T-4503] [yaml_parser.h:63] Missing key: canfd. Using default.
+[11-15 06:24:53.587700] [info] [T-4503] [yaml_parser.h:63] Missing key: fb_current_per_cnt. Using default.
+[11-15 06:24:53.587702] [info] [T-4503] [yaml_parser.h:63] Missing key: fb_vel_per_cnt. Using default.
+[11-15 06:24:53.587704] [info] [T-4503] [yaml_parser.h:63] Missing key: cmd_vel_per_cnt. Using default.
+[11-15 06:24:53.587708] [info] [T-4503] [yaml_parser.h:63] Missing key: pos_p. Using default.
+[11-15 06:24:53.587710] [info] [T-4503] [yaml_parser.h:63] Missing key: pos_i. Using default.
+[11-15 06:24:53.587711] [info] [T-4503] [yaml_parser.h:63] Missing key: pos_d. Using default.
+[11-15 06:24:53.587715] [info] [T-4503] [yaml_parser.h:63] Missing key: motor_subtype. Using default.
+[11-15 06:24:53.587717] [info] [T-4503] [yaml_parser.h:63] Missing key: canfd. Using default.
+[11-15 06:24:53.587724] [info] [T-4503] [yaml_parser.h:63] Missing key: fb_current_per_cnt. Using default.
+[11-15 06:24:53.587727] [info] [T-4503] [yaml_parser.h:63] Missing key: fb_vel_per_cnt. Using default.
+[11-15 06:24:53.587728] [info] [T-4503] [yaml_parser.h:63] Missing key: cmd_vel_per_cnt. Using default.
+[11-15 06:24:53.587732] [info] [T-4503] [yaml_parser.h:63] Missing key: pos_p. Using default.
+[11-15 06:24:53.587734] [info] [T-4503] [yaml_parser.h:63] Missing key: pos_i. Using default.
+[11-15 06:24:53.587736] [info] [T-4503] [yaml_parser.h:63] Missing key: pos_d. Using default.
+[11-15 06:24:53.587739] [info] [T-4503] [yaml_parser.h:63] Missing key: motor_subtype. Using default.
+[11-15 06:24:53.587741] [info] [T-4503] [yaml_parser.h:63] Missing key: canfd. Using default.
+[11-15 06:24:53.587748] [info] [T-4503] [yaml_parser.h:63] Missing key: fb_current_per_cnt. Using default.
+[11-15 06:24:53.587750] [info] [T-4503] [yaml_parser.h:63] Missing key: fb_vel_per_cnt. Using default.
+[11-15 06:24:53.587752] [info] [T-4503] [yaml_parser.h:63] Missing key: cmd_vel_per_cnt. Using default.
+[11-15 06:24:53.587756] [info] [T-4503] [yaml_parser.h:63] Missing key: pos_p. Using default.
+[11-15 06:24:53.587757] [info] [T-4503] [yaml_parser.h:63] Missing key: pos_i. Using default.
+[11-15 06:24:53.587759] [info] [T-4503] [yaml_parser.h:63] Missing key: pos_d. Using default.
+[11-15 06:24:53.587763] [info] [T-4503] [yaml_parser.h:63] Missing key: motor_subtype. Using default.
+[11-15 06:24:53.587765] [info] [T-4503] [yaml_parser.h:63] Missing key: canfd. Using default.
+[11-15 06:24:53.587772] [info] [T-4503] [yaml_parser.h:63] Missing key: fb_current_per_cnt. Using default.
+[11-15 06:24:53.587774] [info] [T-4503] [yaml_parser.h:63] Missing key: fb_vel_per_cnt. Using default.
+[11-15 06:24:53.587776] [info] [T-4503] [yaml_parser.h:63] Missing key: cmd_vel_per_cnt. Using default.
+[11-15 06:24:53.587780] [info] [T-4503] [yaml_parser.h:63] Missing key: pos_p. Using default.
+[11-15 06:24:53.587781] [info] [T-4503] [yaml_parser.h:63] Missing key: pos_i. Using default.
+[11-15 06:24:53.587783] [info] [T-4503] [yaml_parser.h:63] Missing key: pos_d. Using default.
+[11-15 06:24:53.587787] [info] [T-4503] [yaml_parser.h:63] Missing key: motor_subtype. Using default.
+[11-15 06:24:53.587788] [info] [T-4503] [yaml_parser.h:63] Missing key: canfd. Using default.
+[11-15 06:24:53.587805] [info] [T-4503] [yaml_parser.h:63] Missing key: fb_current_per_cnt. Using default.
+[11-15 06:24:53.587808] [info] [T-4503] [yaml_parser.h:63] Missing key: fb_vel_per_cnt. Using default.
+[11-15 06:24:53.587809] [info] [T-4503] [yaml_parser.h:63] Missing key: cmd_vel_per_cnt. Using default.
+[11-15 06:24:53.587813] [info] [T-4503] [yaml_parser.h:63] Missing key: pos_p. Using default.
+[11-15 06:24:53.587815] [info] [T-4503] [yaml_parser.h:63] Missing key: pos_i. Using default.
+[11-15 06:24:53.587817] [info] [T-4503] [yaml_parser.h:63] Missing key: pos_d. Using default.
+[11-15 06:24:53.587820] [info] [T-4503] [yaml_parser.h:63] Missing key: motor_subtype. Using default.
+[11-15 06:24:53.587822] [info] [T-4503] [yaml_parser.h:63] Missing key: canfd. Using default.
+[11-15 06:24:53.587829] [info] [T-4503] [yaml_parser.h:63] Missing key: fb_current_per_cnt. Using default.
+[11-15 06:24:53.587832] [info] [T-4503] [yaml_parser.h:63] Missing key: fb_vel_per_cnt. Using default.
+[11-15 06:24:53.587833] [info] [T-4503] [yaml_parser.h:63] Missing key: cmd_vel_per_cnt. Using default.
+[11-15 06:24:53.587837] [info] [T-4503] [yaml_parser.h:63] Missing key: pos_p. Using default.
+[11-15 06:24:53.587839] [info] [T-4503] [yaml_parser.h:63] Missing key: pos_i. Using default.
+[11-15 06:24:53.587840] [info] [T-4503] [yaml_parser.h:63] Missing key: pos_d. Using default.
+[11-15 06:24:53.587844] [info] [T-4503] [yaml_parser.h:63] Missing key: motor_subtype. Using default.
+[11-15 06:24:53.587846] [info] [T-4503] [yaml_parser.h:63] Missing key: canfd. Using default.
+[11-15 06:24:53.587853] [info] [T-4503] [yaml_parser.h:63] Missing key: fb_current_per_cnt. Using default.
+[11-15 06:24:53.587855] [info] [T-4503] [yaml_parser.h:63] Missing key: fb_vel_per_cnt. Using default.
+[11-15 06:24:53.587857] [info] [T-4503] [yaml_parser.h:63] Missing key: cmd_vel_per_cnt. Using default.
+[11-15 06:24:53.587861] [info] [T-4503] [yaml_parser.h:63] Missing key: pos_p. Using default.
+[11-15 06:24:53.587863] [info] [T-4503] [yaml_parser.h:63] Missing key: pos_i. Using default.
+[11-15 06:24:53.587864] [info] [T-4503] [yaml_parser.h:63] Missing key: pos_d. Using default.
+[11-15 06:24:53.587868] [info] [T-4503] [yaml_parser.h:63] Missing key: motor_subtype. Using default.
+[11-15 06:24:53.587870] [info] [T-4503] [yaml_parser.h:63] Missing key: canfd. Using default.
+[11-15 06:24:53.587877] [info] [T-4503] [yaml_parser.h:63] Missing key: fb_current_per_cnt. Using default.
+[11-15 06:24:53.587880] [info] [T-4503] [yaml_parser.h:63] Missing key: fb_vel_per_cnt. Using default.
+[11-15 06:24:53.587881] [info] [T-4503] [yaml_parser.h:63] Missing key: cmd_vel_per_cnt. Using default.
+[11-15 06:24:53.587886] [info] [T-4503] [yaml_parser.h:63] Missing key: pos_p. Using default.
+[11-15 06:24:53.587887] [info] [T-4503] [yaml_parser.h:63] Missing key: pos_i. Using default.
+[11-15 06:24:53.587889] [info] [T-4503] [yaml_parser.h:63] Missing key: pos_d. Using default.
+[11-15 06:24:53.587893] [info] [T-4503] [yaml_parser.h:63] Missing key: motor_subtype. Using default.
+[11-15 06:24:53.587894] [info] [T-4503] [yaml_parser.h:63] Missing key: canfd. Using default.
+[11-15 06:24:53.587901] [info] [T-4503] [yaml_parser.h:63] Missing key: fb_current_per_cnt. Using default.
+[11-15 06:24:53.587904] [info] [T-4503] [yaml_parser.h:63] Missing key: fb_vel_per_cnt. Using default.
+[11-15 06:24:53.587905] [info] [T-4503] [yaml_parser.h:63] Missing key: cmd_vel_per_cnt. Using default.
+[11-15 06:24:53.587909] [info] [T-4503] [yaml_parser.h:63] Missing key: pos_p. Using default.
+[11-15 06:24:53.587911] [info] [T-4503] [yaml_parser.h:63] Missing key: pos_i. Using default.
+[11-15 06:24:53.587912] [info] [T-4503] [yaml_parser.h:63] Missing key: pos_d. Using default.
+[11-15 06:24:53.587916] [info] [T-4503] [yaml_parser.h:63] Missing key: motor_subtype. Using default.
+[11-15 06:24:53.587918] [info] [T-4503] [yaml_parser.h:63] Missing key: canfd. Using default.
+[11-15 06:24:53.587920] [info] [T-4503] [robot_config_parser.cpp:327] joint mapping size = 7, max_can_channel_num = 9
+[11-15 06:24:53.587922] [info] [T-4503] [:] String to battery typebaifan
+[11-15 06:24:53.587929] [info] [T-4503] [:] String to joystick typeJ1
+[11-15 06:24:53.587935] [info] [T-4503] [robot_config_parser.cpp:339] Robot run cycle 2000
+[11-15 06:24:53.587937] [info] [T-4503] [robot_config_parser.cpp:364] RobotConfigParser::Parse()
+[11-15 06:24:53.588740] [info] [T-4503] [RsRobotCore.cpp:247] cfg print INI
+
+[11-15 06:24:53.588822] [info] [T-4503] [yaml_parser.h:63] Missing key: enable_rt_timeout_injection. Using default.
+[11-15 06:24:53.588831] [warning] [T-4503] [system_settings_parser.cpp:69] Failed to load low battery protection settings, use default settings
+[11-15 06:24:53.588834] [warning] [T-4503] [system_settings_parser.cpp:74] Failed to load joint filter settings, use default settings
+[11-15 06:24:53.589359] [info] [T-4503] [RsRobotCore.cpp:117] Robot model is Booster K1
+[11-15 06:24:53.589362] [info] [T-4503] [RsRobotCore.cpp:291] Joint filter type set to FirstOrderLowPass
+[11-15 06:24:53.590117] [info] [T-4701] [RsRThread.cpp:76] thread pid  4701 priority is 39
+
+[11-15 06:24:53.635150] [info] [T-4701] [RsRThread.cpp:109] this thread is running processor : 4
+[11-15 06:24:54.431986] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_recv_from_comm time:796.8
+[11-15 06:24:54.432001] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:796.835
+[11-15 06:24:54.432008] [info] [T-4701] [RsRobotCore.cpp:373] robotcore boot damping ready
+[11-15 06:24:56.811035] [info] [T-4700] [RsRobotCore.cpp:169] robotcore register shm: name = rs-gait-app
+
+[11-15 06:24:57.191224] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_recv_from_comm time:381.323
+[11-15 06:24:57.191248] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:381.374
+[11-15 06:24:57.193081] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:24:57.194558] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:3.31004
+[11-15 06:24:57.196381] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:24:57.206843] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_recv_from_comm time:10.4429
+[11-15 06:24:57.206847] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:12.2898
+[11-15 06:24:57.208675] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:24:57.210704] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:24:57.212761] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:24:57.214410] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:3.4805
+[11-15 06:24:57.216234] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:24:57.218230] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:24:57.220609] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:24:57.222630] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:24:57.224655] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:24:57.226675] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:24:57.228710] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:24:57.230263] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:3.36999
+[11-15 06:24:57.232085] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:24:57.234100] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:24:57.236143] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:24:57.237853] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:3.52722
+[11-15 06:24:57.239687] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:24:57.241716] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:24:57.243732] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:24:57.245766] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:24:57.247774] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:24:57.249415] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:3.45551
+[11-15 06:24:57.251239] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:24:57.253241] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:24:57.255272] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:24:57.257299] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:24:57.259324] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:24:57.260816] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:3.30988
+[11-15 06:24:57.262637] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:24:57.264620] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:24:57.266655] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:24:57.268685] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:24:57.270721] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:24:57.272746] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:24:57.274883] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:24:57.276894] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:24:57.278974] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:24:57.280961] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:24:57.288182] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_recv_from_comm time:7.20392
+[11-15 06:24:57.288184] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:9.01509
+[11-15 06:24:57.290005] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:24:57.294069] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_recv_from_comm time:4.05357
+[11-15 06:24:57.294070] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:5.88687
+[11-15 06:24:57.295891] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:24:57.307238] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_recv_from_comm time:11.3348
+[11-15 06:24:57.307241] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:13.171
+[11-15 06:24:57.309066] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:24:57.442042] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_recv_from_comm time:132.955
+[11-15 06:24:57.442046] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:134.805
+[11-15 06:24:57.443873] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:24:57.446125] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:24:57.451505] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_recv_from_comm time:5.36141
+[11-15 06:24:57.451510] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:7.20444
+[11-15 06:24:57.453351] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:24:57.465212] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_recv_from_comm time:11.8311
+[11-15 06:24:57.465218] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:13.7074
+[11-15 06:24:57.469027] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:24:57.471031] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:24:57.473102] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:24:57.475064] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:24:57.477098] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:24:57.479122] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:24:57.481148] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:24:57.483179] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:24:57.485209] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:24:57.487241] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:24:57.489281] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:24:57.491300] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:24:57.493335] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:24:57.495345] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:24:57.497365] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:24:57.499390] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:24:57.501407] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:24:57.503432] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:24:57.505477] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:24:57.506285] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.62323
+[11-15 06:24:57.508106] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:24:57.509347] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:3.06395
+[11-15 06:24:57.513190] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:25:04.740637] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:25:04.741662] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.85302
+[11-15 06:25:22.044130] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.51776
+[11-15 06:25:30.828414] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.53068
+[11-15 06:25:34.050817] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.54979
+[11-15 06:25:40.051670] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.82807
+[11-15 06:25:43.053123] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.84765
+[11-15 06:25:52.242049] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.77266
+[11-15 06:26:15.140290] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.78932
+[11-15 06:26:33.136924] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.56005
+[11-15 06:27:22.069651] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.52043
+[11-15 06:27:54.864802] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.59465
+[11-15 06:27:58.766019] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.55782
+[11-15 06:28:02.540662] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.5484
+[11-15 06:28:22.098071] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.56574
+[11-15 06:29:00.869914] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.50105
+[11-15 06:29:18.169271] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.5072
+[11-15 06:29:46.101330] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.54162
+[11-15 06:29:53.546836] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.58881
+[11-15 06:30:31.108372] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.50235
+[11-15 06:30:34.109838] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.56459
+[11-15 06:31:33.898482] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.5351
+[11-15 06:32:04.129758] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.59755
+[11-15 06:33:13.145545] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.5575
+[11-15 06:33:24.213301] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.52703
+[11-15 06:33:25.153064] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.50422
+[11-15 06:33:37.161341] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.83208
+[11-15 06:34:34.151660] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.8449
+[11-15 06:34:48.937626] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.53193
+[11-15 06:34:58.152977] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.7838
+[11-15 06:34:58.189279] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.51824
+[11-15 06:35:36.246995] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.56209
+[11-15 06:36:25.204688] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.67875
+[11-15 06:36:39.956490] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.52672
+[11-15 06:36:41.782250] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.50521
+[11-15 06:36:49.212512] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.65614
+[11-15 06:36:54.959508] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.57744
+[11-15 06:36:57.960209] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.50843
+[11-15 06:36:58.214335] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.54307
+[11-15 06:37:04.215264] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.62708
+[11-15 06:37:19.168186] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.55432
+[11-15 06:37:28.169405] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.71619
+[11-15 06:37:34.230492] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.56088
+[11-15 06:37:44.582398] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.75249
+[11-15 06:38:10.240235] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.57349
+[11-15 06:38:13.239450] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.66036
+[11-15 06:38:22.243209] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.54797
+[11-15 06:38:31.242581] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.535
+[11-15 06:38:53.499162] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:39:02.388103] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:39:25.176640] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.57448
+[11-15 06:39:25.253840] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.70958
+[11-15 06:39:27.839637] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:40:12.890052] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:40:15.302636] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.50906
+[11-15 06:40:17.582039] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:40:21.302708] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.51963
+[11-15 06:40:22.758054] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:40:34.840984] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:40:45.995085] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.59557
+[11-15 06:40:50.920936] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:40:55.292394] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.70526
+[11-15 06:40:58.293070] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.51568
+[11-15 06:41:13.088725] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:41:16.866130] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:41:18.313773] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.6387
+[11-15 06:41:23.628304] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:41:24.308740] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.53807
+[11-15 06:41:26.107216] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:41:28.000843] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.59479
+[11-15 06:41:29.843175] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:41:31.296853] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.61943
+[11-15 06:41:34.776982] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:41:37.296959] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.54208
+[11-15 06:41:43.298633] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.65104
+[11-15 06:41:44.118324] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:41:44.709685] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:41:52.628886] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:41:54.214380] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:41:54.236850] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:42:01.306043] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.53942
+[11-15 06:42:03.316840] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.57442
+[11-15 06:42:04.309982] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.65666
+[11-15 06:42:07.065034] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:42:09.928791] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:42:16.610940] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:42:22.011331] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.51031
+[11-15 06:42:28.012574] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.61989
+[11-15 06:42:29.017106] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:42:34.701003] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:42:37.666424] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:42:39.433515] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:42:41.586288] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:42:58.318747] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.60713
+[11-15 06:42:58.515632] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:43:00.326858] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.59359
+[11-15 06:43:01.019219] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.55297
+[11-15 06:43:01.705039] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:43:02.194626] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:43:02.785518] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:43:03.295026] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:43:04.515271] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:43:06.120973] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:43:08.578574] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:43:08.601139] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:43:23.419669] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:43:23.503162] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:43:24.337553] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:43:30.552932] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:43:31.026855] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.50849
+[11-15 06:43:31.329748] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.58437
+[11-15 06:43:32.099127] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:43:40.260757] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:43:42.089487] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:43:43.332315] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.50838
+[11-15 06:43:45.333528] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.59427
+[11-15 06:43:48.333614] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.60984
+[11-15 06:43:53.113138] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:43:53.277583] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:43:54.761258] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:43:57.299501] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:44:00.752922] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:44:03.335074] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.54417
+[11-15 06:44:03.337776] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.70843
+[11-15 06:44:04.334606] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.62547
+[11-15 06:44:05.992994] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:44:06.334696] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.53687
+[11-15 06:44:06.337199] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.51443
+[11-15 06:44:12.025719] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:44:12.337048] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.55005
+[11-15 06:44:12.860279] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:44:18.220916] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:44:19.197217] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:44:19.829368] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:44:22.045458] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:44:22.318480] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.69864
+[11-15 06:44:25.479190] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:44:28.709102] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:44:30.340422] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.54849
+[11-15 06:44:32.121218] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:44:32.529393] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:44:33.465527] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:44:34.097138] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:44:37.999266] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:44:39.543672] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:44:43.344924] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.71161
+[11-15 06:44:49.639306] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:44:50.047528] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:44:50.110705] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:44:50.336768] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:44:50.379596] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:44:52.347582] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.53709
+[11-15 06:44:52.432768] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:44:52.577238] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:44:54.569831] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:44:55.586998] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:44:58.228094] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:45:00.403170] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:45:01.704834] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:45:04.323492] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.58609
+[11-15 06:45:06.031421] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:45:07.719354] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:45:08.208778] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:45:10.354938] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.63495
+[11-15 06:45:12.229969] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:45:12.496815] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:45:13.310699] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:45:14.205378] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:45:14.553144] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:45:15.671465] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:45:16.324326] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.64406
+[11-15 06:45:22.331144] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:45:22.455282] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:45:24.568971] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:45:24.591531] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:45:26.136870] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:45:30.372073] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.55069
+[11-15 06:45:30.584933] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:45:32.068756] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:45:34.385004] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:45:37.168487] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:45:38.957100] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:45:39.376247] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.52856
+[11-15 06:45:41.699944] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:45:45.966362] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:45:45.988915] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:45:46.048818] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.79053
+[11-15 06:45:48.373999] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.58002
+[11-15 06:45:48.712897] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:45:49.365492] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:45:49.590944] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:45:49.674371] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:45:50.873428] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:45:51.351049] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.5183
+[11-15 06:45:53.069130] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:45:55.893458] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:45:56.626842] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:45:59.857858] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:46:00.733059] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:46:02.196572] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:46:04.677071] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:46:04.841727] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:46:05.553784] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:46:08.865538] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:46:09.273769] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:46:09.336985] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:46:11.713533] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:46:11.858034] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:46:12.063229] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:46:13.548151] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:46:15.153730] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:46:15.361993] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.67491
+[11-15 06:46:15.378733] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.57273
+[11-15 06:46:15.584020] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:46:16.743663] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:46:16.786373] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:46:18.981127] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:46:19.044240] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:46:19.919632] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:46:20.368755] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:46:20.513162] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:46:21.362102] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.57408
+[11-15 06:46:22.384044] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:46:22.913750] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:46:23.625290] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.78762
+[11-15 06:46:23.628768] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:3.49011
+[11-15 06:46:25.335614] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_recv_from_gait time:2.66793
+[11-15 06:46:25.335633] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_workpd time:2.70757
+[11-15 06:46:25.335648] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_exec_ms time:2.72189
+[11-15 06:46:25.337272] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:4.34239
+[11-15 06:46:25.420931] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:4.22979
+[11-15 06:46:28.181040] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:46:28.955050] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:46:30.094337] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:46:31.661627] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:46:31.765505] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:46:33.553944] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:46:33.657704] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:46:34.553406] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:46:35.834461] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:46:36.360947] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.6036
+[11-15 06:46:37.869218] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:46:38.825669] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:46:39.740869] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:46:40.717387] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:46:41.673766] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:46:41.797931] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:46:42.712867] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:46:43.101466] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:46:43.611361] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:46:44.993947] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:46:45.057072] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:46:45.160853] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:46:46.421373] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:46:46.565820] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:46:47.481708] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:46:47.585354] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:46:48.541905] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:46:49.965807] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:46:51.206034] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:46:51.269147] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:46:51.597001] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:46:51.619512] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:46:51.642028] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:46:52.457178] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:46:52.662109] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:46:52.725291] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:46:52.788408] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:46:52.851555] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:46:53.097772] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:46:53.201668] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:46:53.265022] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:46:57.388323] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.66938
+[11-15 06:46:57.393041] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.5386
+[11-15 06:46:58.791358] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:47:00.801776] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:47:02.061936] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:47:03.390831] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.7487
+[11-15 06:47:07.889905] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:47:10.105132] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:47:10.127627] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:47:12.200077] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:47:12.406145] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:47:13.064296] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.53839
+[11-15 06:47:18.620011] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:47:23.290467] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:47:23.962005] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:47:26.764747] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:47:26.807554] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:47:33.390025] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.62526
+[11-15 06:47:37.605320] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:47:38.398481] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:47:42.439154] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:47:42.502445] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:47:43.701995] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:47:44.211903] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:47:44.883674] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:47:46.957263] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:47:47.689756] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:47:51.506798] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:47:53.233593] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:48:02.997587] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:48:04.664388] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:48:06.249183] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:48:06.617599] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:48:08.729758] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:48:10.781547] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:48:17.784984] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:48:17.848115] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:48:27.637442] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:48:28.613783] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:48:28.676896] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:48:32.797889] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:48:34.070263] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.5124
+[11-15 06:48:35.681103] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:48:37.693072] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:48:40.029033] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:48:40.071850] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:48:44.985509] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:48:47.869947] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:48:47.953382] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:48:51.589256] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:48:52.200836] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:49:04.179031] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:49:05.053747] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:49:10.400406] [error] [T-4701] [RsRobotCore.cpp:68] [Duration timeout] name:t_call_ms time:2.68239
+[11-15 06:49:12.849633] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:49:16.445369] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+[11-15 06:49:16.995863] [info] [T-4701] [RsRobotCore.cpp:971] app sem timeout RobotCore
+
+             

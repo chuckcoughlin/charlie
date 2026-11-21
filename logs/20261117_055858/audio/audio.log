@@ -1,0 +1,90 @@
+[11-17 05:59:00.641363] [info] [T-4523] [main_container.cpp:45] BoosterAudioContainer bootstrap
+[11-17 05:59:00.641399] [info] [T-4523] [audio_service_runtime.cpp:101] startup begin
+[11-17 05:59:00.675041] [info] [T-4523] [audio_service_runtime.cpp:110] route profile=pulse_output=enabled, pulse_generic_input=enabled, boosteraec_special_input=enabled, boosteraec_algorithm_lang=0, reason=perception loaded: Audio=BoosterAEC, AudioFirmwareVersion=1.0.0; AudioFirmwareVersion=1.0.0, threshold=1.0.0, algorithm_lang=0
+[11-17 05:59:00.675159] [info] [T-4523] [audio_service_runtime.cpp:116] backend init success: backend=PULSEAUDIO
+[11-17 05:59:00.737247] [info] [T-4523] [audio_service_runtime.cpp:125] BoosterAEC ALSA capture config ready: alias=boosteraec_capture, hw=hw:1,0, ipc_key=1107307541, ipc_cleanup(shm_removed=0, sem_removed=0, skipped_in_use=0), path=/home/booster/.asoundrc
+[11-17 05:59:00.737304] [info] [T-4523] [booster_aec_backend.cpp:183] [boosteraec][alsa] config capture_device=boosteraec_capture strict_device_mode=true busy_retry_budget_ms=15000 busy_retry_interval_ms=500 algorithm_lang=0
+[11-17 05:59:00.738300] [info] [T-4523] [booster_aec_backend.cpp:916] [boosteraec][capture] trying configured ALSA device=boosteraec_capture
+[11-17 05:59:00.740390] [error] [T-4523] [alsa_capture_manager.cpp:58] [boosteraec][capture] device=boosteraec_capture stage=snd_pcm_open ret=-16 (Device or resource busy)
+[11-17 05:59:00.740464] [error] [T-4523] [booster_aec_backend.cpp:920] [boosteraec][capture] configured ALSA device failed, device=boosteraec_capture ret=5001
+[11-17 05:59:00.740736] [warning] [T-4523] [booster_aec_backend.cpp:952] [boosteraec][capture] device busy, retrying device=boosteraec_capture attempt=1 interval_ms=500
+[11-17 05:59:01.241302] [info] [T-4523] [booster_aec_backend.cpp:916] [boosteraec][capture] trying configured ALSA device=boosteraec_capture
+[11-17 05:59:01.241660] [error] [T-4523] [alsa_capture_manager.cpp:58] [boosteraec][capture] device=boosteraec_capture stage=snd_pcm_open ret=-16 (Device or resource busy)
+[11-17 05:59:01.241662] [error] [T-4523] [booster_aec_backend.cpp:920] [boosteraec][capture] configured ALSA device failed, device=boosteraec_capture ret=5001
+[11-17 05:59:01.241664] [warning] [T-4523] [booster_aec_backend.cpp:952] [boosteraec][capture] device busy, retrying device=boosteraec_capture attempt=2 interval_ms=500
+[11-17 05:59:01.741772] [info] [T-4523] [booster_aec_backend.cpp:916] [boosteraec][capture] trying configured ALSA device=boosteraec_capture
+[11-17 05:59:01.746227] [info] [T-4523] [alsa_capture_manager.cpp:201] [boosteraec][capture] opened device=boosteraec_capture read_mode=mmap_readi sample_rate=16000 channels=6 requested_period=1024 actual_period=1024 actual_buffer=4096
+[11-17 05:59:01.746246] [info] [T-4523] [booster_aec_backend.cpp:930] [boosteraec][capture] selected configured ALSA device=boosteraec_capture
+[11-17 05:59:01.746248] [info] [T-4523] [booster_aec_backend.cpp:960] [boosteraec][capture] device busy retry succeeded, device=boosteraec_capture attempts=3
+[11-17 05:59:01.746267] [info] [T-4523] [alsa_capture_manager.cpp:43] [boosteraec][capture] device=boosteraec_capture snd_pcm_start success
+[11-17 05:59:03.794329] [info] [T-4523] [booster_aec_backend.cpp:869] [boosteraec][health] startup check passed frames=32 read_errors=0 rms=[10,8,10,10,2,2] peak=[86,67,75,75,109,8] duplicate_required_pairs=none
+[11-17 05:59:03.794364] [info] [T-4523] [:] ChannelSubscriber::InitChannel: setting reliability: 0, queue_capacity: 1
+[11-17 05:59:03.797157] [info] [T-4523] [audio_service_runtime.cpp:128] backend init success: backend=BOOSTER_AEC
+[11-17 05:59:03.797162] [info] [T-4523] [audio_service_runtime.cpp:164] capture stream slot count=8
+[11-17 05:59:03.797171] [info] [T-4523] [bluetooth_diagnostics.cpp:538] [bluetooth][diagnostics] root_dir=/var/log/booster/20261117_055858/bluetooth_diagnostics source=audio_log_root
+[11-17 05:59:03.800808] [info] [T-4523] [audio_service_runtime.cpp:92] Bluetooth subsystem initialized
+[11-17 05:59:03.803833] [info] [T-5315] [booster_aec_backend.cpp:1573] [boosteraec][ondemand] idle
+[11-17 05:59:03.806157] [info] [T-5317] [sdbus_bluez_client.cpp:804] [bluetooth][dispatch] worker started
+[11-17 05:59:03.807781] [info] [T-5318] [bluetooth_manager.cpp:451] [bluetooth][reconciler] thread started interval_ms=10000 stale_ms=600000
+[11-17 05:59:03.937942] [info] [T-4523] [audio_device_manager.cpp:377] [audio_device_manager] output device snapshot changed devices=1
+[11-17 05:59:03.937960] [info] [T-4523] [audio_device_manager.cpp:380] [audio_device_manager]   device name=USB Audio Device Analog Stereo sink=pulse.out.67b2480 native_id=alsa_output.usb-C-Media_Electronics_Inc._USB_Audio_Device-00.analog-stereo available=1 is_default=1 transport=1 backend=0 profile=analog-stereo form_factor=0 auto_route=1 playback_cap=0 provider=pulseaudio
+[11-17 05:59:03.937969] [info] [T-4523] [audio_output_router.cpp:390] [audio_output_router] devices changed event seq=1 device_count=1 previous_sink=<none> target_sink=alsa_output.usb-C-Media_Electronics_Inc._USB_Audio_Device-00.analog-stereo sink_changed=1
+[11-17 05:59:03.937971] [info] [T-4523] [audio_output_router.cpp:397] [audio_output_router] route candidate id=pulse.out.67b2480 name=USB Audio Device Analog Stereo native_id=alsa_output.usb-C-Media_Electronics_Inc._USB_Audio_Device-00.analog-stereo available=1 default=1 transport=1 backend=0 profile=analog-stereo form_factor=0 auto_route=1 playback_cap=0 matches_current=0 selected=1 available_output=1 service_candidate=1 a2dp_candidate=0 a2dp_block_reason=not_bluetooth hfp_candidate=0 hfp_headset_candidate=0 hfp_block_reason=not_bluetooth usb_candidate=1 system_default_candidate=1
+[11-17 05:59:04.041503] [info] [T-4523] [audio_output_router.cpp:410] [audio_output_router] active output sink updated sink=alsa_output.usb-C-Media_Electronics_Inc._USB_Audio_Device-00.analog-stereo
+[11-17 05:59:04.221838] [info] [T-5319] [audio_device_manager.cpp:419] [audio_device_manager] input device snapshot changed devices=1
+[11-17 05:59:04.221882] [info] [T-5319] [audio_device_manager.cpp:422] [audio_device_manager]   device name=NationalChip Uac Speaker source=boosteraec.in.5c7c0961 native_id=hw:1,0 available=1 is_default=0 transport=0 backend=1 profile= form_factor=0 auto_route=1 provider=boosteraec
+[11-17 05:59:04.221915] [info] [T-5319] [audio_input_router.cpp:345] [audio_input_router] devices changed event seq=1 device_count=1 previous_source=<none> previous_source_name=<none> target_source=boosteraec.in.5c7c0961 target_source_name=hw:1,0 target_backend=1
+[11-17 05:59:04.221943] [info] [T-5319] [audio_input_router.cpp:408] [audio_input_router] migration completed
+[11-17 05:59:04.363169] [info] [T-4523] [audio_capture_frame_publisher_manager.cpp:260] [audio][capture] create slot publisher state slot_id=1 channel=/booster/audio/capture/slot_1
+[11-17 05:59:04.363303] [info] [T-4523] [audio_capture_frame_publisher_manager.cpp:260] [audio][capture] create slot publisher state slot_id=2 channel=/booster/audio/capture/slot_2
+[11-17 05:59:04.363390] [info] [T-4523] [audio_capture_frame_publisher_manager.cpp:260] [audio][capture] create slot publisher state slot_id=3 channel=/booster/audio/capture/slot_3
+[11-17 05:59:04.363459] [info] [T-4523] [audio_capture_frame_publisher_manager.cpp:260] [audio][capture] create slot publisher state slot_id=4 channel=/booster/audio/capture/slot_4
+[11-17 05:59:04.363531] [info] [T-4523] [audio_capture_frame_publisher_manager.cpp:260] [audio][capture] create slot publisher state slot_id=5 channel=/booster/audio/capture/slot_5
+[11-17 05:59:04.363683] [info] [T-4523] [audio_capture_frame_publisher_manager.cpp:260] [audio][capture] create slot publisher state slot_id=6 channel=/booster/audio/capture/slot_6
+[11-17 05:59:04.363744] [info] [T-4523] [audio_capture_frame_publisher_manager.cpp:260] [audio][capture] create slot publisher state slot_id=7 channel=/booster/audio/capture/slot_7
+[11-17 05:59:04.363806] [info] [T-4523] [audio_capture_frame_publisher_manager.cpp:260] [audio][capture] create slot publisher state slot_id=8 channel=/booster/audio/capture/slot_8
+[11-17 05:59:04.364140] [info] [T-4523] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-17 05:59:04.364902] [info] [T-4523] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-17 05:59:04.365675] [info] [T-4523] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-17 05:59:04.366393] [info] [T-4523] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-17 05:59:04.367106] [info] [T-4523] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-17 05:59:04.371837] [info] [T-4523] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-17 05:59:04.387445] [info] [T-4523] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-17 05:59:04.390677] [info] [T-4523] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-17 05:59:04.396720] [info] [T-4523] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-17 05:59:04.399048] [info] [T-4523] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-17 05:59:04.401103] [info] [T-4523] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-17 05:59:04.404611] [info] [T-4523] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-17 05:59:04.407720] [info] [T-4523] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-17 05:59:04.411112] [info] [T-4523] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-17 05:59:04.414363] [info] [T-4523] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-17 05:59:04.417642] [info] [T-4523] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-17 05:59:04.421084] [info] [T-4523] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-17 05:59:04.425070] [info] [T-4523] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-17 05:59:04.428425] [info] [T-4523] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-17 05:59:04.431775] [info] [T-4523] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-17 05:59:04.435088] [info] [T-4523] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-17 05:59:04.438381] [info] [T-4523] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-17 05:59:04.443146] [info] [T-4523] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-17 05:59:04.448696] [info] [T-4523] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-17 05:59:04.462560] [info] [T-4523] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-17 05:59:04.468625] [info] [T-4523] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-17 05:59:04.472609] [info] [T-4523] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-17 05:59:04.476787] [info] [T-4523] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-17 05:59:04.480689] [info] [T-4523] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-17 05:59:04.484943] [info] [T-4523] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-17 05:59:04.489165] [info] [T-4523] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-17 05:59:04.493632] [info] [T-4523] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-17 05:59:04.498258] [info] [T-4523] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-17 05:59:04.502470] [info] [T-4523] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-17 05:59:04.506768] [info] [T-4523] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-17 05:59:04.510194] [info] [T-4523] [audio_service_runtime.cpp:189] service started
+[11-17 05:59:07.123123] [info] [T-5475] [pulse_audio_backend_playback.cpp:831] [pulse][playback][latency] reset_source player_id=1 source_type=1 cost_ms=0
+[11-17 05:59:07.132952] [info] [T-5839] [pulse_audio_backend_playback.cpp:1430] [pulse][playback][latency] device_opened player_id=1 target_sink=alsa_output.usb-C-Media_Electronics_Inc._USB_Audio_Device-00.analog-stereo sink_input_index=0 source_type=1 worker_open_ms=9 elapsed_since_start_ms=9
+[11-17 05:59:07.132980] [info] [T-5839] [pulse_audio_backend_playback.cpp:1634] [pulse][playback][latency] first_chunk_ready player_id=1 source_type=1 chunk_bytes=4096 worker_elapsed_ms=9 elapsed_since_start_ms=9
+[11-17 05:59:07.133034] [info] [T-5475] [pulse_audio_backend_playback.cpp:852] [pulse][playback][latency] startup_ready player_id=1 source_type=1 elapsed_since_start_ms=9
+[11-17 05:59:07.140484] [info] [T-5839] [pulse_audio_backend_playback.cpp:1684] [pulse][playback][latency] first_write_ok player_id=1 source_type=1 chunk_bytes=4096 worker_elapsed_ms=17 elapsed_since_start_ms=17
+[11-17 05:59:08.866797] [info] [T-5476] [playback_handlers.cpp:477] [playback][destroy] request session_id=1 body={"client_id":"audio_client_1794866347070_2","request_id":"audio_req_1794866348866_4","session_id":1}
+[11-17 05:59:08.866813] [info] [T-5476] [playback_handlers.cpp:484] [playback][destroy] resolved session_id=1 player_id=1
+[11-17 05:59:08.866930] [info] [T-5476] [playback_handlers.cpp:488] [playback][destroy] backend ret=0 player_id=1
+[11-17 05:59:08.866933] [info] [T-5476] [playback_handlers.cpp:503] [playback][destroy] success session_id=1 player_id=1

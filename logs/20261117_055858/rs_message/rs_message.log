@@ -1,0 +1,5 @@
+[11-17 05:58:59.890263] [info] [T-4514] [main_container.cpp:59] Rs message container bootstrap
+[11-17 05:59:00.164468] [info] [T-4514] [launch_service.cpp:21] LaunchServer init
+[11-17 05:59:00.165687] [info] [T-4514] [:] ChannelSubscriber::InitChannel: setting reliability: 1, queue_capacity: 1024
+[11-17 05:59:00.166369] [info] [T-4514] [manager_container.cpp:111] Auto power-on flag ignored: rs_message no longer sends legacy state commands
+[11-17 05:59:00.168028] [info] [T-4651] [manager_container.cpp:217] waiting for data from UI APP

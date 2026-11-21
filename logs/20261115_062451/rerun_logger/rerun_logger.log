@@ -1,0 +1,25 @@
+[11-15 06:24:53.254384] [info] [T-4513] [meta_info_reader.cpp:399] robot info file path = /opt/booster/robot_info.txt
+[11-15 06:24:53.257636] [info] [T-4513] [yaml_parser.h:63] Missing key: Feature. Using default.
+[11-15 06:24:53.257674] [info] [T-4513] [yaml_parser.h:63] Missing key: Hand Type. Using default.
+[11-15 06:24:53.257682] [info] [T-4513] [yaml_parser.h:63] Missing key: Region. Using default.
+[11-15 06:24:53.257688] [info] [T-4513] [yaml_parser.h:63] Missing key: UWB WebSocket Address. Using default.
+[11-15 06:24:53.257692] [info] [T-4513] [yaml_parser.h:63] Missing key: UWB Robot Tag. Using default.
+[11-15 06:24:53.257696] [info] [T-4513] [yaml_parser.h:63] Missing key: UWB Robot Tag ID . Using default.
+[11-15 06:24:53.257705] [info] [T-4513] [yaml_parser.h:63] Missing key: UWB Robot Matrix Row. Using default.
+[11-15 06:24:53.257711] [info] [T-4513] [yaml_parser.h:63] Missing key: UWB Robot Matrix Col. Using default.
+[11-15 06:24:53.257866] [info] [T-4513] [meta_info_reader.cpp:477] Robot info = 
+name: Booster K1
+model: Booster K1
+delivery_time: 2026-07-01
+nick_name: Charlie
+edition: K1 Geek
+region: Global
+model_version: 1.2.1
+feature: 
+sn: 01012026070010
+hand_type: 
+optional_extras = 
+- camera: realsense
+[11-15 06:24:53.257946] [info] [T-4513] [meta_info_reader.cpp:502] version file path = /opt/booster/version.txt
+[11-15 06:24:53.257972] [info] [T-4513] [meta_info_reader.cpp:503] firmware version = 1.8.0.9-release-02011-2026-09-14-global
+[11-15 06:24:53.346336] [info] [T-4513] [main_container.cpp:223] Rerun logger container bootstrap

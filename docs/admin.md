@@ -88,6 +88,7 @@ effect.
    ```
       apt-get update && apt-get install -y vim
    ```
+   The physical robot also has a minimal Ubuntu distribution, but we are not allowed to update.
 
    To copy files from within the `docker` container into the MacOSX filesystem, use *docker cp*. For example
    to copy the Python SDK in its entirety to the development machine, make a *boosteros* directoy, then:
@@ -112,7 +113,7 @@ effect.
   directions found on the site.
 
 ## Accessing the Robot <a id="commandline"></a>
-  Neither of the MacOSX machines used for development have ethernet ports. Consequently the first contact must be made through the Android app using a Bluetooth connection. Using the app a wifi network connection can be configured for subsequent communication with the development system. The robot IP address is visible from the tablet application.
+  Neither of my MacOSX development machines have ethernet ports. Consequently first contact with the robot must be made through the Android app using a Bluetooth connection. Using the app a wifi network connection can be configured for subsequent communication with the development system. The robot IP address is visible from the tablet application.
   The default password is: 123456
 
   ```
@@ -127,10 +128,12 @@ effect.
 ## Logs <a id="logs"></a>
 Operational logs are available. `ssh` onto the robot and execute:
 ```
+   mkdir -p /home/booster/Downloads/logs
    booster-cli log -st YYYYMMDD-hhMMSS -et YYYYMMDD-hhMMSS \
-                       -o /home/booster/Documents/logs.zip
+                       -o /home/booster/Downloads/logs.zip
 ```
-Alternatively use the script `view_logs.sh` to list log entries generated within the last hour.
+Note that the robot is on Bejing time (15 hours ahead).
+Alternatively use the script `view_logs.sh` to list recent log entries.
 
 ## Updates <a id="updates"></a>
 Software updates for the development system and internal robot are not necessarily released at the same time.

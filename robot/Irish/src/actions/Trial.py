@@ -97,16 +97,17 @@ class Trial(IrishAction):
             cmd = JointCommand( name=upper_names[7], position= 1.32, kp=kp_upper[7],kd=kd_upper[7])
             commands.append(cmd)
             velocity = 15.
-            pitch = math.pi*0.5
-            cmd = JointCommand( name=upper_names[8], position=pitch, velocity = velocity, kp=kp_upper[8],kd=kd_upper[8])  # -0.07
+            pitch = 0.0
+            cmd = JointCommand( name=upper_names[9], position=pitch, velocity = velocity, kp=kp_upper[8],kd=kd_upper[8])  # -0.07
             commands.append(cmd)
-            yaw = math.pi*0.25
-            cmd = JointCommand( name=upper_names[9], position=yaw,  velocity = velocity, kp=kp_upper[9],kd=kd_upper[9])     # 0.15
-            commands.append(cmd)
+            yaw = -1.0
+            cmd = JointCommand( name=upper_names[8], position=yaw,  velocity = velocity, kp=kp_upper[9],kd=kd_upper[9])     # 0.15
+            commands.append(cmd) 
+
         
             self.robot.set_mode("walk")
             self.robot.set_joints(commands)
             self.logger.info(f"Set right elbow to {pitch:.2f} {yaw:.2f}")
-            time.sleep(2.0)
+            time.sleep(4.0)
         finally:
             self.robot.set_mode("prepare")
