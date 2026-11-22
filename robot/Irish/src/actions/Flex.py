@@ -22,7 +22,7 @@ class Flex(IrishPlaybackAction):
         self.component = DefaultStateIconComponent(
             COMPONENT_NAME,
             LocaleString({"en": "Flex", "zh": "Flex bicep"}),
-            "res/stand.png",
+            "res/flexbiceps.png",
             False,
             self.on_component_click
         )

@@ -1,6 +1,7 @@
 # Copyright 2026. Charles Coughlin. All Rights Reserved.
 #     MIT License.
 """Base class for all actions of the Irish agent"""
+import threading
 import traceback
 from abc import ABC, abstractmethod
 from pathlib import Path
@@ -20,13 +21,15 @@ class IrishAction(ABC):
         self.agent = agent
         self.logger = agent.logger
         self.robot = robot
+        self.worker: threading.Thread | None = None
+        self.stop_requested = threading.Event()
 
     @abstractmethod
     def execute(self):
         # Must be implemented in every subclass
         pass
     
-    # Run the click action in the foreground
+    # Run the click action in a background thread.
     def on_component_click(self, component: Component) -> LocaleString | None:
         """Handle click event by starting or stopping the associated action."""
         error_string = traceback.format_exc()
@@ -40,23 +43,37 @@ class IrishAction(ABC):
             + f"action: {self.name}, running state = {state_icon.state}"
         )
 
-        if not state_icon.state:
+        if state_icon.state:
+            # Already running — stop it
+            if self.worker is not None and self.worker.is_alive():
+                self.stop_requested.set()
+                self.worker.join(timeout=2.0)
+                self.worker = None
+                self.stop_requested.clear()
+        else:
             # Not running — start it on a background thread
             state_icon.state = True
             self.agent.component_manager.update_component(state_icon)
             
-            
-            try:
-                self.execute()
-            except Exception as e:
-                self.logger.warn(f"Exception executing {self.name}: "
+            # Run in a worker thread   
+            def _run():
+                try:
+                    self.stop_requested.clear()
+                    self.execute()
+                except Exception as e:
+                    self.logger.warn(f"Exception executing {self.name}: "
                         + f"{e.__class__.__name__}: {e}")
-                error_string = traceback.format_exc()
-                self.logger.error(error_string)
-            finally:
-                state_icon.state = False
-                self.agent.component_manager.update_component(state_icon)
+                    error_string = traceback.format_exc()
+                    self.logger.error(error_string)
+                finally:
+                    state_icon.state = False
+                    self.agent.component_manager.update_component(state_icon)
+                    self.worker = None
+                    self.stop_requested.clear()
 
+            self._worker = threading.Thread(target=_run, daemon=True)
+            self.logger.warn("STARTING WORKER")
+            self._worker.start()
             return None
 
         # Reset UI state when action finishes
@@ -93,3 +110,6 @@ class IrishAction(ABC):
     def wait(self, duration):
         """Sleep for the given duration, but return early if the action is stopped."""
         self.logger.info(f"WAIT: {duration} secs")
+        # Poll the stop event in small increments so we can abort quickly
+        if self.stop_requested.wait(timeout=duration):
+            self.logger.info(f"Wait interrupted by stop request")

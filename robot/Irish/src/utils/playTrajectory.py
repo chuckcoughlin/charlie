@@ -37,8 +37,6 @@ def playTrajectory(robot:BoosterRobot,trajectory:TrajectoryData,logger):
     Raises:
         ValueError: If the JSON string is malformed or has inconsistent frame lengths.
     """
-    joint_names = [joint.name for joint in robot.list_joints()]
-    upper_names = joint_names[:10]
 
     current_state = robot.get_joint_states()
     state_map = {js.name: js.position for js in current_state.joints}
@@ -50,6 +48,7 @@ def playTrajectory(robot:BoosterRobot,trajectory:TrajectoryData,logger):
     kd_upper = [2.0, 2.0, 1.5, 2.0, 0.5, 0.5, 1.5, 2.0, 0.5, 0.5]
 
     logger.info(f"Playing trajectory ....")
+    robot.set_mode("walk")   # Walk mode is required"
     try:
         # point is a JointTrajectoryPoint
         # ts is time-from-start in milliseconds
@@ -65,7 +64,7 @@ def playTrajectory(robot:BoosterRobot,trajectory:TrajectoryData,logger):
                 if joint is not None and joint.position is not None:
                     pos = joint.position
                     commandList[name] = JointCommand(
-                        name=name, position=to_radian(pos))
+                        name=name, position=to_radian(pos), kd=kd_upper[i],kp=kp_upper[i])
 
             commands = list(commandList.values())
             count = len(commands)

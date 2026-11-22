@@ -9,7 +9,7 @@ docker exec -u root -it ${DOCKER_ID} mkdir -p -m 777 ${STORAGE_MANAGER}/data
 for fil in *; do
 	if [ -f $fil ]; then
 		echo "Installing $fil"
-        docker cp $fil ${DOCKER_ID}:${STORAGE_MANAGER}/data/$fil
+		docker cp $fil ${DOCKER_ID}:${STORAGE_MANAGER}/data/$fil
 	fi
 done
 
