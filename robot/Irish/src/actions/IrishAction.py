@@ -16,11 +16,11 @@ from gtts import gTTS
 
 class IrishAction(ABC):
     """Abstract base class for actions with the Irish agent"""
-    def __init__(self, name, agent,robot):
+    def __init__(self, name, agent):
         self.name = name
         self.agent = agent
         self.logger = agent.logger
-        self.robot = robot
+        self.robot = agent.robot
         self.worker: threading.Thread | None = None
         self.stop_requested = threading.Event()
 

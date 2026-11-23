@@ -16,9 +16,9 @@ TRAJECTORY_FILE = "flex.json"
 class Flex(IrishPlaybackAction):
     """Within the Irish agent, flex the left bicep"""
 
-    def __init__(self, agent,robot):
-        super().__init__(NAME, agent,robot)
-        self.display_joint = "Elbow_Yaw"
+    def __init__(self,agent):
+        super().__init__(NAME, agent)
+        self.display_joint = "Left_Elbow_Yaw"
         self.component = DefaultStateIconComponent(
             COMPONENT_NAME,
             LocaleString({"en": "Flex", "zh": "Flex bicep"}),

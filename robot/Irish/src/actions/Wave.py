@@ -15,8 +15,8 @@ TRAJECTORY_FILE = "wave.json"
 class Wave(IrishPlaybackAction):
     """Within the Irish agent, wave right hand"""
 
-    def __init__(self,agent,robot):
-        super().__init__(NAME,agent,robot)
+    def __init__(self,agent):
+        super().__init__(NAME,agent)
         self.component = DefaultStateIconComponent(
             COMPONENT_NAME,
             LocaleString({"en": "Wave", "zh": "Excited wave"}),
@@ -28,6 +28,7 @@ class Wave(IrishPlaybackAction):
     # Called on component click
     def execute(self):
         self.logger.info(f"Executing action {self.name}")
+        self.agent.checkUpperBodyControl()
         super().load_trajectory(TRAJECTORY_FILE)
         super().playback_trajectory()
         self.logger.info(f"{self.name} action completed")

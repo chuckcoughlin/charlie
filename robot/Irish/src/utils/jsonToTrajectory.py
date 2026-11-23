@@ -14,7 +14,6 @@ Output: List of TrajectoryData objects suitable for robot.execute_trajectory()
 """
 
 import json
-import math
 from typing import List
 from boosteros.robots.booster import BoosterRobot
 from boosteros.types import TrajectoryData, TrajectoryMeta, JointTrajectoryPoint, JointState

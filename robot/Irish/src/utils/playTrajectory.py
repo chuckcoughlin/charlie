@@ -9,8 +9,6 @@ Easy Teach JSON format:
     Array of frames, each with:
     - "a": array of joint position values (integers, in millidegrees)
     - "ts": timestamp in milliseconds
-
-Output: List of TrajectoryData objects suitable for robot.execute_trajectory()
 """
 import math
 import time
@@ -29,7 +27,8 @@ def to_radian( degree: float|None) :
 # JSON is the result of an EasyTeach session
 def playTrajectory(robot:BoosterRobot,trajectory:TrajectoryData,logger):
     """
-    Iterate through trajectopry frames, moving robot extremeties accordingly
+    Iterate through trajectory frames, moving robot extremeties accordingly.
+    Robot must be in walk mode, upper body control enabled.
 
     Args:
         trajectory: TrajectoryData
@@ -38,9 +37,6 @@ def playTrajectory(robot:BoosterRobot,trajectory:TrajectoryData,logger):
         ValueError: If the JSON string is malformed or has inconsistent frame lengths.
     """
 
-    current_state = robot.get_joint_states()
-    state_map = {js.name: js.position for js in current_state.joints}
-    upper_body_enabled = False 
     # TODO: Replace these example gains with firmware-provided recommended
     # Booster K1/T1 gain tables once the lower-level control team publishes
     # validated per-joint kp/kd values.
@@ -48,13 +44,9 @@ def playTrajectory(robot:BoosterRobot,trajectory:TrajectoryData,logger):
     kd_upper = [2.0, 2.0, 1.5, 2.0, 0.5, 0.5, 1.5, 2.0, 0.5, 0.5]
 
     logger.info(f"Playing trajectory ....")
-    robot.set_mode("walk")   # Walk mode is required"
     try:
         # point is a JointTrajectoryPoint
         # ts is time-from-start in milliseconds
-        upper_body_enabled = True
-        robot.upper_body_control(upper_body_enabled)
-        time.sleep(5)
         priorTime = nanoTime.Duration(0)
         for point in trajectory.points:
             # startTime = point.time_from_Start
@@ -79,13 +71,6 @@ def playTrajectory(robot:BoosterRobot,trajectory:TrajectoryData,logger):
         logger.info("\nAction playback interrupted by keystroke")
     except Exception as e:
         logger.error(f"Exception during action playback: {e}")
-    finally:
-        if upper_body_enabled:
-            logger.info("Disabling upper body ...")
-            try:
-                robot.upper_body_control(False)  # No longer controlling
-            except Exception as e:
-                logger.error(f"Exception setting upper body control off: {e}")
 
-        logger.info("Action complete")
+    logger.info("Trajectory complete")
 

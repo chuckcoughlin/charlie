@@ -1,14 +1,14 @@
 # Copyright 2026. Charles Coughlin. All Rights Reserved.
 #     MIT License.
-"""Irish Agent - includes 6 custom actions."""
+"""Irish Agent - includes a collection of custom actions for purposes of dancing a jig."""
 
+import time
 from booster_agent_framework import (
     AgentBase,
     AgentFeatures,
     ComponentStatePageProxy
 )
 from boosteros.robots.booster import BoosterRobot
-
 from .actions.Bow import Bow
 from .actions.ChainActions import ChainActions
 from .actions.Countin import Countin
@@ -25,29 +25,45 @@ class IrishAgent(AgentBase):
 
     def __init__(self):
         super().__init__(AgentFeatures(enable_auto_getup=True))
-        robot = BoosterRobot()
-        self.bow_action   = Bow(self,robot)
-        self.chain_action = ChainActions(self,robot)
-        self.count_action = Countin(self,robot)
-        self.flex_action = Flex(self,robot)
-        self.jig_action   = DanceJig(self,robot)
-        self.stand_action = Stand(self,robot)
-        self.trial_action   = Trial(self,robot)
-        self.wave_action  = Wave(self,robot)
+        self.robot = BoosterRobot()
+        self.bow_action   = Bow(self)
+        self.chain_action = ChainActions(self)
+        self.count_action = Countin(self)
+        self.flex_action = Flex(self)
+        self.jig_action   = DanceJig(self)
+        self.stand_action = Stand(self)
+        self.trial_action   = Trial(self)
+        self.wave_action  = Wave(self)
         self.page_id = IRISH_PAGE_ID
-        self.setup_components(robot)
+        self.setup_components()
+        self.upper_body_enabled = False
+
+    def checkFullBodyControl(self):
+        if self.robot.get_mode() != "walk":
+            self.robot.set_mode("walk")
+        
+    def checkUpperBodyControl(self):
+        if self.robot.get_mode() != "walk":
+            self.robot.set_mode("walk")
+
+        if not self.upper_body_enabled:
+            self.upper_body_enabled = True
+            self.robot.upper_body_control(self.upper_body_enabled)
+            time.sleep(5)
+            self.logger.info(f"Upper body control is enabled ....")
 
     def on_agent_activated(self):
         self.logger.info("IrishAgent: activated")
+        self.checkUpperBodyControl()
 
     def on_agent_close(self):
         self.logger.info("IrishAgent is closing")
 
     # Configure conponents to show on the Android app
-    def setup_components(self,robot):
+    def setup_components(self):
         self.page_proxy = ComponentStatePageProxy(self)
         self.page_proxy.register_page(
-            self.page_id, lambda *_: robot.get_mode() == "walk"
+            self.page_id, lambda *_: self.robot.get_mode() == "walk"
         )
 
         # ---------------------------------------------------------------------

@@ -3,7 +3,6 @@
 
 """Reconstruct upper body motions recorded by Easy Teach"""
 from .IrishAction import IrishAction
-from ..utils.initializeJoints import initializeJoints
 from ..utils.jsonToTrajectory import jsonToTrajectory
 from ..utils.playTrajectory import playTrajectory
 from ..utils.playTrajectory import to_radian
@@ -14,8 +13,8 @@ from boosteros.types import TrajectoryData
 
 class IrishPlaybackAction(IrishAction):
     """Abstract class for actions with the Irish agent that play back recorded movements"""
-    def __init__(self, name, agent, robot):
-        super().__init__(name,agent,robot)
+    def __init__(self, name, agent):
+        super().__init__(name,agent)
         self.trajectory : TrajectoryData|None = None
         self.display_joint = "None"    # For debugging
 
@@ -40,8 +39,6 @@ class IrishPlaybackAction(IrishAction):
                 for joint in point.joints:
                     if self.display_joint in joint.name:
                         self.logger.info(f"  {joint.name} at {joint.position:.2f}, {to_radian(joint.position):.2f} ")
-                    # else:
-                    #    self.logger.info(f"  {joint.name} at {joint.position:.2f}")
 
             self.logger.info(f"Loaded {self.name} trajectory: {type(self.trajectory)}, {len(self.trajectory.points)} frames")
 
