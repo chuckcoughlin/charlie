@@ -71,9 +71,9 @@ class IrishAction(ABC):
                     self.worker = None
                     self.stop_requested.clear()
 
-            self._worker = threading.Thread(target=_run, daemon=True)
+            self.worker = threading.Thread(target=_run, daemon=True)
             self.logger.warn("STARTING WORKER")
-            self._worker.start()
+            self.worker.start()
             return None
 
         # Reset UI state when action finishes
@@ -88,16 +88,20 @@ class IrishAction(ABC):
         root = smgr.node_config_path
         self.logger.info(f"Root directory = {root}")
         self.logger.info( f"Utter {text}")
+        # Storage paths are relative to the agent storage root; the audio
+        # player, however, needs a path that exists in this process' filesystem.
         path = Path("cache/audio").joinpath(file_string)
+        fullPath = Path(root).joinpath(path)
         if not smgr.file_exists(path):
             self.logger.info( f"Utter : generationg ...")
             speech = gTTS(text=text,lang="en",slow=False)
             self.logger.info( f"Utter : saving ...")
-            fullPath = Path(root).joinpath(path)
-            speech.save(fullPath)
+            fullPath.parent.mkdir(parents=True,exist_ok=True)
+            speech.save(str(fullPath))
         if smgr.file_exists(path): 
             try: 
-                self.robot.play_sound(path).wait()
+                self.logger.info( f"Utter : playing {fullPath}")
+                self.robot.play_sound(str(fullPath)).wait()
             except Exception as e:
                 self.logger.warn(
                           f"Exception playing: {text} "
