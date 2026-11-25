@@ -3,6 +3,7 @@
 
 """Reconstruct upper body motions recorded by Easy Teach"""
 from .IrishAction import IrishAction
+from ..utils.initializeJoints import initializeJoints
 from ..utils.jsonToTrajectory import jsonToTrajectory
 from ..utils.playTrajectory import playTrajectory
 from ..utils.playTrajectory import to_radian
@@ -18,11 +19,12 @@ class IrishPlaybackAction(IrishAction):
         self.trajectory : TrajectoryData|None = None
         self.display_joint = "None"    # For debugging
 
-    @abstractmethod
+    #abstractmethod
     def execute(self):
         # Must be implemented in every subclass
-        pass
-
+        # Call super() to initialize
+        self.agent.checkUpperBodyControl()
+        
     def load_trajectory(self,file_string):
         """Load an Easy Teach trajectory from the supplied path."""
         path = Path("data/"+file_string)
@@ -30,7 +32,7 @@ class IrishPlaybackAction(IrishAction):
             self.logger.info(f"Root directory = {self.agent.storage_manager.node_config_path}") 
             content = self.agent.storage_manager.read_text_file(path)
             self.logger.info(f"Loading {self.name} trajectory from {path}")
-            self.logger.info(f"Content= {''.join(content.split())}")
+            #self.logger.info(f"Content= {''.join(content.split())}")
 
             self.trajectory = jsonToTrajectory(self.robot,content,self.logger)
             self.logger.info(f"Display joint is {self.display_joint}")
@@ -55,7 +57,6 @@ class IrishPlaybackAction(IrishAction):
             return
 
         try:
-            # initializeJoints(self.robot,self.logger)
             playTrajectory(self.robot,self.trajectory,self.logger)
             self.logger.info(f"{self.name} trajectory completed")
         except Exception as e:

@@ -28,7 +28,7 @@ class Wave(IrishPlaybackAction):
     # Called on component click
     def execute(self):
         self.logger.info(f"Executing action {self.name}")
-        self.agent.checkUpperBodyControl()
+        super().execute()
         super().load_trajectory(TRAJECTORY_FILE)
         super().playback_trajectory()
         self.logger.info(f"{self.name} action completed")

@@ -17,6 +17,7 @@ from .actions.Flex import Flex
 from .actions.Stand import Stand
 from .actions.Trial import Trial
 from .actions.Wave import Wave
+from .utils.initializeJoints import initializeJoints
 
 IRISH_PAGE_ID: str = "IrishAgentMode"
 
@@ -50,11 +51,11 @@ class IrishAgent(AgentBase):
             self.upper_body_enabled = True
             self.robot.upper_body_control(self.upper_body_enabled)
             time.sleep(5)
+            initializeJoints(self.robot)
             self.logger.info(f"Upper body control is enabled ....")
 
     def on_agent_activated(self):
         self.logger.info("IrishAgent: activated")
-        self.checkUpperBodyControl()
 
     def on_agent_close(self):
         self.logger.info("IrishAgent is closing")

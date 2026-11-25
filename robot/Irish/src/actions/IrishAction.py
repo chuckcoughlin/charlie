@@ -93,9 +93,9 @@ class IrishAction(ABC):
         path = Path("cache/audio").joinpath(file_string)
         fullPath = Path(root).joinpath(path)
         if not smgr.file_exists(path):
-            self.logger.info( f"Utter : generationg ...")
+            #self.logger.info( f"Utter : generationg ...")
             speech = gTTS(text=text,lang="en",slow=False)
-            self.logger.info( f"Utter : saving ...")
+            #self.logger.info( f"Utter : saving ...")
             fullPath.parent.mkdir(parents=True,exist_ok=True)
             speech.save(str(fullPath))
         if smgr.file_exists(path): 

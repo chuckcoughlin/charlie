@@ -4,7 +4,7 @@
 """Trial - experiment with various interfaces"""
 import math
 import time
-from .IrishAction import IrishAction
+from .IrishPlaybackAction import IrishPlaybackAction
 from booster_agent_framework import (
     DefaultStateIconComponent,
     LocaleString
@@ -13,10 +13,9 @@ from boosteros.types import JointCommand,JointInfo,JointState
 
 NAME    = "trial"
 COMPONENT_NAME = "trial_action"
-kp_upper = [40.0, 40.0, 20.0, 30.0, 10.0, 10.0, 20.0, 30.0, 10.0, 10.0]
-kd_upper = [2.0, 2.0, 1.5, 2.0, 0.5, 0.5, 1.5, 2.0, 0.5, 0.5]
 
-class Trial(IrishAction):
+
+class Trial(IrishPlaybackAction):
     """Within the Irish agent, experiment with code"""
 
     def __init__(self, agent):
@@ -33,7 +32,7 @@ class Trial(IrishAction):
     # Called on component click
     def execute(self):
         self.logger.info(f"Executing action {self.name}")
-        self.agent.checkUpperBodyControl()
+        self.super().execute()
         self.dump_joint_info()
 
         self.write_elbow_position()

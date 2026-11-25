@@ -15,6 +15,7 @@ import time
 from boosteros.robots.booster import BoosterRobot
 from boosteros.types import JointCommand,TrajectoryData
 from boosteros.types import time as nanoTime
+from .jointParameters import kd_upper, kp_upper
 
 # Conversion factor: Easy Teach stores joint positions in degrees x 10
 # Booster SDK expects positions in radians
@@ -36,12 +37,6 @@ def playTrajectory(robot:BoosterRobot,trajectory:TrajectoryData,logger):
     Raises:
         ValueError: If the JSON string is malformed or has inconsistent frame lengths.
     """
-
-    # TODO: Replace these example gains with firmware-provided recommended
-    # Booster K1/T1 gain tables once the lower-level control team publishes
-    # validated per-joint kp/kd values.
-    kp_upper = [40.0, 40.0, 20.0, 30.0, 10.0, 10.0, 20.0, 30.0, 10.0, 10.0]
-    kd_upper = [2.0, 2.0, 1.5, 2.0, 0.5, 0.5, 1.5, 2.0, 0.5, 0.5]
 
     logger.info(f"Playing trajectory ....")
     try:
