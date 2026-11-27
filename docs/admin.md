@@ -88,7 +88,7 @@ effect.
    ```
       apt-get update && apt-get install -y vim
    ```
-   The physical robot also has a minimal Ubuntu distribution, but we are not allowed to update.
+   Once 'vi' is added to `docker` it will be transmitted to the physical robot once a build is installed.
 
    To copy files from within the `docker` container into the MacOSX filesystem, use *docker cp*. For example
    to copy the Python SDK in its entirety to the development machine, make a *boosteros* directoy, then:
@@ -111,6 +111,8 @@ effect.
   Define a custom persona [here](https://hichat.booster.tech/hichathub/agents).
   The currrent robot's persona, `Charlie`, is bound to our physical robot using
   directions found on the site.
+
+  Speech and hearing options are also available in the simulation environment.
 
 ## Accessing the Robot <a id="commandline"></a>
   Neither of my MacOSX development machines have ethernet ports. Consequently first contact with the robot must be made through the Android app using a Bluetooth connection. Using the app a wifi network connection can be configured for subsequent communication with the development system. The robot IP address is visible from the tablet application.
@@ -175,7 +177,7 @@ Perhaps the easiest is through `Firmware Upgrade` link on the `Settings` page in
   code to the robot.
 
   Start the robot, setting it in `DAMP` mode. Within `Booster Studio` create a target device that is a
-  stand-in for the physical yyyrobot. These can be created from the "choose robot"
+  stand-in for the physical robot. These can be created from the "choose robot"
   option on the right side of the main menu. Connect it and login using user `booster/123456`.
 
   Then, next to the "Build" button on the main menu bar use the button for "Activate,build, deploy, and run".

@@ -119,10 +119,25 @@ The `joint_upper_control_example.py` sample provided hints for the remaining cod
 The agent `Storage Manager` only allows file operations relative to a root directory. For us this is
 ```
    /opt/booster/booster_agent_data/data/agent_storage/chuckcoughlin.charlie
-```.
+```
 For `BoosterStudio`, populate the *.json* files that determine the trajectories of these actions. Before running the script
 make sure that `DOCKER_ID` is defined. Use `docker ps` and choose the ID that is associated with the virtual robot.
 
 ```
   bin/setup_docker.sh
 ```
+
+#### Smoothing
+
+Playing the raw `Easy Teach` trajectory recording results in jerky movements. According to the AI Assistant the reasons
+are:
+ * Recorded noise (e.g. hand shaking)
+ * Facets (velocities change only at sample points)
+ * Impossible intervals (recorded speeds exceed maxima)
+
+The agent created an interpolating function that helps
+smoothing considerably.
+
+## Chain <a id="chain"></a>
+
+The `chain` command simply executes `stand`, `  countin`, `jig`, `bow` and `wave` actions in sequence.

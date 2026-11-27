@@ -57,7 +57,10 @@ class IrishPlaybackAction(IrishAction):
             return
 
         try:
-            playTrajectory(self.robot,self.trajectory,self.logger)
+            # Pass the stop event so a UI "stop" click aborts mid-motion
+            # instead of waiting for the whole trajectory to finish.
+            playTrajectory(self.robot,self.trajectory,self.logger,
+                           stop_event=self.stop_requested)
             self.logger.info(f"{self.name} trajectory completed")
         except Exception as e:
             self.logger.error(f"Failed to play {self.name} trajectory: {e}. ")
