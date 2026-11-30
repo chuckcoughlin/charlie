@@ -13,6 +13,8 @@ from booster_agent_framework import (
 )
 from gtts import gTTS
 
+SPEECH_VOLUME = 0.1
+
 
 class IrishAction(ABC):
     """Abstract base class for actions with the Irish agent"""
@@ -94,14 +96,18 @@ class IrishAction(ABC):
         fullPath = Path(root).joinpath(path)
         if not smgr.file_exists(path):
             #self.logger.info( f"Utter : generationg ...")
-            speech = gTTS(text=text,lang="en",slow=False)
-            #self.logger.info( f"Utter : saving ...")
+            tts = gTTS(text=text,lang="en",slow=False)
+            #self.logger.info( f"Utter : saving to mp3 ...")
             fullPath.parent.mkdir(parents=True,exist_ok=True)
-            speech.save(str(fullPath))
+            tts.save(str(fullPath))
         if smgr.file_exists(path): 
             try: 
                 self.logger.info( f"Utter : playing {fullPath}")
                 self.robot.play_sound(str(fullPath)).wait()
+                self.robot.play_sound(str(fullPath),volume=SPEECH_VOLUME).wait()
+                speech = Speech(robot)
+                for voice in speech.list_voices():
+                    self.logger.info( f"Available Voice {voice['id']}, {voice['name']} {voice['gender']}")
             except Exception as e:
                 self.logger.warn(
                           f"Exception playing: {text} "
