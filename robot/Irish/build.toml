@@ -3,7 +3,9 @@
 obfuscation = false
 
 [python.dependencies]
-common = ["gTTS"]
+# gTTS is no longer used; speech is synthesized on the robot with
+# Speech.synthesize(voice=...), which also lets us pick the voice.
+common = []
 
 [platform]
 supports = ["sim_x86_64", "sim_aarch64", "real_jetson"]

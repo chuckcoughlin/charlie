@@ -99,12 +99,6 @@ effect.
    Each time the system is restarted, type "start docker" into the `BoosterStudio` AI assistant window.
 
 ## Speech Configuration <a id="speech"></a>
-  We use the Google Text-to-Speech module for enunciation of text strings. Install on the robot, within the
-  `Docker` and on the development machine by
-  ```
-     pip3 install gTTS
-  ```
-  Within `BoosterStudio` add `gTTS` to the Python dependencies in the *build.toml* file.
 
   The default speech agent, iChat, interacts with ChatGPT. There are some customizations available for
   Charlie's speech characteristics. These are described in the [Voice Interaction Manual](https://docs.booster.tech/docs/product-manual/k1/voice-interaction/intro).

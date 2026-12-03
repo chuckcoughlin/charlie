@@ -20,13 +20,18 @@ from .actions.Wave import Wave
 from .utils.initializeJoints import initializeJoints
 
 IRISH_PAGE_ID: str = "IrishAgentMode"
+# BoosterRobot() discovers the loco service at construction time and gives up
+# after ~5s. Right after an agent (re)start that service can still be coming
+# up, which aborts construction with LocoClientInitError, so retry.
+ROBOT_INIT_ATTEMPTS = 5
+ROBOT_INIT_RETRY_DELAY = 2.0
 
 class IrishAgent(AgentBase):
     """Irish Agent - includes Countin, DanceJig, Bow and Chain actions."""
 
     def __init__(self):
         super().__init__(AgentFeatures(enable_auto_getup=True))
-        self.robot = BoosterRobot()
+        self.robot = self.create_robot()
         self.bow_action   = Bow(self)
         self.chain_action = ChainActions(self)
         self.count_action = Countin(self)
@@ -38,6 +43,23 @@ class IrishAgent(AgentBase):
         self.page_id = IRISH_PAGE_ID
         self.setup_components()
         self.upper_body_enabled = False
+
+    def create_robot(self):
+        """Create the robot client, retrying while loco_server finishes starting."""
+        last_error = None
+        for attempt in range(1, ROBOT_INIT_ATTEMPTS + 1):
+            try:
+                return BoosterRobot()
+            except Exception as e:
+                last_error = e
+                self.logger.warn(
+                    f"BoosterRobot init failed "
+                    + f"({attempt}/{ROBOT_INIT_ATTEMPTS}): "
+                    + f"{e.__class__.__name__}: {e}"
+                )
+                if attempt < ROBOT_INIT_ATTEMPTS:
+                    time.sleep(ROBOT_INIT_RETRY_DELAY)
+        raise last_error
 
     def checkFullBodyControl(self):
         if self.robot.get_mode() != "walk":

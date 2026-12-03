@@ -1,19 +1,31 @@
 # Copyright 2026. Charles Coughlin. All Rights Reserved.
 #     MIT License.
 """Base class for all actions of the Irish agent"""
+import hashlib
 import threading
 import traceback
 from abc import ABC, abstractmethod
 from pathlib import Path
 from typing import cast
+from boosteros.brain import Speech
 from booster_agent_framework import (
     Component,
     DefaultStateIconComponent,
-    LocaleString
+    LocaleString,
+    get_sys_api_level
 )
-from gtts import gTTS
 
-SPEECH_VOLUME = 0.1
+SPEECH_VOLUME = 1.0
+# play_sound() has no voice parameter - it only plays audio. The voice is
+# selected when the text is synthesized, via Speech.synthesize(voice=...).
+# Valid ids are the ones returned by Speech.list_voices() with "synthesize"
+# in voice["capabilities"]; call log_available_voices() to list them.
+SPEECH_VOICE = "warm_ahu"
+#SPEECH_VOICE = "ruya_yichen"
+SPEECH_SPEED = 1.0
+AUDIO_CACHE = Path("cache/audio")
+# Speech.synthesize() rejects text longer than this (SDK limit).
+SPEECH_MAX_CHARS = 300
 
 
 class IrishAction(ABC):
@@ -25,6 +37,14 @@ class IrishAction(ABC):
         self.robot = agent.robot
         self.worker: threading.Thread | None = None
         self.stop_requested = threading.Event()
+        # Speech() initializes a service client; build it once and reuse it.
+        self.speech: Speech | None = None
+
+    def _get_speech(self) -> Speech:
+        """Lazily create and cache the TTS client."""
+        if self.speech is None:
+            self.speech = Speech(self.robot)
+        return self.speech
 
     @abstractmethod
     def execute(self):
@@ -84,37 +104,84 @@ class IrishAction(ABC):
         return None
 
 
-    # Speak the supplied text. Files are written to "cache/audio"
-    def utter(self,text,file_string):
+    # Speak the supplied text. Audio is cached under "cache/audio".
+    def utter(self, text, file_string=None, voice=None, speed=None):
+        """Speak `text` using the selected TTS voice.
+
+        The voice is chosen at synthesis time (Speech.synthesize(voice=...));
+        play_sound() itself only plays audio and has no voice parameter.
+        Audio is cached per (voice, speed) so repeats are instant and changing
+        the voice never replays audio generated with an older voice.
+        """
+        voice = voice or SPEECH_VOICE
+        speed = speed or SPEECH_SPEED
+        if len(text) > SPEECH_MAX_CHARS:
+            self.logger.warn(
+                f"Utter : truncating {len(text)} chars to {SPEECH_MAX_CHARS}"
+            )
+            text = text[:SPEECH_MAX_CHARS]
+        self.logger.info(f"Utter {text} (voice={voice}, speed={speed})")
+
         smgr = self.agent.storage_manager
-        root = smgr.node_config_path
-        self.logger.info(f"Root directory = {root}")
-        self.logger.info( f"Utter {text}")
+        root = Path(smgr.node_config_path)
         # Storage paths are relative to the agent storage root; the audio
         # player, however, needs a path that exists in this process' filesystem.
-        path = Path("cache/audio").joinpath(file_string)
-        fullPath = Path(root).joinpath(path)
-        if not smgr.file_exists(path):
-            #self.logger.info( f"Utter : generationg ...")
-            tts = gTTS(text=text,lang="en",slow=False)
-            #self.logger.info( f"Utter : saving to mp3 ...")
-            fullPath.parent.mkdir(parents=True,exist_ok=True)
-            tts.save(str(fullPath))
-        if smgr.file_exists(path): 
-            try: 
-                self.logger.info( f"Utter : playing {fullPath}")
-                self.robot.play_sound(str(fullPath)).wait()
-                self.robot.play_sound(str(fullPath),volume=SPEECH_VOLUME).wait()
-                speech = Speech(robot)
-                for voice in speech.list_voices():
-                    self.logger.info( f"Available Voice {voice['id']}, {voice['name']} {voice['gender']}")
-            except Exception as e:
-                self.logger.warn(
-                          f"Exception playing: {text} "
+        path = AUDIO_CACHE.joinpath(self._utter_cache_name(text, file_string, voice, speed))
+        fullPath = root.joinpath(path)
+        try:
+            if smgr.file_exists(path):
+                self.logger.info(f"Utter : playing cached {fullPath}")
+                self.robot.play_sound(str(fullPath), volume=SPEECH_VOLUME).wait()
+                return
+
+            if get_sys_api_level() >= 10800:
+                audio = self._get_speech().synthesize(
+                    text, voice=voice, speed=speed
+                ).result()
+                if self.stop_requested.is_set():
+                    self.logger.info("Utter : stop requested, skipping playback")
+                    return
+                try:
+                    fullPath.parent.mkdir(parents=True, exist_ok=True)
+                    audio.save(str(fullPath))
+                    self.logger.info(f"Utter : cached {fullPath}")
+                except Exception as e:
+                    self.logger.info(
+                        f"Utter : could not cache {fullPath} "
                         + f"{e.__class__.__name__}: {e}"
                     )
-        else:
-           self.logger.info( f"Failed to generate file for: {text}") 
+                self.logger.info("Utter : playing synthesized audio")
+                self.robot.play_sound(audio, volume=SPEECH_VOLUME).wait()
+            else:
+                self.logger.warn(
+                          f"Utter : Speech.synthesize needs api level 10800"
+                        + f", running {get_sys_api_level()} - no voice selection"
+                    )
+        except Exception as e:
+            self.logger.warn(
+                      f"Exception playing: {text} "
+                    + f"{e.__class__.__name__}: {e}"
+                )
+
+    @staticmethod
+    def _utter_cache_name(text, file_string, voice, speed):
+        """Cache file name keyed by voice and speed so voices don't collide."""
+        stem = Path(file_string).stem if file_string else hashlib.sha1(text.encode()).hexdigest()[:12]
+        return f"{voice}_{stem}_{speed:g}.wav"
+
+    def log_available_voices(self):
+        """Log the TTS voice ids usable with Speech.synthesize()."""
+        try:
+            for voice in self._get_speech().list_voices():
+                self.logger.info(
+                          f"Voice {voice['id']} {voice.get('name')} "
+                        + f"{voice.get('gender')} {voice.get('capabilities')}"
+                    )
+        except Exception as e:
+            self.logger.warn(
+                      f"Exception listing voices "
+                    + f"{e.__class__.__name__}: {e}"
+                )
            
 
     def wait(self, duration):

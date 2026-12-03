@@ -8,16 +8,17 @@ from booster_agent_framework import (
     LocaleString
 )
 
-# Storage manager requires that files be relative paths
+# The third argument names the cached clip; the actual spoken audio is
+# synthesized with the selected TTS voice (see IrishAction.utter).
 NAME    = "countin"
 BEAT    = 0.75  # seconds
 COMPONENT_NAME = "count_action"
 ONE = "one"
-ONE_FILE = "one.mp3"
+ONE_FILE = "one"
 TWO = "two"
-TWO_FILE = "two.mp3"
+TWO_FILE = "two"
 THREE = "three"
-THREE_FILE = "three.mp3"
+THREE_FILE = "three"
 
 
 class Countin(IrishAction):
