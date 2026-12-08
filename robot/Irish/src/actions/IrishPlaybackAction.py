@@ -15,15 +15,12 @@ from boosteros.types import TrajectoryData
 class IrishPlaybackAction(IrishAction):
     """Abstract class for actions with the Irish agent that play back recorded movements"""
     def __init__(self, name, agent):
-        super().__init__(name,agent)
-        self.trajectory_file: str:None = None
+        super().__init__(name,agent,agent.robot)
+        self.trajectory_file : str|None = None
         self.trajectory : TrajectoryData|None = None
         self.display_joint = "None"    # For debugging
 
-    #abstractmethod
     def execute(self):
-        # Must be implemented in every subclass
-        # Call super() to initialize
         self.agent.checkUpperBodyControl()
         self.prepare()
         self.playback_trajectory()

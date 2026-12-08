@@ -5,6 +5,7 @@
 import math
 import time
 from .IrishPlaybackAction import IrishPlaybackAction
+from ..utils.jointParameters import kp_upper,kd_upper
 from booster_agent_framework import (
     DefaultStateIconComponent,
     LocaleString

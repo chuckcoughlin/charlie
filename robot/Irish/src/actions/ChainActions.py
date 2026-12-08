@@ -14,7 +14,7 @@ class ChainActions(IrishAction):
     """Within the IrishAgent, perform a count. jig, bow sequence"""
 
     def __init__(self,agent):
-        super().__init__(NAME,agent)
+        super().__init__(NAME,agent,agent.robot)
         self.component = DefaultStateIconComponent(
             COMPONENT_NAME,
             LocaleString({"en": "Chain", "zh": "Chain"}),
@@ -32,3 +32,6 @@ class ChainActions(IrishAction):
         self.agent.bow_action.execute()
         self.agent.wave_action.execute()
         self.logger.info( f"Completed action {self.name}")
+
+    def prepare(self):
+        pass

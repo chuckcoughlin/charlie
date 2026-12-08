@@ -31,7 +31,7 @@ class Flex(IrishPlaybackAction):
     # Called on component click
     def execute(self):
         self.logger.info(f"Executing action {self.name}")
-        super.execute()
+        super().execute()
         self.logger.info(f"{self.name} action completed")
 
     def prepare(self):

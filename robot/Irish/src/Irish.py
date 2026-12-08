@@ -33,7 +33,7 @@ class IrishAgent(AgentBase):
     def __init__(self):
         super().__init__(AgentFeatures(enable_auto_getup=True))
         self.robot = self.create_robot()
-        self.execution_lock = threading.lock()
+        self.execution_lock = threading.Lock()
         self.bow_action   = Bow(self)
         self.chain_action = ChainActions(self)
         self.count_action = Countin(self)
@@ -61,22 +61,24 @@ class IrishAgent(AgentBase):
                 )
                 if attempt < ROBOT_INIT_ATTEMPTS:
                     time.sleep(ROBOT_INIT_RETRY_DELAY)
-        raise last_error
+        if last_error is not None: raise last_error
 
     def checkFullBodyControl(self):
-        if self.robot.get_mode() != "walk":
-            self.robot.set_mode("walk")
+        if self.robot is not None:
+            if self.robot.get_mode() != "walk":
+                self.robot.set_mode("walk")
         
     def checkUpperBodyControl(self):
-        if self.robot.get_mode() != "walk":
-            self.robot.set_mode("walk")
+        if self.robot is not None:
+            if self.robot.get_mode() != "walk":
+                self.robot.set_mode("walk")
 
-        if not self.upper_body_enabled:
-            self.upper_body_enabled = True
-            self.robot.upper_body_control(self.upper_body_enabled)
-            time.sleep(5)
-            initializeJoints(self.robot)
-            self.logger.info(f"Upper body control is enabled ....")
+            if not self.upper_body_enabled:
+                self.upper_body_enabled = True
+                self.robot.upper_body_control(self.upper_body_enabled)
+                time.sleep(5)
+                initializeJoints(self.robot)
+                self.logger.info(f"Upper body control is enabled ....")
 
     def on_agent_activated(self):
         self.logger.info("IrishAgent: activated")
@@ -88,7 +90,7 @@ class IrishAgent(AgentBase):
     def setup_components(self):
         self.page_proxy = ComponentStatePageProxy(self)
         self.page_proxy.register_page(
-            self.page_id, lambda *_: self.robot.get_mode() == "walk"
+            self.page_id, lambda *_: self.robot is not None and self.robot.get_mode() == "walk"
         )
 
         # ---------------------------------------------------------------------

@@ -125,7 +125,7 @@ class IrishActionBackground(ABC):
 
         try:
             if get_sys_api_level() >= 10800:
-                audio = self._get_speech().synthesize(
+                audio = self.get_speech().synthesize(
                     text, voice=voice, speed=speed
                 ).result()
                 if self.stop_requested.is_set():
@@ -147,7 +147,7 @@ class IrishActionBackground(ABC):
     def log_available_voices(self):
         """Log the TTS voice ids usable with Speech.synthesize()."""
         try:
-            for voice in self._get_speech().list_voices():
+            for voice in self.get_speech().list_voices():
                 self.logger.info(
                           f"Voice {voice['id']} {voice.get('name')} "
                         + f"{voice.get('gender')} {voice.get('capabilities')}"

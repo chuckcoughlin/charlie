@@ -35,6 +35,14 @@ class IrishAction(ABC):
         self.agent = agent
         self.logger = agent.logger
         self.robot = robot
+        self.stop_requested = threading.Event()
+        self.speech: Speech | None = None
+
+    def get_speech(self) -> Speech:
+        """Lazily create and cache the TTS client."""
+        if self.speech is None:
+            self.speech = Speech(self.robot)
+        return self.speech
 
     # Must be implemented in every subclass
     @abstractmethod
@@ -62,6 +70,7 @@ class IrishAction(ABC):
         if not state_icon.state:
             # Not running — start it on a background thread
             state_icon.state = True
+            locked = False
             self.agent.component_manager.update_component(state_icon)
             
             try:
@@ -69,7 +78,7 @@ class IrishAction(ABC):
                 if locked:
                     self.execute()
                 else:
-                    self.log.info("No lock!")
+                    self.logger.info("No lock!")
 
             except Exception as e:
                 self.logger.warn(f"Exception executing {self.name}: "
@@ -107,7 +116,7 @@ class IrishAction(ABC):
 
         try:
             if get_sys_api_level() >= 10800:
-                audio = self._get_speech().synthesize(
+                audio = self.get_speech().synthesize(
                     text, voice=voice, speed=speed
                 ).result()
                 if self.stop_requested.is_set():
@@ -129,7 +138,7 @@ class IrishAction(ABC):
     def log_available_voices(self):
         """Log the TTS voice ids usable with Speech.synthesize()."""
         try:
-            for voice in self._get_speech().list_voices():
+            for voice in self.get_speech().list_voices():
                 self.logger.info(
                           f"Voice {voice['id']} {voice.get('name')} "
                         + f"{voice.get('gender')} {voice.get('capabilities')}"

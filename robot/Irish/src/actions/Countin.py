@@ -20,7 +20,7 @@ class Countin(IrishAction):
     """Within the IrishAgent, perform a count down before dancing"""
 
     def __init__(self, agent):
-        super().__init__(NAME, agent)
+        super().__init__(NAME, agent,agent.robot)
         self.component = DefaultStateIconComponent(
             COMPONENT_NAME,
             LocaleString({"en": "Count", "zh": "Count down"}),
