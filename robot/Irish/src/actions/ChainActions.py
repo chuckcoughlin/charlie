@@ -32,4 +32,3 @@ class ChainActions(IrishAction):
         self.agent.bow_action.execute()
         self.agent.wave_action.execute()
         self.logger.info( f"Completed action {self.name}")
-

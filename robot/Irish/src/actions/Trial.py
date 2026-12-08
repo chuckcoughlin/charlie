@@ -32,7 +32,7 @@ class Trial(IrishPlaybackAction):
     # Called on component click
     def execute(self):
         self.logger.info(f"Executing action {self.name}")
-        self.super().execute()
+        self.agent.checkUpperBodyControl()
         self.dump_joint_info()
 
         self.write_elbow_position()
@@ -53,6 +53,9 @@ class Trial(IrishPlaybackAction):
         for state in states:
             if "Elbow" in state.name:
                 self.logger.info(f"{state.name} at {state.position:.2f} {state.effort:.2f}, {state.velocity:.2f}")
+
+    def prepare(self):
+        pass
 
     # All upper body joints must be set.
     # Move right elbow

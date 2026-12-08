@@ -8,17 +8,12 @@ from booster_agent_framework import (
     LocaleString
 )
 
-# The third argument names the cached clip; the actual spoken audio is
-# synthesized with the selected TTS voice (see IrishAction.utter).
 NAME    = "countin"
 BEAT    = 0.75  # seconds
 COMPONENT_NAME = "count_action"
 ONE = "one"
-ONE_FILE = "one"
 TWO = "two"
-TWO_FILE = "two"
 THREE = "three"
-THREE_FILE = "three"
 
 
 class Countin(IrishAction):
@@ -38,11 +33,14 @@ class Countin(IrishAction):
     def execute(self):
         self.logger.info(f"Executing action {self.name}")
         self.wait(BEAT)
-        self.utter(ONE, ONE_FILE)
+        self.utter(ONE)
         self.wait(BEAT)
-        self.utter(TWO, TWO_FILE)
+        self.utter(TWO)
         self.wait(BEAT)
-        self.utter(THREE, THREE_FILE)
+        self.utter(THREE)
         self.wait(BEAT)
         self.wait(BEAT)
         self.logger.info(f"Completed {self.name}")
+
+    def prepare(self):
+        pass

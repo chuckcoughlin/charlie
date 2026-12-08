@@ -17,6 +17,7 @@ class Wave(IrishPlaybackAction):
 
     def __init__(self,agent):
         super().__init__(NAME,agent)
+        self.trajectory_file = TRAJECTORY_FILE
         self.component = DefaultStateIconComponent(
             COMPONENT_NAME,
             LocaleString({"en": "Wave", "zh": "Excited wave"}),
@@ -28,7 +29,8 @@ class Wave(IrishPlaybackAction):
     # Called on component click
     def execute(self):
         self.logger.info(f"Executing action {self.name}")
-        super().execute()
-        super().load_trajectory(TRAJECTORY_FILE)
-        super().playback_trajectory()
+        super.execute()
         self.logger.info(f"{self.name} action completed")
+
+    def prepare(self):
+        super().prepare()

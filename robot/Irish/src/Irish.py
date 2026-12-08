@@ -2,6 +2,7 @@
 #     MIT License.
 """Irish Agent - includes a collection of custom actions for purposes of dancing a jig."""
 
+import threading
 import time
 from booster_agent_framework import (
     AgentBase,
@@ -27,11 +28,12 @@ ROBOT_INIT_ATTEMPTS = 5
 ROBOT_INIT_RETRY_DELAY = 2.0
 
 class IrishAgent(AgentBase):
-    """Irish Agent - includes Countin, DanceJig, Bow and Chain actions."""
+    """Irish Agent - includes Stand, Countin, DanceJig, Bow and Chain actions."""
 
     def __init__(self):
         super().__init__(AgentFeatures(enable_auto_getup=True))
         self.robot = self.create_robot()
+        self.execution_lock = threading.lock()
         self.bow_action   = Bow(self)
         self.chain_action = ChainActions(self)
         self.count_action = Countin(self)
@@ -53,7 +55,7 @@ class IrishAgent(AgentBase):
             except Exception as e:
                 last_error = e
                 self.logger.warn(
-                    f"BoosterRobot init failed "
+                    f"BoosterRobot attempting initialization ... "
                     + f"({attempt}/{ROBOT_INIT_ATTEMPTS}): "
                     + f"{e.__class__.__name__}: {e}"
                 )

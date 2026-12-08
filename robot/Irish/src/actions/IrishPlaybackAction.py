@@ -16,6 +16,7 @@ class IrishPlaybackAction(IrishAction):
     """Abstract class for actions with the Irish agent that play back recorded movements"""
     def __init__(self, name, agent):
         super().__init__(name,agent)
+        self.trajectory_file: str:None = None
         self.trajectory : TrajectoryData|None = None
         self.display_joint = "None"    # For debugging
 
@@ -24,6 +25,12 @@ class IrishPlaybackAction(IrishAction):
         # Must be implemented in every subclass
         # Call super() to initialize
         self.agent.checkUpperBodyControl()
+        self.prepare()
+        self.playback_trajectory()
+        
+    def prepare(self):
+        if self.trajectory is None:
+            self.load_trajectory(self.trajectory_file)
         
     def load_trajectory(self,file_string):
         """Load an Easy Teach trajectory from the supplied path."""
