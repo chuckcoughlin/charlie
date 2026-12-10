@@ -108,7 +108,7 @@ See
   The default speech agent, iChat, interacts with ChatGPT. There are some customizations available for
   Charlie's speech characteristics. These are described in the [Voice Interaction Manual](https://docs.booster.tech/docs/product-manual/k1/voice-interaction/intro).
   Define a custom persona [here](https://hichat.booster.tech/hichathub/agents).
-  The currrent robot's persona, `Charlie`, is bound to our physical robot using
+  The current robot's persona, `Charlie`, is bound to our physical robot using
   directions found on the site.
 
   Speech and hearing options are also available in the simulation environment.
@@ -128,7 +128,7 @@ See
   The framework runs every user callback on one serial thread with a 2 second
   timeout. This means that calls to `Speech.synthesize()`, `wait()`, `wait_for_motion()`
   and other long-running methods must start on a worker thread and return
-  imediately with a poll in the main loop testing for a completion flag.
+  immediately with a poll in the main loop testing for a completion flag.
 
 ## Accessing the Robot <a id="commandline"></a>
   Neither of my MacOSX development machines have ethernet ports. Consequently first contact with the robot must be made through the Android app using a Bluetooth connection. Using the app a wifi network connection can be configured for subsequent communication with the development system. The robot IP address is visible from the tablet application.
@@ -197,7 +197,7 @@ Perhaps the easiest is through `Firmware Upgrade` link on the `Settings` page in
   stand-in for the physical robot. These can be created from the "choose robot"
   option on the right side of the main menu. Connect it and login using user `booster/123456`.
 
-  Then, next to the "Build" button on the main menu bar use the button for "Activate,build, deploy, and run".
+  Then, next to the "Build" button on the main menu bar use the button for "Activate, build, deploy, and run".
   to build and deploy new code onto the physical robot.
 
   To copy trajectory data files onto the physical robot:

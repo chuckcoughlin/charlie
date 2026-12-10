@@ -82,7 +82,7 @@ The Android application is customizable.
 ## Jig <a id="jig"></a>
 #### Motion Creator
  The `Jig` motion was created using the `Create Motion` feature of
- `BoosterStudio`. The studio appliction uses a video snippet (which
+ `BoosterStudio`. The studio application uses a video snippet (which
  was downloaded from a YouTube dance lesson) to generate a *.wbc* file containing the
  whole body trajectory.
 
