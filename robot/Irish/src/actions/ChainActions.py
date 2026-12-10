@@ -26,11 +26,11 @@ class ChainActions(IrishAction):
     # Called on component click
     def execute(self):
         self.logger.info( f"Executing action {self.name}")
-        self.agent.stand_action.execute()
-        self.agent.count_action.execute()
-        self.agent.jig_action.execute()
-        self.agent.bow_action.execute()
-        self.agent.wave_action.execute()
+        if not self.agent.stop_requested.is_set(): self.agent.stand_action.execute()
+        if not self.agent.stop_requested.is_set(): self.agent.count_action.execute()
+        if not self.agent.stop_requested.is_set(): self.agent.jig_action.execute()
+        if not self.agent.stop_requested.is_set(): self.agent.bow_action.execute()
+        if not self.agent.stop_requested.is_set(): self.agent.wave_action.execute()
         self.logger.info( f"Completed action {self.name}")
 
     def prepare(self):

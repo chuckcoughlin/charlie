@@ -9,7 +9,7 @@ from booster_agent_framework import (
 )
 
 NAME    = "countin"
-BEAT    = 0.75  # seconds
+BEAT    = 0.25  # seconds
 COMPONENT_NAME = "count_action"
 ONE = "one"
 TWO = "two"
@@ -32,14 +32,14 @@ class Countin(IrishAction):
     # Called on component click
     def execute(self):
         self.logger.info(f"Executing action {self.name}")
-        self.wait(BEAT)
-        self.utter(ONE)
-        self.wait(BEAT)
-        self.utter(TWO)
-        self.wait(BEAT)
-        self.utter(THREE)
-        self.wait(BEAT)
-        self.wait(BEAT)
+        #self.wait(BEAT)
+        if not self.agent.stop_requested.is_set(): self.utter(ONE)
+        #self.wait(BEAT)
+        if not self.agent.stop_requested.is_set(): self.utter(TWO)
+        #self.wait(BEAT)
+        if not self.agent.stop_requested.is_set(): self.utter(THREE)
+        #self.wait(BEAT)
+        #self.wait(BEAT)
         self.logger.info(f"Completed {self.name}")
 
     def prepare(self):

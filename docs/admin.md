@@ -35,12 +35,19 @@ The development system needs the booster packages:
 ```
     python3 -m pip install --upgrade pip
     python3 -m pip install --upgrade booster
-    python3 -m pip install --upgrade --no-cache-dir boosteros==1.1.1
+    python3 -m pip install --upgrade boosteros
     python3 -m pip install --upgrade booster-sdk
+    python3 -m pip install --upgrade mypy
 ```
-NOTE: On MacOSX the latest `boosteros` is 0.0.0.
-
-The system must be restarted after running this script.
+NOTE: On MacOSX the latest Python distribution for
+`boosteros` is 0.1.0. This version is missing several classes that exist in the Linux distribution
+within `Docker` and the physical robot. In order to
+make the development build *whole*, stub classes can be added with the following:
+```
+   install_stubs.sh
+```
+It may be necessary to restart the development machine for this to take
+effect.
 
 
 ### Booster Studio <a id="studio"></a>
@@ -53,20 +60,9 @@ See
  option on the right ide of the main menu. Use this virtual robot as the target device
  for development and initial test.
 
- The Python distribution for the development machine is
- missing several classes that exist in the Linux distribution
- within `Docker` and the physical robot. In order to make
- the development build *whole*, stub classes can be added
- with the following:
- ```
-    install_stubs.sh
-```
-It may be necessary to restart the development machine for this to take
-effect.
-
  ### Docker <a id="docker_desktop"></a>
    `Docker` is used to create a testing container for a virtual image of the robot. The installation guide is [here](https://booster.feishu.cn/wiki/FlUUw1b7IiNxrFkBlnacGhvKnU). You will also be directed here if you attempt to connect to the virtual robot with `Docker` not installed.
-   To install click on the "Virtual Robot" to trigger installation of the required resources into the container.
+   To install click on the "Virtual Robot" to trigger installation of the required resources into the container or tell the AI Assistant to *start docker*.
 
    Ubuntu and the Booster core is pre-configured inside the Docker container. Python is also bundled there including the *boosteros* and
    *booster_sdk_python* packages. The Python version is 3.10.
@@ -84,6 +80,14 @@ effect.
       docker exec -it ${DOCKER_ID} /bin/bash
    ```
 
+   The `docker` container distributes the *python* packages to the physical robot. New features
+   may make it necesary to update `boosteros` separately. If that is necessary, create a
+   stubs package for installation on the
+   development machine.
+   ```  stubgen -p boosteros -o /tmp
+
+   ```
+
    The `Docker` Ubuntu distribution is a minimal distribution that does not contain a text editor. To add 'vi':
    ```
       apt-get update && apt-get install -y vim
@@ -96,7 +100,8 @@ effect.
      docker cp ${DOCKER_ID}:/usr/local/lib/python3.10/dist-packages/boosteros ./boosteros
    ```
 
-   Each time the system is restarted, type "start docker" into the `BoosterStudio` AI assistant window.
+   Each time the system is restarted, type "start docker" into the `BoosterStudio` AI assistant window or
+   start by double-clicking the *docker.app* file.
 
 ## Speech Configuration <a id="speech"></a>
 
@@ -107,6 +112,23 @@ effect.
   directions found on the site.
 
   Speech and hearing options are also available in the simulation environment.
+
+  #### Firmware requirement
+  Speech is accomplished by synthesizing text on the robot with `Speech.synthesize(voice=...)`.
+  This feature was new with **BoosterOS 1.8.0** (API level **10800**). Consequently
+  *agent.toml* declares `min_api_level = 10800`. This causes a *deploy-fail* if an
+  older version of the firmware is used.
+
+  Apart from the physical robot, virtual robot images
+  are versioned independently. Use at least
+  `virtual-robot:0.9.10-alpha-humble` or newer (firmware 1.8.1.2, `boosteros` 1.2.4).
+  It may be necessary to update `boosteros` separately in the *docker* container.
+
+  #### Threading
+  The framework runs every user callback on one serial thread with a 2 second
+  timeout. This means that calls to `Speech.synthesize()`, `wait()`, `wait_for_motion()`
+  and other long-running methods must start on a worker thread and return
+  imediately with a poll in the main loop testing for a completion flag.
 
 ## Accessing the Robot <a id="commandline"></a>
   Neither of my MacOSX development machines have ethernet ports. Consequently first contact with the robot must be made through the Android app using a Bluetooth connection. Using the app a wifi network connection can be configured for subsequent communication with the development system. The robot IP address is visible from the tablet application.
@@ -155,7 +177,8 @@ Perhaps the easiest is through `Firmware Upgrade` link on the `Settings` page in
   # In firmware version v1.7, the `boosteros` package was not included.
   # Make sure it is there now.
   python3 -m pip list
-  # Observe versions boosteros 1.1.1 and booster_robotics_sdk_python 1.5.6
+  # Observe boosteros > 1.3.0 and
+  # booster_robotics_sdk_python >= 1.6.5
   # Retrieve sample code
   boosteros-examples
   exit

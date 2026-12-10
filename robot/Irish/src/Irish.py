@@ -34,10 +34,11 @@ class IrishAgent(AgentBase):
         super().__init__(AgentFeatures(enable_auto_getup=True))
         self.robot = self.create_robot()
         self.execution_lock = threading.Lock()
+        self.stop_requested = threading.Event()
         self.bow_action   = Bow(self)
         self.chain_action = ChainActions(self)
         self.count_action = Countin(self)
-        self.flex_action = Flex(self)
+        self.flex_action  = Flex(self)
         self.jig_action   = DanceJig(self)
         self.stand_action = Stand(self)
         self.trial_action   = Trial(self)
@@ -82,6 +83,7 @@ class IrishAgent(AgentBase):
 
     def on_agent_activated(self):
         self.logger.info("IrishAgent: activated")
+        self.stop_requested.clear()
 
     def on_agent_close(self):
         self.logger.info("IrishAgent is closing")

@@ -77,6 +77,14 @@ With the robot in `WALKING` mode press `L2 + R2 + DOWN` to enter the `Irish` age
 
 #### Android App
 The Android application is customizable.
+## Countin <a id="countin"></a>
+
+## Jig <a id="jig"></a>
+#### Motion Creator
+ The `Jig` motion was created using the `Create Motion` feature of
+ `BoosterStudio`. The studio appliction uses a video snippet (which
+ was downloaded from a YouTube dance lesson) to generate a *.wbc* file containing the
+ whole body trajectory.
 
 ## Bow, Flex, Stand, Wave <a id="bow"></a>
 #### Easy Teach
