@@ -41,14 +41,14 @@ The development system needs the booster packages:
 ```
 NOTE: On MacOSX the latest Python distribution for
 `boosteros` is 0.1.0. This version is missing several classes that exist in the Linux distribution
-within `Docker` and the physical robot. In order to
+with
+in `Docker` and the physical robot. In order to
 make the development build *whole*, stub classes can be added with the following:
 ```
    install_stubs.sh
 ```
 It may be necessary to restart the development machine for this to take
 effect.
-
 
 ### Booster Studio <a id="studio"></a>
 Booster Studio is the preferred development environment for robot custom agents.
@@ -59,6 +59,16 @@ See
  Create a "virtual robot" target device. Name it `Virtual Charlie`. It can be created from the "choose robot"
  option on the right ide of the main menu. Use this virtual robot as the target device
  for development and initial test.
+
+ ## Video Conversion
+ Creating a robot motion through video analysis requires an input *.mp4* file of at
+ least 720dpi resolution. It must show a single character making rather simple motions -
+ no jumping. To make things even more complicated, many of the
+ free online tools are infected with malware. Some don't produce editable files.
+ This [site](https://yt-mp3.sc) appears to do the job.
+
+ The *Booster Studio* option to create a motion costs 450 "Booster Beans". Outside of China,
+ beans can be purchased only through the IOS app. The cost is 350/$10
 
  ### Docker <a id="docker_desktop"></a>
    `Docker` is used to create a testing container for a virtual image of the robot. The installation guide is [here](https://booster.feishu.cn/wiki/FlUUw1b7IiNxrFkBlnacGhvKnU). You will also be directed here if you attempt to connect to the virtual robot with `Docker` not installed.

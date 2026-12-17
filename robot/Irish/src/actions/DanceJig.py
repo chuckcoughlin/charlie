@@ -21,7 +21,7 @@ from booster_agent_framework import (
 
 NAME    = "jig"
 COMPONENT_NAME = "jig_action"
-MOTION_FILE = "ChildsJig1.wbc"      # Relative to the agent storage root
+MOTION_FILE = "CapeBretonReel1.wbc"      # Relative to the agent storage root
 
 # The bundled motion is ~60 secs of playback; allow generous headroom for a
 # slow start before giving up on the task.

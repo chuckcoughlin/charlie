@@ -82,9 +82,9 @@ The Android application is customizable.
 ## Jig <a id="jig"></a>
 #### Motion Creator
  The `Jig` motion was created using the `Create Motion` feature of
- `BoosterStudio`. The studio application uses a video snippet (which
- was downloaded from a YouTube dance lesson) to generate a *.wbc* file containing the
- whole body trajectory.
+ `BoosterStudio`. We used a [YouTube](https://www.youtube.com/watch?v=sd7qJCWP4YM)
+ video snippet from a Sabra MacGillivray Cape Breton reel dance lesson
+ to generate a *.wbc* file containing the whole body trajectory.
 
 ## Bow, Flex, Stand, Wave <a id="bow"></a>
 #### Easy Teach
