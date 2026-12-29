@@ -3,7 +3,7 @@
 #  -- AI generated
 
 """
-Call this before explicitly controlloing joints.
+Call this before explicitly controlling joints.
 Currrently we deal with only the upper joints.
 "walk" mode is assumed
 """

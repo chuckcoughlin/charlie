@@ -14,8 +14,7 @@ Charlie Standing
   * [Development Tools](#tools)
     * [Booster Studio](#studio)
     * [Docker](#docker_desktop)
-    * [Python](#python_ide)
-  * [Speech Configuration](#speech)
+    * [Speech Configuration](#speech)
   * [Accessing the Robot](#commandline)
   * [Logs](#logs)
   * [Updates](#updates)
@@ -31,12 +30,13 @@ to be used in several of our utility scripts.
      BOOSTER      = booster@10.0.0.245
      CHARLIE_HOME = ~/robotics/charlie
 ```
-The development system needs the booster packages:
+The development system needs the following Python packages:
 ```
     python3 -m pip install --upgrade pip
     python3 -m pip install --upgrade booster
     python3 -m pip install --upgrade boosteros
     python3 -m pip install --upgrade booster-sdk
+    python3 -m pip install --upgrade lark
     python3 -m pip install --upgrade mypy
 ```
 NOTE: On MacOSX the latest Python distribution for
@@ -60,7 +60,7 @@ See
  option on the right ide of the main menu. Use this virtual robot as the target device
  for development and initial test.
 
- ## Video Conversion
+ #### Video Conversion
  Creating a robot motion through video analysis requires an input *.mp4* file of at
  least 720dpi resolution. It must show a single character making rather simple motions -
  no jumping. To make things even more complicated, many of the
@@ -68,7 +68,9 @@ See
  This [site](https://yt-mp3.sc) appears to do the job.
 
  The *Booster Studio* option to create a motion costs 450 "Booster Beans". Outside of China,
- beans can be purchased only through the IOS app. The cost is 350/$10
+ beans can be purchased only through the IOS app. The cost is 350 (~$10).
+ The studio has capabilities for trimming the video in time and/or cropping
+ it in space.
 
  ### Docker <a id="docker_desktop"></a>
    `Docker` is used to create a testing container for a virtual image of the robot. The installation guide is [here](https://booster.feishu.cn/wiki/FlUUw1b7IiNxrFkBlnacGhvKnU). You will also be directed here if you attempt to connect to the virtual robot with `Docker` not installed.
@@ -113,7 +115,7 @@ See
    Each time the system is restarted, type "start docker" into the `BoosterStudio` AI assistant window or
    start by double-clicking the *docker.app* file.
 
-## Speech Configuration <a id="speech"></a>
+#### Speech Configuration <a id="speech"></a>
 
   The default speech agent, iChat, interacts with ChatGPT. There are some customizations available for
   Charlie's speech characteristics. These are described in the [Voice Interaction Manual](https://docs.booster.tech/docs/product-manual/k1/voice-interaction/intro).
@@ -133,12 +135,6 @@ See
   are versioned independently. Use at least
   `virtual-robot:0.9.10-alpha-humble` or newer (firmware 1.8.1.2, `boosteros` 1.2.4).
   It may be necessary to update `boosteros` separately in the *docker* container.
-
-  #### Threading
-  The framework runs every user callback on one serial thread with a 2 second
-  timeout. This means that calls to `Speech.synthesize()`, `wait()`, `wait_for_motion()`
-  and other long-running methods must start on a worker thread and return
-  immediately with a poll in the main loop testing for a completion flag.
 
 ## Accessing the Robot <a id="commandline"></a>
   Neither of my MacOSX development machines have ethernet ports. Consequently first contact with the robot must be made through the Android app using a Bluetooth connection. Using the app a wifi network connection can be configured for subsequent communication with the development system. The robot IP address is visible from the tablet application.

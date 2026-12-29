@@ -1,0 +1,11 @@
+id = "chuckcoughlin.navigator"
+version = "1.0.0"
+name = { en = "Navigator", zh = "Navigator" }
+logo = "/res/navigator.png"
+description = "Python Agent for enhanced communication and navigation"
+entry = "src/Navigator.py:NavigatorAgent"
+debuggable = true
+
+[requirements]
+min_api_level = 10800
+models = [ "Booster K1" ]

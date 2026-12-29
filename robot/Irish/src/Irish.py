@@ -20,17 +20,17 @@ from .actions.Trial import Trial
 from .actions.Wave import Wave
 from .utils.initializeJoints import initializeJoints
 
-IRISH_PAGE_ID: str = "IrishAgentMode"
+IRISH_PAGE_ID: str = "IrishAgentMode"                                                                                                                                                                                                   
 # BoosterRobot() discovers the loco service at construction time and gives up
 # after ~5s. Right after an agent (re)start that service can still be coming
-# up, which aborts construction with LocoClientInitError, so retry.
-ROBOT_INIT_ATTEMPTS = 5
+# up, which aborts construction with LocoClientInitError, so retry.                                                                                                             
+ROBOT_INIT_ATTEMPTS = 5                                                                                                                                                                                                                                                                                                                                                 
 ROBOT_INIT_RETRY_DELAY = 2.0
 
-class IrishAgent(AgentBase):
+class IrishAgent(AgentBase):                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                
     """Irish Agent - includes Stand, Countin, DanceJig, Bow and Chain actions."""
 
-    def __init__(self):
+    def __init__(self):                                                                                                                                                                                                               
         super().__init__(AgentFeatures(enable_auto_getup=True))
         self.robot = self.create_robot()
         self.execution_lock = threading.Lock()
@@ -40,11 +40,10 @@ class IrishAgent(AgentBase):
         self.count_action = Countin(self)
         self.flex_action  = Flex(self)
         self.jig_action   = DanceJig(self)
-        self.stand_action = Stand(self)
+        self.stand_action = Stand(self)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         
         self.trial_action   = Trial(self)
         self.wave_action  = Wave(self)
-        self.page_id = IRISH_PAGE_ID
-        self.setup_components()
+        self.page_id = IRISH_PAGE_ID 
         self.upper_body_enabled = False
 
     def create_robot(self):

@@ -19,7 +19,16 @@ Both a game controller and an *Android* tablet application are provided for oper
  * Wave - perform a celebratory gesture in the air
  * Chain - combine the preceding actions into a sequence for an integrated preformance
 
- Offline simulation and training procedures are described in [Training](http://github.com/chuckcoughlin/charlie/tree/master/docs/training.md).  Simulation via `Booster Studio` is used to test
+The same guide describes a second agent, `Navigator` that focuses on enhanced
+ communication and navigation. These features include:
+ * Additions to the verbal statements/commands recognized by the robot
+ * Verbal navigation
+ * Robot control in response to commands from ChatGPT
+ * Facial recognition
+ * Obstacle recognition
+ * Autonomous navigation in a well-known environment
+
+ Offline simulation and training for this last feature are described in [Training](http://github.com/chuckcoughlin/charlie/tree/master/docs/training.md).  Simulation via `Booster Studio` is used to test
  customizations before installation on the physical robot.
  Some features are developed using machine learning
  techniques. A second agent is trained in navigation and obstacle

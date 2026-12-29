@@ -1,26 +1,25 @@
 # Agents
 
 The Application Programming Interface (API) defines commands that can be executed on the robot from a client device. Supported devices are the robot controller delivered with the Booster K1 or an Android tablet running the Booster Android application.
-The devices communicate with the robot over a Bluetooth connection. The API is comprehensize and allows the user to set gait speed and direction and to execute stored moves. It provides accesss to high-speed edge processes, stereo depth visual data, microphone arrays, and real-time inference loop routines.
+The devices communicate with the robot over a Bluetooth connection. The API is comprehensive and allows the user to set gait speed and direction and to execute stored moves. It provides access to high-speed edge processes, stereo depth visual data, microphone arrays, and real-time inference loop routines.
 See [Developer Guide](https://docs.booster.tech/developer-guide). The robot version
 must be at least v1.7.
 
-This guide describes the custom agent, `Irish` which contains the following custom actions:
-  * Countin - pause the robot and then issue a verbal cadence, "1,2,3 ..."
-  * Jig - dance an Irish jig for 16 measures
-  * Bow - execute a stage bow
-  * Stand - bring the robot to attention
-  * Wave - raise an arm in celebration
-  * Chain - link the actions above into a single sequence
+This guide describes two custom agents. `Irish` which contains a series of
+actions to dance a jig, and `Navigator` which features voice activated
+control and learned knowledge of movement in a custom environment
+(my basement).
 
 
 ***************************************************************
 ## Table of Contents <a id="table-of-contents"></a>
  * [Controls](#controls)
- * [Countin](#countin)
- * [Jig](#jig)
- * [Bow, Stand, Wave](#bow)
- * [Chain](#chain)
+ * [Irish] (#irish)
+   * [Countin](#countin)
+   * [Jig](#jig)
+   * [Bow, Stand, Wave](#bow)
+   * [Chain](#chain)
+* [Navigator] (#navigator)
 
 
 *********************************************************
@@ -77,16 +76,27 @@ With the robot in `WALKING` mode press `L2 + R2 + DOWN` to enter the `Irish` age
 
 #### Android App
 The Android application is customizable.
-## Countin <a id="countin"></a>
 
-## Jig <a id="jig"></a>
+## Irish <a id="irish"></a>
+The `Irish` agent contains the following custom actions:
+  * Countin - pause the robot and then issue a verbal cadence, "1,2,3 ..."
+  * Jig - dance an Irish jig for 16 measures
+  * Bow - execute a stage bow
+  * Stand - bring the robot to attention
+  * Wave - raise an arm in celebration
+  * Chain - link the actions above into a single sequence
+
+### Countin <a id="countin"></a>
+
+### Jig <a id="jig"></a>
 #### Motion Creator
  The `Jig` motion was created using the `Create Motion` feature of
- `BoosterStudio`. We used a [YouTube](https://www.youtube.com/watch?v=sd7qJCWP4YM)
- video snippet from a Sabra MacGillivray Cape Breton reel dance lesson
- to generate a *.wbc* file containing the whole body trajectory.
+ `BoosterStudio`. We used a [YouTube](https://www.youtube.com/watch?v=FWigb3IoOWc)
+ video snippet from a `Riverdance` training video.
+ The Studio generated a *.wbc* file containing the whole body trajectory
+ which we incorporated into the action.
 
-## Bow, Flex, Stand, Wave <a id="bow"></a>
+### Bow, Flex, Stand, Wave <a id="bow"></a>
 #### Easy Teach
 
 Each of the `Bow`, `Flex`, `Stand` and `Wave` actions were created using the `Easy Teach`
@@ -136,7 +146,6 @@ make sure that `DOCKER_ID` is defined. Use `docker ps` and choose the ID that is
 ```
 
 #### Smoothing
-
 Playing the raw `Easy Teach` trajectory recording results in jerky movements. According to the AI Assistant the reasons
 are:
  * Recorded noise (e.g. hand shaking)
@@ -146,6 +155,18 @@ are:
 The agent created an interpolating function that helps
 smoothing considerably.
 
-## Chain <a id="chain"></a>
+#### Threading
+The framework runs every user callback on one serial thread with a 2 second
+timeout. This means that calls to `Speech.synthesize()`, `wait()`, `wait_for_motion()`
+and other long-running methods must start on a worker thread and return
+immediately with a poll in the main loop testing for a completion flag.
 
-The `chain` command simply executes `stand`, `  countin`, `jig`, `bow` and `wave` actions in sequence.
+### Chain <a id="chain"></a>
+
+The `chain` command simply executes the `stand`, `countin`, `jig`, `bow` and `wave` actions in sequence.
+
+## Navigator <a id="navigator"></a>
+#### Parsing
+Conversion of spoken words to text ...
+
+Parsing of text

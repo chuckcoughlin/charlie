@@ -19,7 +19,7 @@ from booster_agent_framework import (
 # SPEECH_VOICE = "warm_ahu"  # Apparently not availble on our hardware
 SPEECH_VOICE = "ruya_yichen"
 SPEECH_SPEED = 1.2
-SPEECH_VOLUME = 0.5
+SPEECH_VOLUME = 0.1
 SPEECH_MAX_CHARS = 300 # Speech.synthesize() rejects text longer than this (SDK limit).
 
 
@@ -126,11 +126,13 @@ class IrishAction(ABC):
             audio = self.get_speech().synthesize(
                 text, voice=voice, speed=speed
             ).result()
+            self.logger.info(f"Utter {text}  ... created audio")
             if self.agent.stop_requested.is_set():
                 self.logger.info("Utter : stop requested, skipping playback")
                 return
 
             self.robot.play_sound(audio, volume=volume).wait()
+            self.logger.info(f"Utter {text}  speech completed")
         except Exception as e:
             self.logger.warn(
                       f"Exception playing: {text} "
