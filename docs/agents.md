@@ -89,14 +89,17 @@ The `Irish` agent contains the following custom actions:
 ### Countin <a id="countin"></a>
 
 ### Jig <a id="jig"></a>
+
 #### Motion Creator
  The `Jig` motion was created using the `Create Motion` feature of
- `BoosterStudio`. We used a [YouTube](https://www.youtube.com/watch?v=FWigb3IoOWc)
- video snippet from a `Riverdance` training video.
+ `BoosterStudio`. After an extensive search of YouTube videos we found a Gabi Fastner exercise demonstration on [YouTube](https://www.youtube.com/watch?v=dR6rDr8mPsQ) that we were able to analyze. The video requirements are for a single
+ dancer, not including jumping and be at least 720p 
+ resolution.
  The Studio generated a *.wbc* file containing the whole body trajectory
  which we incorporated into the action.
 
 ### Bow, Flex, Stand, Wave <a id="bow"></a>
+
 #### Easy Teach
 
 Each of the `Bow`, `Flex`, `Stand` and `Wave` actions were created using the `Easy Teach`
@@ -166,7 +169,12 @@ immediately with a poll in the main loop testing for a completion flag.
 The `chain` command simply executes the `stand`, `countin`, `jig`, `bow` and `wave` actions in sequence.
 
 ## Navigator <a id="navigator"></a>
-#### Parsing
-Conversion of spoken words to text ...
+#### Speech Processing
+Conversion of spoken words to text uses the
 
-Parsing of text
+#### Parsing
+Conversion of that text to robot commands uses the
+`Lark` parser. See [here](https://lark-parser.readthedocs.io/en/stable/)
+for documentation.
+
+Sample commands include:

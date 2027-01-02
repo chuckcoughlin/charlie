@@ -3,9 +3,8 @@
 """Base class for all actions of the Irish agent"""
 import threading
 import traceback
-from abc import ABC, abstractmethod
-from pathlib import Path
 from typing import cast
+from abc import ABC, abstractmethod
 from boosteros.brain import Speech
 from booster_agent_framework import (
     Component,
@@ -34,6 +33,11 @@ class IrishAction(ABC):
         self.robot = robot
         self.worker: threading.Thread | None = None
         self.speech: Speech | None = None
+        # Authoritative start/stop flag for this action. The Component handed to
+        # the click callback is a copy, and its `state` is not the live UI state
+        # (it arrives as True even for a component that has never run), so it
+        # cannot be used to decide start vs stop.
+        self.running = False
 
     def get_speech(self) -> Speech:
         """Lazily create and cache the TTS client."""
@@ -59,37 +63,36 @@ class IrishAction(ABC):
         #error_string = traceback.format_exc()
         #self.logger.info("TRACEBACK:"+error_string)
 
-        # Read the icon state to decide whether to start or stop the action.
-        state_icon = cast(DefaultStateIconComponent, component)
-
         self.logger.info(
             f"Component clicked: {component.id}, "
-            + f"action: {self.name}, running state = {state_icon.state}"
+            + f"action: {self.name}, running = {self.running}"
         )
+        state_icon = cast(DefaultStateIconComponent,component)
+        state_icon.state = self.running
 
-        if not state_icon.state:
-            # Not running — start it on a worker thread
-            state_icon.state = True
+        if not self.running:
+            if not self.agent.execution_lock.acquire(blocking=False):
+                self.logger.info(
+                    f"No lock - {self.name} skipped, another action runs")
+                return None
+            # Not running — reflect the running state in the UI and start the
+            # action on a worker thread.
+            self.running = True
+
             self.agent.component_manager.update_component(state_icon)
             self.logger.info(f"Starting {self.name} ...")
-            self.worker = threading.Thread(target=self.run, args=(state_icon,),
-                                           daemon=True)
+            self.worker = threading.Thread(target=self.run, args=(state_icon,),daemon=True)
             self.worker.start()
         else:
-            # Already running — ask it to stop and reflect that in the UI. The worker
-            # clears the state again when execute() actually returns.
+            # Already running — ask it to stop. The worker clears the flag and
+            # the UI state again when execute() actually returns.
             self.logger.info(f"Stop requested for {self.name}")
             self.agent.stop_requested.set()
         return None
 
-    def run(self, state_icon: DefaultStateIconComponent) -> None:
+    def run(self,state_icon:DefaultStateIconComponent) -> None:
         """Body of the worker thread: own the lock, run the action, reset the UI."""
-        locked = False
         try:
-            locked = self.agent.execution_lock.acquire(blocking=False)
-            if not locked:
-                self.logger.info(f"No lock - {self.name} skipped, another action runs")
-                return
             self.agent.stop_requested.clear()
             self.execute()
         except Exception as e:
@@ -97,11 +100,11 @@ class IrishAction(ABC):
                     + f"{e.__class__.__name__}: {e}")
             self.logger.error(traceback.format_exc())
         finally:
-            if locked:
-                self.agent.execution_lock.release()
             self.agent.stop_requested.clear()
-            state_icon.state = False
+            self.running = False
+            state_icon.state = self.running
             self.agent.component_manager.update_component(state_icon)
+            self.agent.execution_lock.release()
             self.worker = None
 
 

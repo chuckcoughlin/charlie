@@ -40,15 +40,17 @@ class IrishAgent(AgentBase):
         self.count_action = Countin(self)
         self.flex_action  = Flex(self)
         self.jig_action   = DanceJig(self)
-        self.stand_action = Stand(self)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         
+        self.stand_action = Stand(self)
         self.trial_action   = Trial(self)
         self.wave_action  = Wave(self)
-        self.page_id = IRISH_PAGE_ID 
+        self.page_id = IRISH_PAGE_ID
         self.upper_body_enabled = False
+        self.setup_components()
 
     def create_robot(self):
         """Create the robot client, retrying while loco_server finishes starting."""
         last_error = None
+        self.logger.info("IrishAgent: create_robot ...")
         for attempt in range(1, ROBOT_INIT_ATTEMPTS + 1):
             try:
                 return BoosterRobot()
@@ -85,10 +87,12 @@ class IrishAgent(AgentBase):
         self.stop_requested.clear()
 
     def on_agent_close(self):
+        self.stop_requested.set()
         self.logger.info("IrishAgent is closing")
 
     # Configure conponents to show on the Android app
     def setup_components(self):
+        self.logger.info("IrishAgent: setup_components...")
         self.page_proxy = ComponentStatePageProxy(self)
         self.page_proxy.register_page(
             self.page_id, lambda *_: self.robot is not None and self.robot.get_mode() == "walk"
@@ -97,7 +101,6 @@ class IrishAgent(AgentBase):
         # ---------------------------------------------------------------------
         # Register the action buttons
         # ---------------------------------------------------------------------
-
         self.page_proxy.register_component(self.page_id, self.bow_action.component)
         self.page_proxy.register_component(self.page_id, self.chain_action.component)
         self.page_proxy.register_component(self.page_id, self.count_action.component)
@@ -106,5 +109,3 @@ class IrishAgent(AgentBase):
         self.page_proxy.register_component(self.page_id, self.jig_action.component)
         self.page_proxy.register_component(self.page_id, self.stand_action.component)
         self.page_proxy.register_component(self.page_id, self.wave_action.component)
-
-

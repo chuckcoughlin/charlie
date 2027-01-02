@@ -6,6 +6,11 @@
 #
 BUILD=${CHARLIE_HOME}/robot/Irish/build
 cd $BUILD
-
 rm -f *.agent
 rm -f changes.json
+
+BUILD=${CHARLIE_HOME}/robot/Navigator/build
+cd $BUILD
+rm -f *.agent
+rm -f changes.json
+

@@ -73,12 +73,12 @@ class NavigatorAgent(AgentBase):
     def on_agent_activated(self):
         """Called when the Agent is activated."""
 
-        self.logger.info("ExampleAgent is activated")
+        self.logger.info("NavigatorAgent is activated")
 
     def on_agent_close(self):
         """Called when the Agent is closing."""
 
-        self.logger.info("ExampleAgent is closing")
+        self.logger.info("NavigatorAgent is closing")
 
     # Configure conponents to show on the Android app
     def setup_components(self):

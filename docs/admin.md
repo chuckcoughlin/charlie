@@ -68,7 +68,7 @@ See
  This [site](https://yt-mp3.sc) appears to do the job.
 
  The *Booster Studio* option to create a motion costs 450 "Booster Beans". Outside of China,
- beans can be purchased only through the IOS app. The cost is 350 (~$10).
+ beans can be purchased only through the IOS app. The cost for 350 beans is ~$10.
  The studio has capabilities for trimming the video in time and/or cropping
  it in space.
 
@@ -167,9 +167,9 @@ When an update is available for `Booster Studio` a blue notice will appear in th
 `Help->Booster Studio - Check for Updates`.
 
 #### Booster K1
-The currently installed version is 1.8.0.9-release-02011-2026-09-14-global.
+The currently installed version is 1.9.1.3-release-06638-2026-12-24-global.
 
-Instructions for firmware updates are available [here](https://docs.booster.tech/docs/product-manual/k1/firmware-version/software-upgrade/). There are several ways to install an update.
+Instructions for firmware updates are available [here](https://docs.booster.tech/docs/product-manual/k1/firmware-version/software-upgrade). There are several ways to install an update.
 
 Perhaps the easiest is through `Firmware Upgrade` link on the `Settings` page in the Android app. Place the robot in `DAMP` mode. Make sure both the tablet and robot are fully charged before proceeding. Currently the update barely succeeds on a single battery charge. *(Downloading the update image separately might be a safer option.)*
 
